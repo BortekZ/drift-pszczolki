@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Drift Pszczółki</title>
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0d0f12; font-family: 'Segoe UI', system-ui, sans-serif; color: #fff; user-select: none; }
+  canvas { display: block; }
+  .hide { display: none !important; }
+  #loading { position: fixed; left: 50%; top: 50%; transform: translate(-50%, -50%); padding: 14px 22px; background: rgba(0,0,0,.7); border-radius: 10px; font-size: 18px; z-index: 20; }
+  /* menu */
+  .photos { display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap; }
+  .up { cursor: pointer; font: 600 13px system-ui; padding: 8px 12px; border-radius: 8px; background: rgba(255,255,255,.14); color: #fff; border: 1px solid rgba(255,255,255,.3); }
+  .up:hover { background: rgba(255,255,255,.25); }
+  #menu { position: fixed; inset: 0; display: flex; flex-direction: column; justify-content: space-between; padding: 26px 30px; pointer-events: none; z-index: 10;
+    background: linear-gradient(90deg, rgba(8,10,14,.85) 0%, rgba(8,10,14,.35) 34%, rgba(0,0,0,0) 55%); }
+  #menu > * { pointer-events: auto; }
+  h1 { margin: 0; font-size: 46px; font-weight: 900; letter-spacing: -1px; font-style: italic; line-height: 1; }
+  h1 em { color: #ff4d2e; font-style: italic; }
+  .tag { opacity: .75; margin-top: 6px; font-size: 15px; }
+  #cars { display: flex; flex-direction: column; gap: 6px; width: 340px; margin-top: 14px; max-height: calc(100vh - 290px); overflow-y: auto; padding-right: 4px; }
+  .card { flex: none; text-align: left; border: 1px solid rgba(255,255,255,.12); background: rgba(20,24,30,.75); color: #fff; padding: 7px 14px; border-radius: 9px; cursor: pointer; display: grid; grid-template-columns: 1fr auto; row-gap: 2px; font: inherit; }
+  .card b { font-size: 16px; } .card span { font-size: 12px; opacity: .65; text-align: right; } .card i { grid-column: 1 / 3; font-style: normal; font-size: 12px; opacity: .8; }
+  .card:hover { border-color: rgba(255,255,255,.4); } .card.sel { border-color: #ff4d2e; background: rgba(60,22,14,.8); }
+  .row { display: flex; align-items: end; justify-content: space-between; gap: 20px; }
+  #go { font: 900 26px/1 inherit; font-family: inherit; font-style: italic; padding: 16px 46px; border: 0; border-radius: 10px; background: #ff4d2e; color: #fff; cursor: pointer; box-shadow: 0 6px 30px rgba(255,77,46,.4); }
+  #go:hover { background: #ff6a4f; }
+  .help { font-size: 13px; line-height: 1.6; opacity: .85; background: rgba(0,0,0,.45); padding: 10px 14px; border-radius: 9px; }
+  kbd { background: rgba(255,255,255,.15); border-radius: 4px; padding: 0 6px; font-family: inherit; }
+  #credit { font-size: 11px; opacity: .7; margin-top: 8px; } #credit a { color: #9cc8ff; }
+  #flip { font: inherit; font-size: 11px; background: none; color: #aaa; border: 1px solid #555; border-radius: 6px; padding: 3px 8px; cursor: pointer; margin-top: 6px; }
+  #wheelwarn { font-size: 11px; color: #ffcf6a; margin-top: 4px; }
+  /* hud */
+  #hud { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
+  #speedo { position: absolute; right: 26px; bottom: 22px; text-align: right; text-shadow: 0 2px 8px rgba(0,0,0,.6); }
+  #spd { font-size: 64px; font-weight: 900; font-style: italic; line-height: .9; }
+  #speedo small { font-size: 14px; opacity: .8; }
+  #gearbox { display: flex; align-items: center; gap: 10px; justify-content: flex-end; margin-top: 6px; }
+  #gear { font-size: 30px; font-weight: 900; width: 38px; height: 38px; border: 2px solid #fff; border-radius: 8px; display: grid; place-items: center; }
+  #rpm { width: 190px; height: 10px; background: rgba(255,255,255,.2); border-radius: 5px; overflow: hidden; }
+  #rpmbar { height: 100%; background: linear-gradient(90deg, #6cf, #fff); width: 0; } #rpmbar.red { background: #ff3b30; }
+  #scores { position: absolute; left: 22px; top: 18px; font-size: 13px; line-height: 1.5; text-shadow: 0 1px 4px #000; }
+  #scores b { font-size: 22px; }
+  #street { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); font-size: 15px; background: rgba(0,0,0,.45); padding: 5px 14px; border-radius: 20px; }
+  #drift { position: absolute; left: 50%; top: 13%; transform: translateX(-50%); text-align: center; text-shadow: 0 3px 10px rgba(0,0,0,.6); }
+  #drift { --tc: #fff; transition: opacity .3s; min-width: 260px; }
+  #dtier { font-size: 18px; font-weight: 900; font-style: italic; letter-spacing: 4px; text-shadow: 0 2px 5px #000, 0 0 14px var(--tc); }
+  #dscore { font-size: 60px; font-weight: 900; font-style: italic; line-height: 1; background: linear-gradient(180deg, #fff 40%, var(--tc)); -webkit-background-clip: text; background-clip: text; color: transparent; filter: drop-shadow(0 2px 2px rgba(0,0,0,.95)) drop-shadow(0 3px 10px rgba(0,0,0,.6)); }
+  #dcombo { display: inline-block; font-size: 30px; font-weight: 900; font-style: italic; color: #ffcf3a; margin-left: 8px; }
+  #dcombo.pop { animation: pop .45s cubic-bezier(.2,1.8,.4,1); } @keyframes pop { 0% { transform: scale(2.2) rotate(-8deg); color: #fff; } 100% { transform: none; } }
+  #dbar { height: 6px; margin: 8px auto 0; width: 240px; background: rgba(255,255,255,.18); border-radius: 3px; overflow: hidden; }
+  #dfill { height: 100%; width: 0; background: linear-gradient(90deg, #ffcf3a, var(--tc)); box-shadow: 0 0 10px var(--tc); }
+  #dangw { position: relative; margin: 6px auto 0; width: 240px; height: 14px; background: rgba(0,0,0,.35); border-radius: 7px; overflow: hidden; }
+  #dang { height: 100%; width: 0; background: linear-gradient(90deg, #4fd2ff, #ff4fd8); transition: width .08s; }
+  #dangv { position: absolute; inset: 0; font-size: 11px; font-weight: 800; line-height: 14px; }
+  #nitro { margin-top: 5px; width: 190px; height: 6px; background: rgba(255,255,255,.15); border-radius: 3px; overflow: hidden; }
+  #nfill { height: 100%; background: linear-gradient(90deg, #2a7bff, #7af0ff); box-shadow: 0 0 8px #4fd2ff; }
+  #flash.go { animation: flashin .5s cubic-bezier(.2,1.6,.4,1); } @keyframes flashin { 0% { transform: translateX(-50%) scale(2.4); } 100% { transform: translateX(-50%) scale(1); } }
+  #flash { position: absolute; left: 50%; top: 24%; transform: translateX(-50%); font-size: 34px; font-weight: 900; font-style: italic; opacity: 0; text-shadow: 0 2px 10px #000; }
+  #mm { position: absolute; left: 22px; bottom: 22px; width: 190px; height: 190px; border-radius: 50%; border: 3px solid rgba(255,255,255,.35); }
+  .keys { position: absolute; right: 26px; top: 18px; font-size: 12px; opacity: .65; text-align: right; line-height: 1.6; }
+  /* touch */
+  .tb { display: none; position: fixed; z-index: 6; width: 78px; height: 78px; border-radius: 50%; background: rgba(255,255,255,.18); border: 2px solid rgba(255,255,255,.35); color: #fff; font-size: 26px; font-weight: 900; touch-action: none; }
+  body.touch .tb { display: grid; place-items: center; }
+  #tl { left: 20px; bottom: 30px; } #tr { left: 110px; bottom: 30px; } #tg { right: 20px; bottom: 120px; } #tb { right: 110px; bottom: 30px; } #th { right: 20px; bottom: 30px; font-size: 16px; }
+  body.touch #mm { width: 120px; height: 120px; bottom: auto; top: 70px; } body.touch #speedo { bottom: 210px; }
+  @media (max-width: 700px) { #cars { width: 100%; } h1 { font-size: 32px; } }
+</style>
+</head>
+<body>
+<div id="loading">Ładuję…</div>
+<div id="menu">
+  <div>
+    <h1>DRIFT <em>PSZCZÓŁKI</em></h1>
+    <div class="tag">Prawdziwa wieś pod Gdańskiem · mapa z OpenStreetMap i zdjęć lotniczych</div>
+    <div id="cars"></div>
+    <div id="credit"></div>
+    <div id="wheelwarn" class="hide">Ten model ma koła wtopione w karoserię – nie będą się kręcić.</div>
+    <button id="flip">Auto jedzie tyłem? Obróć model</button>
+    <div class="photos"><label class="up">Twoje zdjęcie: osoba przed domem<input type="file" id="up_osoba" accept="image/*" hidden></label>
+      <label class="up">Twoje zdjęcie: twarz na niebie<input type="file" id="up_niebo" accept="image/*" hidden></label></div>
+  </div>
+  <div class="row">
+    <div class="help"><kbd>W</kbd> gaz · <kbd>S</kbd> hamulec/wsteczny · <kbd>A</kbd><kbd>D</kbd> skręt · <kbd>Spacja</kbd> ręczny<br><kbd>C</kbd> kamera · <kbd>R</kbd> wróć na drogę · <kbd>N</kbd> mapa · <kbd>M</kbd> dźwięk · <kbd>Q</kbd> grafika · <kbd>G</kbd> garaż · <kbd>mysz</kbd> rozglądanie<br><kbd>Shift</kbd> nitro · <kbd>U</kbd> neon · <kbd>H</kbd> klakson</div>
+    <button id="go">JEDŹ ▸</button>
+  </div>
+</div>
+<div id="hud" class="hide">
+  <div id="scores">PUNKTY<br><b id="total">0</b><br>rekord driftu: <span id="best">0</span></div>
+  <div class="keys">G – garaż · R – reset · C – kamera · Q – grafika<br>Shift – nitro · U – neon · H – klakson</div>
+  <div id="drift" class="hide"><div id="dtier">DRIFT</div><div><span id="dscore">0</span><span id="dcombo">x1</span></div><div id="dbar"><div id="dfill"></div></div><div id="dangw"><div id="dang"></div><span id="dangv">0°</span></div></div>
+  <div id="flash"></div>
+  <div id="speedo"><span id="spd">0</span> <small>km/h</small><div id="gearbox"><div><div id="rpm"><div id="rpmbar"></div></div><div id="nitro"><div id="nfill"></div></div></div><div id="gear">1</div></div></div>
+  <div id="street">Pszczółki</div>
+  <canvas id="mm" width="190" height="190"></canvas>
+</div>
+<button class="tb" id="tl">◀</button><button class="tb" id="tr">▶</button><button class="tb" id="tg">▲</button><button class="tb" id="tb">▼</button><button class="tb" id="th">RĘCZNY</button>
+<script>
+// cache-busting: the browser must never run an old copy of the game code after an update
+const v = Date.now(), im = { imports: { three: './vendor/three.module.js', 'three/addons/': './vendor/jsm/' } };
+for (const f of ['main', 'world', 'car', 'fx']) im.imports[new URL('src/' + f + '.js', location.href).href] = './src/' + f + '.js?v=' + v;
+document.write('<script type="importmap">' + JSON.stringify(im) + '<\/script><script type="module" src="src/main.js?v=' + v + '"><\/script>');
+</script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# raw Sketchfab downloads (the game uses the shrunk copies in cars/)
+modele/
+sfx_src/
+__pycache__/
+data/map_osm_backup.json
+cars/lexus_is300.glb
