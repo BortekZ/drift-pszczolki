@@ -98,9 +98,12 @@
 </div>
 <button class="tb" id="tl">◀</button><button class="tb" id="tr">▶</button><button class="tb" id="tg">▲</button><button class="tb" id="tb">▼</button><button class="tb" id="th">RĘCZNY</button>
 <script>
-// cache-busting: the browser must never run an old copy of the game code after an update
-const v = Date.now(), im = { imports: { three: './vendor/three.module.js', 'three/addons/': './vendor/jsm/' } };
+// cache-busting: the browser must never run an old copy of the game code after an update, but between updates it may
+// keep its cached copy. Version = when this page was published (Last-Modified, new on every GitHub Pages deploy);
+// local dev server: always fresh.
+const v = /^(localhost|127\.0\.0\.1)$/.test(location.hostname) ? Date.now() : (Date.parse(document.lastModified) || Date.now()), im = { imports: { three: './vendor/three.module.js', 'three/addons/': './vendor/jsm/' } };
 for (const f of ['main', 'world', 'car', 'fx']) im.imports[new URL('src/' + f + '.js', location.href).href] = './src/' + f + '.js?v=' + v;
+window.__v = v;
 document.write('<script type="importmap">' + JSON.stringify(im) + '<\/script><script type="module" src="src/main.js?v=' + v + '"><\/script>');
 </script>
 </body>
