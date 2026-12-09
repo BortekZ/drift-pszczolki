@@ -100,7 +100,7 @@
 <script>
 // cache-busting: the browser must never run an old copy of the game code after an update
 const v = Date.now(), im = { imports: { three: './vendor/three.module.js', 'three/addons/': './vendor/jsm/' } };
-for (const f of ['main', 'world', 'car', 'fx']) im.imports[new URL('src/' + f + '.js', location.href).href] = './src/' + f + '.js?v=' + v;
+for (const f of ['main', 'world', 'car', 'fx', 'roadnet']) im.imports[new URL('src/' + f + '.js', location.href).href] = './src/' + f + '.js?v=' + v;
 document.write('<script type="importmap">' + JSON.stringify(im) + '<\/script><script type="module" src="src/main.js?v=' + v + '"><\/script>');
 </script>
 </body>

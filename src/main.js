@@ -1,7 +1,7 @@
 import * as THREE from 'three';
 import { Sky } from 'three/addons/objects/Sky.js';
-import { buildWorld } from './world.js';
-import { CARS, OVERRIDES, loadCarModel, Car } from './car.js';
+import * as worldMod from './world.js';
+import * as carMod from './car.js';
 import { Smoke, Skids, Audio, Flames, Neon, Fireworks } from './fx.js';
 import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
@@ -10,8 +10,11 @@ import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
 import { buildRoadNet } from './roadnet.js';
 
 // URL switches for testing: ?lite (no aerial photos, light car, small shadows: many tabs at once), ?feat=a,b (load only these
-// feature modules), ?car=<id>, ?raf=timeout (keep running in a hidden browser tab, where requestAnimationFrame stops)
-const Q = new URLSearchParams(location.search), LITE = Q.has('lite');
+// feature modules, ?feat= for none), ?car=<id>, ?raf=timeout (keep running in a hidden browser tab, where requestAnimationFrame stops)
+const Q = new URLSearchParams(location.search), LITE = Q.has('lite'), V = new URL(import.meta.url).searchParams.get('v') || '';
+// ?physics=next / ?world=next: test the work-in-progress copies (src/car_next.js, src/world_next.js) without touching the live game
+const { CARS, OVERRIDES, loadCarModel, Car } = Q.get('physics') === 'next' ? await import('./car_next.js?v=' + V) : carMod;
+const { buildWorld } = Q.get('world') === 'next' ? await import('./world_next.js?v=' + V) : worldMod;
 if (Q.get('raf') === 'timeout') window.requestAnimationFrame = cb => setTimeout(() => cb(performance.now()), 16);
 
 const $ = id => document.getElementById(id);
@@ -122,11 +125,14 @@ const ctx = {
   on(name, fn) { (events[name] ||= []).push(fn); }, // 'car' (new Car), 'drive', 'menu', 'reset', 'bank' (points), 'lost', 'crash' (impact m/s)
   css(text) { const el = document.createElement('style'); el.textContent = text; document.head.appendChild(el); return el; },
   hud: $('hud'), menu: $('menu'),
+  npcs: [],     // moving AI: each pushes one {x, z, r, vx, vz, kind} and updates it in place, so they can avoid each other
+  help: [],     // [key, 'opis'] pairs for the help screen
+  mapMarkers: [], // {x, z, color, label} for the big map
 };
 async function loadFeatures() {
   ctx.roadnet = buildRoadNet(world.map.roads);
-  const V = new URL(import.meta.url).searchParams.get('v') || '', only = Q.get('feat');
-  await Promise.all((only ? only.split(',') : FEATS).map(async name => {
+  const only = Q.get('feat');
+  await Promise.all((only !== null ? only.split(',').filter(Boolean) : FEATS).map(async name => {
     try { const f = (await (await import(`./feat/${name}.js?v=${V}`)).init(ctx)) || {}; f.name = name; feats.push(f); }
     catch (e) { console.warn(`[feat ${name}] off:`, e); }
   }));
