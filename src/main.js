@@ -102,10 +102,13 @@ let nitro = 1, fovKick = 0, thrPrev = 0, popT = 0, lastCombo = 1;
 // ---------------- feature modules: src/feat/<name>.js ----------------
 // Each exports init(ctx) -> { update?(dt), afterCamera?(dt), afterRender?(), key?(code, down, event) } (init may be async).
 // They load after the game is already running; one that fails to load or throws is switched off, never the game.
-const FEATS = ['atmosphere', 'fences', 'landmarks', 'shops', 'leisure', 'traffic', 'trains', 'bees', 'races', 'police', 'garage', 'props', 'life', 'ambience', 'camera', 'ui'];
+const FEATS = ['atmosphere', 'fences', 'landmarks', 'shops', 'leisure', 'traffic', 'trains', 'bees', 'police', 'garage', 'props', 'life', 'ambience', 'camera', 'ui'];
+// the player can switch these off in the settings; switched-off modules are not even loaded at the next start
+const OPTIONAL = [['traffic', 'Ruch na drogach'], ['police', 'Policja: fotoradary i pościgi'], ['atmosphere', 'Pora dnia i pogoda']];
+const off = new Set(JSON.parse(localStorage.getItem('psz_off') || '[]'));
 const feats = [], events = {};
 const emit = (name, arg) => (events[name] || []).forEach(f => { try { f(arg); } catch (e) { console.error(`[event ${name}]`, e); } });
-const runFeats = (hook, ...a) => { for (const f of feats) if (f[hook]) try { f[hook](...a); } catch (e) { console.error(`[feat ${f.name}] ${hook} failed, switched off:`, e); f[hook] = null; } };
+const runFeats = (hook, ...a) => { for (const f of feats) if (!f.off && f[hook]) try { f[hook](...a); } catch (e) { console.error(`[feat ${f.name}] ${hook} failed, switched off:`, e); f[hook] = null; } };
 const ctx = {
   THREE, scene, camera, renderer, sky, sun, light, envMap, audio, keys, input, flash, LITE, Q,
   smoke, skids, flames, neon, fireworks,
@@ -113,7 +116,6 @@ const ctx = {
   get mode() { return mode; }, drift, roadnet: null,
   pause: false,       // true: physics, scoring and the chase camera stop (photo mode, replay)
   camOverride: null,  // (camera, dt) => true: a feature drives the camera this frame
-  driftMul: 1,        // drift points multiplier (drift zones)
   fov: 62, mouseSens: 1,
   get quality() { return quality; }, set quality(q) { quality = q; localStorage.setItem('psz_q', q); setupComposer(); },
   get points() { return total; },
@@ -125,18 +127,29 @@ const ctx = {
   on(name, fn) { (events[name] ||= []).push(fn); }, // 'car' (new Car), 'drive', 'menu', 'reset', 'bank' (points), 'lost', 'crash' (impact m/s)
   css(text) { const el = document.createElement('style'); el.textContent = text; document.head.appendChild(el); return el; },
   hud: $('hud'), menu: $('menu'),
+  optional: OPTIONAL,
+  featureOn: name => !off.has(name),
+  async setFeature(name, on) { // settings toggle; a module that can't hide itself (no setEnabled hook) needs a reload to go away
+    if (on) off.delete(name); else off.add(name);
+    localStorage.setItem('psz_off', JSON.stringify([...off]));
+    const f = feats.find(x => x.name === name);
+    if (!f) { if (on) await loadFeature(name); return; }
+    f.off = !on;
+    if (f.setEnabled) f.setEnabled(on); else if (!on) location.reload();
+  },
   npcs: [],     // moving AI: each pushes one {x, z, r, vx, vz, kind} and updates it in place, so they can avoid each other
   help: [],     // [key, 'opis'] pairs for the help screen
   mapMarkers: [], // {x, z, color, label} for the big map
 };
+async function loadFeature(name) {
+  try { const f = (await (await import(`./feat/${name}.js?v=${V}`)).init(ctx)) || {}; f.name = name; feats.push(f); window.__feats[name] = f; }
+  catch (e) { console.warn(`[feat ${name}] off:`, e); }
+}
 async function loadFeatures() {
   ctx.roadnet = buildRoadNet(world.map.roads);
+  window.__feats = {};
   const only = Q.get('feat');
-  await Promise.all((only !== null ? only.split(',').filter(Boolean) : FEATS).map(async name => {
-    try { const f = (await (await import(`./feat/${name}.js?v=${V}`)).init(ctx)) || {}; f.name = name; feats.push(f); }
-    catch (e) { console.warn(`[feat ${name}] off:`, e); }
-  }));
-  window.__feats = Object.fromEntries(feats.map(f => [f.name, f]));
+  await Promise.all((only !== null ? only.split(',').filter(Boolean) : FEATS.filter(n => !off.has(n))).map(loadFeature));
 }
 
 addEventListener('keydown', e => {
@@ -235,7 +248,7 @@ function scoreStep(dt) {
   if (car.hitV > 4) { audio.hit && audio.hit(car.hitV); emit('crash', car.hitV); }
   if (ang > 12 && ang < 120 && kmh > 22) {
     drift.active = true; drift.idle = 0; drift.t += dt;
-    drift.score += dt * kmh * ang * 0.06 * ctx.driftMul;
+    drift.score += dt * kmh * ang * 0.06;
     drift.combo = Math.min(5, 1 + Math.floor(drift.t / 2.5));
   } else if (drift.active) { drift.idle += dt; if (drift.idle > 1.6) bankDrift(); }
 }
