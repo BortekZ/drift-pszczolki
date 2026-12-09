@@ -7,10 +7,16 @@ import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
 import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
 import { SMAAPass } from 'three/addons/postprocessing/SMAAPass.js';
 import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { buildRoadNet } from './roadnet.js';
+
+// URL switches for testing: ?lite (no aerial photos, light car, small shadows: many tabs at once), ?feat=a,b (load only these
+// feature modules), ?car=<id>, ?raf=timeout (keep running in a hidden browser tab, where requestAnimationFrame stops)
+const Q = new URLSearchParams(location.search), LITE = Q.has('lite');
+if (Q.get('raf') === 'timeout') window.requestAnimationFrame = cb => setTimeout(() => cb(performance.now()), 16);
 
 const $ = id => document.getElementById(id);
 const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-renderer.setPixelRatio(Math.min(devicePixelRatio, 1.5));
+renderer.setPixelRatio(LITE ? 1 : Math.min(devicePixelRatio, 1.5));
 renderer.setSize(innerWidth, innerHeight);
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.85;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -52,7 +58,7 @@ const envMap = pmrem.fromScene(envScene, 0.01).texture;
 scene.environment = envMap; scene.environmentIntensity = 0.9;
 scene.fog = new THREE.Fog('#a9c0da', 400, 2400);
 const light = new THREE.DirectionalLight('#ffe2bd', 3.6);
-light.castShadow = true; light.shadow.mapSize.set(4096, 4096);
+light.castShadow = true; light.shadow.mapSize.setScalar(LITE ? 1024 : 4096);
 Object.assign(light.shadow.camera, { left: -60, right: 60, top: 60, bottom: -60, near: 1, far: 400 });
 light.shadow.bias = -0.0002; light.shadow.normalBias = 0.03; light.shadow.radius = 3;
 scene.add(light, light.target);
@@ -82,6 +88,7 @@ function placePhotos() {
 
 // ---------------- state ----------------
 let world, car = null, carModel = null, cfgIdx = Math.min(+(localStorage.getItem('psz_car') || 0), CARS.length - 1);
+{ const want = Q.get('car') || (LITE && 'supra'), i = CARS.findIndex(c => c.id === want); if (i >= 0) cfgIdx = i; }
 const keys = {}, touch = { l: 0, r: 0, g: 0, b: 0, h: 0 };
 let mode = 'menu', camMode = 0, total = +(localStorage.getItem('psz_total') || 0), best = +(localStorage.getItem('psz_best') || 0);
 const drift = { score: 0, combo: 1, t: 0, idle: 0, active: false };
@@ -89,8 +96,46 @@ const smoke = new Smoke(scene), skids = new Skids(scene), audio = new Audio();
 const flames = new Flames(scene), neon = new Neon(scene), fireworks = new Fireworks(scene);
 let nitro = 1, fovKick = 0, thrPrev = 0, popT = 0, lastCombo = 1;
 
+// ---------------- feature modules: src/feat/<name>.js ----------------
+// Each exports init(ctx) -> { update?(dt), afterCamera?(dt), afterRender?(), key?(code, down, event) } (init may be async).
+// They load after the game is already running; one that fails to load or throws is switched off, never the game.
+const FEATS = ['atmosphere', 'fences', 'landmarks', 'shops', 'leisure', 'traffic', 'trains', 'bees', 'races', 'police', 'garage', 'props', 'life', 'ambience', 'camera', 'ui'];
+const feats = [], events = {};
+const emit = (name, arg) => (events[name] || []).forEach(f => { try { f(arg); } catch (e) { console.error(`[event ${name}]`, e); } });
+const runFeats = (hook, ...a) => { for (const f of feats) if (f[hook]) try { f[hook](...a); } catch (e) { console.error(`[feat ${f.name}] ${hook} failed, switched off:`, e); f[hook] = null; } };
+const ctx = {
+  THREE, scene, camera, renderer, sky, sun, light, envMap, audio, keys, input, flash, LITE, Q,
+  smoke, skids, flames, neon, fireworks,
+  get world() { return world; }, get map() { return world.map; }, get car() { return car; }, get carModel() { return carModel; },
+  get mode() { return mode; }, drift, roadnet: null,
+  pause: false,       // true: physics, scoring and the chase camera stop (photo mode, replay)
+  camOverride: null,  // (camera, dt) => true: a feature drives the camera this frame
+  driftMul: 1,        // drift points multiplier (drift zones)
+  fov: 62, mouseSens: 1,
+  get quality() { return quality; }, set quality(q) { quality = q; localStorage.setItem('psz_q', q); setupComposer(); },
+  get points() { return total; },
+  addPoints(n, label, col = '#9dff7a') { // label: undefined = "+n", null = silent
+    total = Math.max(0, total + Math.round(n)); localStorage.setItem('psz_total', total);
+    if (label !== null) flash(label ?? (n >= 0 ? '+' : '') + Math.round(n).toLocaleString('pl-PL'), col);
+  },
+  spend(n) { if (total < n) return false; total -= n; localStorage.setItem('psz_total', total); return true; },
+  on(name, fn) { (events[name] ||= []).push(fn); }, // 'car' (new Car), 'drive', 'menu', 'reset', 'bank' (points), 'lost', 'crash' (impact m/s)
+  css(text) { const el = document.createElement('style'); el.textContent = text; document.head.appendChild(el); return el; },
+  hud: $('hud'), menu: $('menu'),
+};
+async function loadFeatures() {
+  ctx.roadnet = buildRoadNet(world.map.roads);
+  const V = new URL(import.meta.url).searchParams.get('v') || '', only = Q.get('feat');
+  await Promise.all((only ? only.split(',') : FEATS).map(async name => {
+    try { const f = (await (await import(`./feat/${name}.js?v=${V}`)).init(ctx)) || {}; f.name = name; feats.push(f); }
+    catch (e) { console.warn(`[feat ${name}] off:`, e); }
+  }));
+  window.__feats = Object.fromEntries(feats.map(f => [f.name, f]));
+}
+
 addEventListener('keydown', e => {
   keys[e.code] = true; audio.start();
+  runFeats('key', e.code, true, e);
   if (mode !== 'drive') return;
   if (e.code === 'KeyC') camMode = (camMode + 1) % 3;
   if (e.code === 'KeyR') resetToRoad();
@@ -101,7 +146,7 @@ addEventListener('keydown', e => {
   if (e.code === 'KeyH') audio.horn?.(true);
   if (e.code === 'KeyQ') { quality = quality === 'high' ? 'low' : 'high'; localStorage.setItem('psz_q', quality); setupComposer(); flash('Grafika: ' + (quality === 'high' ? 'wysoka' : 'niska'), '#ffd36a'); }
 });
-addEventListener('keyup', e => { keys[e.code] = false; if (e.code === 'KeyH') audio.horn?.(false); });
+addEventListener('keyup', e => { keys[e.code] = false; if (e.code === 'KeyH') audio.horn?.(false); runFeats('key', e.code, false, e); });
 for (const [id, k] of [['tl', 'l'], ['tr', 'r'], ['tg', 'g'], ['tb', 'b'], ['th', 'h']]) {
   const el = $(id);
   el.addEventListener('pointerdown', e => { e.preventDefault(); touch[k] = 1; audio.start(); });
@@ -121,7 +166,7 @@ function input() {
 
 function resetToRoad() {
   const p = world.nearestRoad(car.x, car.z);
-  if (p) car.reset(p.x, p.z, p.yaw); bankDrift(true);
+  if (p) car.reset(p.x, p.z, p.yaw); bankDrift(true); emit('reset');
 }
 
 // ---------------- garage / menu ----------------
@@ -146,7 +191,7 @@ async function selectCar() {
   carModel = model; scene.add(model.group);
   const prev = car; car = new Car(cfg, model);
   if (prev) car.reset(prev.x, prev.z, prev.yaw); else car.reset(world.spawn.x, world.spawn.z, world.spawn.yaw);
-  car.sync();
+  car.sync(); emit('car', car);
   $('loading').classList.add('hide');
   $('wheelwarn').classList.toggle('hide', model.wheelsOk);
 }
@@ -158,8 +203,8 @@ else for (const slot of ['osoba', 'niebo']) $('up_' + slot).onchange = async e =
   b.firstChild.textContent = r?.ok ? 'Gotowe ✓' : 'Nie udało się'; setTimeout(() => b.firstChild.textContent = old, 2500);
   if (r?.ok) loadPhoto(slot);
 };
-function openMenu() { document.exitPointerLock?.(); mode = 'menu'; $('menu').classList.remove('hide'); $('hud').classList.add('hide'); bankDrift(); }
-$('go').onclick = () => { if (!car) return; mode = 'drive'; $('menu').classList.add('hide'); $('hud').classList.remove('hide'); audio.start(); };
+function openMenu() { document.exitPointerLock?.(); mode = 'menu'; $('menu').classList.remove('hide'); $('hud').classList.add('hide'); bankDrift(); emit('menu'); }
+$('go').onclick = () => { if (!car) return; mode = 'drive'; $('menu').classList.add('hide'); $('hud').classList.remove('hide'); audio.start(); emit('drive'); };
 $('flip').onclick = async () => { // escape hatch if a model loads facing backwards
   const id = CARS[cfgIdx].id; OVERRIDES[id] = { flip: !(OVERRIDES[id] && OVERRIDES[id].flip) };
   localStorage.setItem('psz_car_fix', JSON.stringify(OVERRIDES)); location.reload();
@@ -171,8 +216,9 @@ function bankDrift(lost) {
     const pts = Math.round(drift.score * drift.combo); total += pts; best = Math.max(best, pts);
     localStorage.setItem('psz_total', total); localStorage.setItem('psz_best', best);
     flash(`+${pts.toLocaleString('pl-PL')}`, '#9dff7a');
+    emit('bank', pts);
     if (pts >= 3000) { fireworks.show(car.x + Math.sin(car.yaw) * 30, car.z + Math.cos(car.yaw) * 30, Math.min(8, Math.floor(pts / 3000))); audio.boom?.(); }
-  } else if (drift.score > 50 && lost) flash('STRACONE', '#ff6a5a');
+  } else if (drift.score > 50 && lost) { flash('STRACONE', '#ff6a5a'); emit('lost'); }
   Object.assign(drift, { score: 0, combo: 1, t: 0, idle: 0, active: false });
 }
 let flashT = 0;
@@ -180,10 +226,10 @@ function flash(txt, col) { const f = $('flash'); f.textContent = txt; f.style.co
 function scoreStep(dt) {
   const ang = Math.abs(THREE.MathUtils.radToDeg(car.driftAngle)), kmh = car.speed * 3.6;
   if (car.hitV > 4 && drift.active) { audio.hit && audio.hit(car.hitV); bankDrift(true); return; }
-  if (car.hitV > 4) audio.hit && audio.hit(car.hitV);
+  if (car.hitV > 4) { audio.hit && audio.hit(car.hitV); emit('crash', car.hitV); }
   if (ang > 12 && ang < 120 && kmh > 22) {
     drift.active = true; drift.idle = 0; drift.t += dt;
-    drift.score += dt * kmh * ang * 0.06;
+    drift.score += dt * kmh * ang * 0.06 * ctx.driftMul;
     drift.combo = Math.min(5, 1 + Math.floor(drift.t / 2.5));
   } else if (drift.active) { drift.idle += dt; if (drift.idle > 1.6) bankDrift(); }
 }
@@ -197,12 +243,13 @@ const look = { yaw: 0, pitch: 0, idle: 9, ty: 0, tp: 0 };
 renderer.domElement.addEventListener('click', () => { if (mode === 'drive' && !document.pointerLockElement) renderer.domElement.requestPointerLock?.(); });
 addEventListener('mousemove', e => {
   if (document.pointerLockElement !== renderer.domElement) return;
-  look.ty -= e.movementX * 0.0035; look.tp = THREE.MathUtils.clamp(look.tp + e.movementY * 0.0025, -0.2, 0.8); look.idle = 0;
+  look.ty -= e.movementX * 0.0035 * ctx.mouseSens; look.tp = THREE.MathUtils.clamp(look.tp + e.movementY * 0.0025 * ctx.mouseSens, -0.2, 0.8); look.idle = 0;
 });
 renderer.domElement.addEventListener('contextmenu', e => e.preventDefault());
 function updateCamera(dt, snap) {
   const s = car.speed;
   if (window.__camAbs) { camera.position.fromArray(window.__camAbs[0]); camera.lookAt(...window.__camAbs[1]); camera.fov = 60; camera.updateProjectionMatrix(); return; }
+  if (ctx.camOverride && ctx.camOverride(camera, dt)) return;
   if (window.__camFix) { const [ox, oy, oz] = window.__camFix; camera.position.set(car.x + ox, oy, car.z + oz); camera.lookAt(car.x, 0.7, car.z); camera.fov = 40; camera.updateProjectionMatrix(); return; }
   if (mode === 'menu') {
     orbit += dt * 0.25;
@@ -229,7 +276,7 @@ function updateCamera(dt, snap) {
     camLook.set(car.x + Math.sin(cd) * 2, 0.9, car.z + Math.cos(cd) * 2);
     camera.lookAt(camLook);
   }
-  camera.fov = 62 + Math.min(s, 60) * 0.18 + fovKick; camera.updateProjectionMatrix();
+  camera.fov = ctx.fov + Math.min(s, 60) * 0.18 + fovKick; camera.updateProjectionMatrix();
 }
 
 // ---------------- HUD ----------------
@@ -278,9 +325,9 @@ function simulate(dt, inp) {
 function frame(now) {
   const dt = Math.min(0.05, (now - last) / 1000); last = now;
   if (car) {
-    const inp = mode === 'drive' ? input() : { throttle: 0, brake: 0, steer: 0, handbrake: true };
+    const inp = mode === 'drive' && !ctx.pause ? input() : { throttle: 0, brake: 0, steer: 0, handbrake: true };
     for (let i = 0; i < 4; i++) { const [wx, wz] = car.wheelWorld(i); car.surf[i] = world.surface(wx, wz); }
-    simulate(dt, inp);
+    if (!ctx.pause) simulate(dt, inp);
     // nitro (Shift): straight shove along the heading, refills fastest while drifting
     const boost = mode === 'drive' && (keys.ShiftLeft || keys.ShiftRight) && nitro > 0 && inp.throttle > 0 && car.fwd > -1;
     if (boost) { nitro = Math.max(0, nitro - dt * 0.3); const a = 9 * dt; car.vx += Math.sin(car.yaw) * a; car.vz += Math.cos(car.yaw) * a; }
@@ -293,10 +340,11 @@ function frame(now) {
     flames.update(car, boost ? 1 : popT > 0 && Math.random() < 0.6 ? 0.7 : 0, boost);
     neon.update(car, dt); fireworks.update(dt);
     car.sync();
-    if (mode === 'drive') scoreStep(dt);
+    if (mode === 'drive' && !ctx.pause) scoreStep(dt);
+    runFeats('update', dt);
     // smoke & skids from the rear wheels
     let squeal = 0;
-    for (let i = 0; i < 2; i++) {
+    for (let i = 0; i < 2 && !ctx.pause; i++) {
       const s = car.slip[i], [wx, wz] = car.wheelWorld(i), onTarmac = car.surf[i] === 'asphalt';
       const k = Math.max(0, Math.min(1, (s - 1.3) / 2.5)) * Math.min(1, car.speed / 4 + (Math.abs(car.wR * car.R) > 6 ? 1 : 0));
       squeal = Math.max(squeal, onTarmac ? k : 0);
@@ -307,12 +355,14 @@ function frame(now) {
     smoke.update(dt);
     audio.update(car.rpm, mode === 'drive' ? input().throttle : 0, squeal, car.cfg.cyl || 6, car.cfg.red);
     updateCamera(dt);
+    runFeats('afterCamera', dt);
     { const sx = Math.round(car.x / 8) * 8, sz = Math.round(car.z / 8) * 8; // shadow box moves in steps: no shimmering shadow edges while driving
       light.position.set(sx + sun.x * 150, sun.y * 150, sz + sun.z * 150); light.target.position.set(sx, 0, sz); }
     if (mode === 'drive') hud(dt);
   }
   placePhotos();
   if (composer) composer.render(); else renderer.render(scene, camera);
+  runFeats('afterRender');
   autoQuality(dt);
   requestAnimationFrame(frame);
 }
@@ -329,7 +379,7 @@ function autoQuality(dt) {
 (async () => {
   $('loading').textContent = 'Ładuję mapę Pszczółek…';
   const map = await fetch('data/map.json', { cache: 'no-store' }).then(r => r.json());
-  const ortho = map.ortho ? await fetch('data/orto/index.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null) : null;
+  const ortho = map.ortho && !LITE ? await fetch('data/orto/index.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null) : null;
   world = buildWorld(scene, map, ortho);
   setupComposer();
   buildMenu();
@@ -337,9 +387,10 @@ function autoQuality(dt) {
   await selectCar();
   updateCamera(0, true);
   requestAnimationFrame(frame);
+  loadFeatures();
   // test hooks
   window.__g = {
-    get car() { return car; }, world, scene, camera, renderer, drift, CARS,
+    get car() { return car; }, world, scene, camera, renderer, drift, CARS, ctx, feats,
     go: () => $('go').onclick(), input, keys, touch,
     step(sec, inp = {}) { const i = { throttle: 0, brake: 0, steer: 0, handbrake: false, ...inp }; for (let t = 0; t < sec; t += STEP) car.step(STEP, i, world); car.sync(); updateCamera(0, true); },
     render() { renderer.render(scene, camera); },

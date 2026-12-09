@@ -761,7 +761,12 @@ export function buildWorld(scene, map, ortho) {
       forBoxRead(x - r, z - r, x + r, z + r, c => { c.segs.forEach(s => segs.add(s)); c.circ.forEach(s => circ.add(s)); });
       return { segs, circ };
     },
-    counts: { buildings: bi, trees: nT, lamps: nL }
+    counts: { buildings: bi, trees: nT, lamps: nL },
+    // for src/feat/* modules
+    map, lamps, inside, inBuilding,
+    roadAt(x, z) { return roadAt(x, z); }, // {road, d}: nearest road, d = distance past its edge (<0 = on the road)
+    addCircle(x, z, r) { const c = [x, z, r]; forBox(x - r, z - r, x + r, z + r, g => g.circ.push(c)); return c; }, // static obstacle for the car
+    addSeg(x1, z1, x2, z2) { const s = [x1, z1, x2, z2]; forBox(Math.min(x1, x2), Math.min(z1, z2), Math.max(x1, x2), Math.max(z1, z2), g => g.segs.push(s)); return s; },
   };
   function forBoxRead(x1, z1, x2, z2, fn) {
     for (let ix = Math.floor(x1 / CELL); ix <= Math.floor(x2 / CELL); ix++)
