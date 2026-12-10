@@ -1164,7 +1164,7 @@ export function buildWorld(scene, map, ortho) {
     roadAt(x, z) { return roadAt(x, z); }, // {road, d}: nearest road, d = distance past its edge (<0 = on the road)
     addCircle(x, z, r) { obsCache.v = null; const c = [x, z, r]; forBox(x - r, z - r, x + r, z + r, g => g.circ.push(c)); return c; }, // static obstacle for the car
     addSeg(x1, z1, x2, z2) { obsCache.v = null; const s = [x1, z1, x2, z2]; forBox(Math.min(x1, x2), Math.min(z1, z2), Math.max(x1, x2), Math.max(z1, z2), g => g.segs.push(s)); return s; },
-    updateLOD(x, z) { for (const o of lod) o.m.visible = (o.x - x) ** 2 + (o.z - z) ** 2 < o.d2; },
+    updateLOD(x, z, k = 1) { k *= k; for (const o of lod) o.m.visible = (o.x - x) ** 2 + (o.z - z) ** 2 < o.d2 * k; }, // k < 1: shorter view distance (weak PCs)
   };
   function forBoxRead(x1, z1, x2, z2, fn) {
     for (let ix = Math.floor(x1 / CELL); ix <= Math.floor(x2 / CELL); ix++)

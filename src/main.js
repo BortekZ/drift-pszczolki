@@ -18,8 +18,18 @@ const { buildWorld } = Q.get('world') === 'next' ? await import('./world_next.js
 if (Q.get('raf') === 'timeout') window.requestAnimationFrame = cb => setTimeout(() => cb(performance.now()), 16);
 
 const $ = id => document.getElementById(id);
-const renderer = new THREE.WebGLRenderer({ antialias: true, powerPreference: 'high-performance' });
-renderer.setPixelRatio(LITE ? 1 : Math.min(devicePixelRatio, 1.5));
+// graphics level: 'high' | 'low' | 'min' (weak school PCs). First visit: a guess from the GPU name, then autoQuality steps down if it stutters.
+function guessQuality() {
+  try {
+    const gl = document.createElement('canvas').getContext('webgl2'), ext = gl && gl.getExtension('WEBGL_debug_renderer_info');
+    const gpu = ext ? gl.getParameter(ext.UNMASKED_RENDERER_WEBGL) : '';
+    if (!gl || /swiftshader|llvmpipe|software|basic render/i.test(gpu)) return 'min'; // no real GPU
+    if (/intel|hd graphics|uhd|iris|mali|adreno|powervr/i.test(gpu) || (navigator.hardwareConcurrency || 4) <= 4) return 'low';
+  } catch { return 'low'; }
+  return 'high';
+}
+let quality = localStorage.getItem('psz_q') || guessQuality();
+const renderer = new THREE.WebGLRenderer({ antialias: quality !== 'min', powerPreference: 'high-performance' }); // MSAA can only be chosen at start
 renderer.setSize(innerWidth, innerHeight);
 renderer.toneMapping = THREE.ACESFilmicToneMapping; renderer.toneMappingExposure = 0.85;
 renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFShadowMap;
@@ -30,11 +40,18 @@ const camera = new THREE.PerspectiveCamera(62, innerWidth / innerHeight, 0.1, 30
 addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; camera.updateProjectionMatrix(); renderer.setSize(innerWidth, innerHeight); if (composer) composer.setSize(innerWidth, innerHeight); });
 
 // post-processing (high quality): SMAA anti-aliasing (GTAO and bloom removed: they washed the image out). Low quality renders directly.
-let composer = null, quality = localStorage.getItem('psz_q') || 'high';
-function setupComposer() {
+let composer = null;
+const QNAME = { high: 'wysoka', low: 'niska', min: 'minimalna' };
+function setupComposer() { // applies the whole graphics level
   composer = null;
-  const sm = quality === 'high' ? 4096 : 2048; // low quality: a 4x smaller sun shadow map
-  if (light.shadow.mapSize.x !== sm) { light.shadow.mapSize.set(sm, sm); light.shadow.map?.dispose(); light.shadow.map = null; }
+  const min = quality === 'min';
+  renderer.setPixelRatio(min ? 0.6 : quality === 'low' || LITE ? 1 : Math.min(devicePixelRatio, 1.5)); // min: render ~1/3 of the pixels, stretched
+  renderer.setSize(innerWidth, innerHeight);
+  light.castShadow = !min;
+  const sm = LITE ? 1024 : quality === 'high' ? 4096 : 2048; // low quality: a 4x smaller sun shadow map
+  if (!min && light.shadow.mapSize.x !== sm) { light.shadow.mapSize.set(sm, sm); light.shadow.map?.dispose(); light.shadow.map = null; }
+  camera.far = min ? 750 : 3000; camera.updateProjectionMatrix(); // with min, far chunks (trees, lamps, fences...) are culled
+  scene.fog.near = min ? 200 : 400; scene.fog.far = min ? 720 : 2400;
   if (quality !== 'high') return;
   composer = new EffectComposer(renderer);
   composer.addPass(new RenderPass(scene, camera));
@@ -165,7 +182,7 @@ addEventListener('keydown', e => {
   if (e.code === 'KeyN') $('mm').classList.toggle('hide');
   if (e.code === 'KeyU') { neon.m.visible = !neon.m.visible; flash(neon.m.visible ? 'NEON ON' : 'NEON OFF', '#ff4fd8'); }
   if (e.code === 'KeyH') audio.horn?.(true);
-  if (e.code === 'KeyQ') { quality = quality === 'high' ? 'low' : 'high'; localStorage.setItem('psz_q', quality); setupComposer(); flash('Grafika: ' + (quality === 'high' ? 'wysoka' : 'niska'), '#ffd36a'); }
+  if (e.code === 'KeyQ') { quality = { high: 'low', low: 'min', min: 'high' }[quality] || 'high'; localStorage.setItem('psz_q', quality); autoDone = true; setupComposer(); flash('Grafika: ' + QNAME[quality], '#ffd36a'); }
 });
 addEventListener('keyup', e => { keys[e.code] = false; if (e.code === 'KeyH') audio.horn?.(false); runFeats('key', e.code, false, e); });
 for (const [id, k] of [['tl', 'l'], ['tr', 'r'], ['tg', 'g'], ['tb', 'b'], ['th', 'h']]) {
@@ -388,19 +405,24 @@ function frame(now) {
     if (mode === 'drive') hud(dt);
   }
   placePhotos();
-  world.updateLOD(camera.position.x, camera.position.z);
+  world.updateLOD(camera.position.x, camera.position.z, quality === 'min' ? 0.25 : 1);
   if (composer) composer.render(); else renderer.render(scene, camera);
   runFeats('afterRender');
   autoQuality(dt);
   requestAnimationFrame(frame);
 }
 
-// drop to low quality automatically if the machine can't keep ~40 fps
-let fpsT = 0, fpsN = 0, autoDone = !!localStorage.getItem('psz_q');
+// step the graphics down while driving if the machine can't keep ~30 fps (high -> low -> min); a Q press turns this off for the session
+let fpsT = 0, fpsN = 0, autoDone = false;
 function autoQuality(dt) {
-  if (autoDone || mode !== 'drive') return;
+  if (autoDone || mode !== 'drive' || ctx.pause) { fpsT = fpsN = 0; return; }
   fpsT += dt; fpsN++;
-  if (fpsT > 4) { autoDone = true; if (fpsN / fpsT < 40 && quality === 'high') { quality = 'low'; setupComposer(); flash('Grafika: niska (Q zmienia)', '#ffd36a'); } }
+  if (fpsT < 4) return;
+  const fps = fpsN / fpsT; fpsT = fpsN = 0;
+  if (fps < 30 && quality !== 'min') {
+    quality = quality === 'high' ? 'low' : 'min'; localStorage.setItem('psz_q', quality); setupComposer();
+    flash('Grafika: ' + QNAME[quality] + ' (Q zmienia)', '#ffd36a');
+  }
 }
 
 // ---------------- boot ----------------
