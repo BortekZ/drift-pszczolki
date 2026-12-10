@@ -3,7 +3,7 @@ import * as THREE from 'three';
 
 export class Smoke {
   constructor(scene, max = 600) {
-    this.max = max; this.i = 0;
+    this.max = max; this.i = 0; this.wasLive = true; // first update uploads the initial state
     this.p = new Float32Array(max * 3); this.vel = new Float32Array(max * 3);
     this.age = new Float32Array(max).fill(99); this.life = new Float32Array(max).fill(1);
     this.size = new Float32Array(max); this.alpha = new Float32Array(max);
@@ -32,13 +32,17 @@ export class Smoke {
     this.age[i] = 0; this.life[i] = 0.9 + Math.random() * 1.1 * strength; this.size[i] = 0.6;
   }
   update(dt) {
+    let live = 0;
     for (let i = 0; i < this.max; i++) {
       const a = this.age[i] += dt, t = a / this.life[i];
       if (t >= 1) { this.alpha[i] = 0; continue; }
+      live++;
       this.p[i * 3] += this.vel[i * 3] * dt; this.p[i * 3 + 1] += this.vel[i * 3 + 1] * dt; this.p[i * 3 + 2] += this.vel[i * 3 + 2] * dt;
       this.vel[i * 3] *= 1 - dt * 1.5; this.vel[i * 3 + 2] *= 1 - dt * 1.5; this.vel[i * 3 + 1] *= 1 - dt * 0.6;
       this.size[i] = 0.7 + t * 3.2; this.alpha[i] = Math.min(1, a * 6) * (1 - t) * 0.2;
     }
+    if (!live && !this.wasLive) return; // no smoke: nothing changed, skip re-uploading 600 particles every frame
+    this.wasLive = live > 0;
     const g = this.pts.geometry; g.attributes.position.needsUpdate = g.attributes.size.needsUpdate = g.attributes.alpha.needsUpdate = true;
   }
 }
@@ -173,7 +177,7 @@ export class Fireworks {
     this.max = max; this.i = 0; this.p = new Float32Array(max * 3); this.v = new Float32Array(max * 3); this.c = new Float32Array(max * 3); this.age = new Float32Array(max).fill(9);
     const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.BufferAttribute(this.p, 3)); g.setAttribute('color', new THREE.BufferAttribute(this.c, 3));
     this.pts = new THREE.Points(g, new THREE.PointsMaterial({ size: 2.4, map: glowTex, vertexColors: true, depthWrite: false, transparent: true, fog: false, toneMapped: false }) /* normal blend: additive vanishes against a bright day sky */);
-    this.pts.frustumCulled = false; scene.add(this.pts); this.queue = [];
+    this.pts.frustumCulled = false; scene.add(this.pts); this.queue = []; this.wasLive = true; // first update parks all points below ground
   }
   burst(x, y, z, n = 180) {
     const col = new THREE.Color().setHSL(Math.random(), 1, 0.6);
@@ -184,12 +188,16 @@ export class Fireworks {
   }
   show(x, z, count) { for (let k = 0; k < count; k++) this.queue.push({ t: k * 0.35 + Math.random() * 0.2, x: x + (Math.random() - 0.5) * 40, z: z + (Math.random() - 0.5) * 40 }); }
   update(dt) {
-    this.queue = this.queue.filter(q => (q.t -= dt) > 0 || (this.burst(q.x, 28 + Math.random() * 14, q.z), false));
+    if (this.queue.length) this.queue = this.queue.filter(q => (q.t -= dt) > 0 || (this.burst(q.x, 28 + Math.random() * 14, q.z), false));
+    let live = 0;
     for (let i = 0; i < this.max; i++) {
       if (this.age[i] > 2.2) { this.p[i * 3 + 1] = -999; continue; }
+      live++;
       this.age[i] += dt; this.v[i * 3 + 1] -= 6 * dt; const d = Math.exp(-dt * 1.2);
       for (let j = 0; j < 3; j++) { this.v[i * 3 + j] *= d; this.p[i * 3 + j] += this.v[i * 3 + j] * dt; }
     }
+    if (!live && !this.wasLive) return; // no fireworks in the air: skip the upload
+    this.wasLive = live > 0;
     this.pts.geometry.attributes.position.needsUpdate = this.pts.geometry.attributes.color.needsUpdate = true; // colour changes on each burst
   }
 }

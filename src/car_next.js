@@ -519,8 +519,8 @@ export class Car {
     }
   }
   wheelWorld(i) { // contact point of wheel i (0 RR,1 RL,2 FR,3 FL)
-    const w = this.model.wheels.find(w => (w.front ? (w.left ? 3 : 2) : (w.left ? 1 : 0)) === i);
+    const cache = this.wheelOf || (this.wheelOf = []), wh = cache[i] || (cache[i] = this.model.wheels.find(w => (w.front ? (w.left ? 3 : 2) : (w.left ? 1 : 0)) === i));
     const sn = Math.sin(this.yaw), cs = Math.cos(this.yaw);
-    return [this.x + cs * w.cx + sn * w.cz, this.z - sn * w.cx + cs * w.cz];
+    return [this.x + cs * wh.cx + sn * wh.cz, this.z - sn * wh.cx + cs * wh.cz];
   }
 }

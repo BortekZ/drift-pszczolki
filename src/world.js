@@ -159,11 +159,6 @@ export function buildWorld(scene, map, ortho) {
   const near = (x, z) => grid.get(key(Math.floor(x / CELL), Math.floor(z / CELL)));
 
   // ---------- ground texture painted from landuse ----------
-  const S = 4096, sx = S / W, sz = S / H;
-  const gc = document.createElement('canvas'); gc.width = S; gc.height = Math.round(S * H / W);
-  const sy = gc.height / H;
-  const g = gc.getContext('2d');
-  g.fillStyle = '#6f8a40'; g.fillRect(0, 0, gc.width, gc.height);
   const COL = {
     farmland: '#9d9658', grass: '#5f8d36', meadow: '#6f9244', residential: '#5c873a', industrial: '#7b7a72', retail: '#85837b',
     commercial: '#85837b', cemetery: '#4f6b36', forest: '#3b5628', wood: '#3b5628', orchard: '#5e7d3a', allotments: '#6b7e3e',
@@ -174,28 +169,39 @@ export function buildWorld(scene, map, ortho) {
   const order = ['farmland', 'meadow', 'grassland', 'heath', 'farmyard', 'residential', 'industrial', 'commercial', 'retail', 'brownfield', 'quarry', 'railway',
     'allotments', 'orchard', 'cemetery', 'religious', 'grass', 'recreation_ground', 'park', 'garden', 'sports_centre', 'pitch', 'playground', 'scrub', 'forest', 'wood', 'wetland', 'water'];
   const areas = map.areas.filter(a => COL[a.t]).sort((a, b) => order.indexOf(a.t) - order.indexOf(b.t));
-  const tc = (x, z) => [(x - minX) * sx, (z - minZ) * sy];
-  for (const a of areas) {
-    g.beginPath();
-    for (let i = 0; i < a.p.length; i += 2) { const [cx, cy] = tc(a.p[i], a.p[i + 1]); i ? g.lineTo(cx, cy) : g.moveTo(cx, cy); }
-    g.closePath(); g.fillStyle = COL[a.t]; g.fill();
-    if (a.t === 'farmland') { // plough stripes
-      g.save(); g.clip(); g.strokeStyle = 'rgba(60,50,20,0.13)'; g.lineWidth = 2;
-      const ang = rnd() * Math.PI, [cx, cy] = tc(a.p[0], a.p[1]);
-      for (let d = -900; d < 900; d += 5) { g.beginPath(); g.moveTo(cx + Math.cos(ang) * -900 - Math.sin(ang) * d, cy + Math.sin(ang) * -900 + Math.cos(ang) * d); g.lineTo(cx + Math.cos(ang) * 900 - Math.sin(ang) * d, cy + Math.sin(ang) * 900 + Math.cos(ang) * d); g.stroke(); }
-      g.restore();
+  // painted landuse map: only needed without the aerial photo (which replaces it). The farmland stripe angles still
+  // draw from rnd(), so skipping the painting leaves the rest of the village exactly as it was.
+  let groundTex = null;
+  if (ortho) { for (const a of areas) if (a.t === 'farmland') rnd(); }
+  else {
+    const S = 4096, sx = S / W;
+    const gc = document.createElement('canvas'); gc.width = S; gc.height = Math.round(S * H / W);
+    const sy = gc.height / H;
+    const g = gc.getContext('2d');
+    g.fillStyle = '#6f8a40'; g.fillRect(0, 0, gc.width, gc.height);
+    const tc = (x, z) => [(x - minX) * sx, (z - minZ) * sy];
+    for (const a of areas) {
+      g.beginPath();
+      for (let i = 0; i < a.p.length; i += 2) { const [cx, cy] = tc(a.p[i], a.p[i + 1]); i ? g.lineTo(cx, cy) : g.moveTo(cx, cy); }
+      g.closePath(); g.fillStyle = COL[a.t]; g.fill();
+      if (a.t === 'farmland') { // plough stripes
+        g.save(); g.clip(); g.strokeStyle = 'rgba(60,50,20,0.13)'; g.lineWidth = 2;
+        const ang = rnd() * Math.PI, [cx, cy] = tc(a.p[0], a.p[1]);
+        for (let d = -900; d < 900; d += 5) { g.beginPath(); g.moveTo(cx + Math.cos(ang) * -900 - Math.sin(ang) * d, cy + Math.sin(ang) * -900 + Math.cos(ang) * d); g.lineTo(cx + Math.cos(ang) * 900 - Math.sin(ang) * d, cy + Math.sin(ang) * 900 + Math.cos(ang) * d); g.stroke(); }
+        g.restore();
+      }
     }
+    g.lineCap = 'round'; g.lineJoin = 'round';
+    const strokeLine = (p, w, col) => { g.beginPath(); for (let i = 0; i < p.length; i += 2) { const [cx, cy] = tc(p[i], p[i + 1]); i ? g.lineTo(cx, cy) : g.moveTo(cx, cy); } g.strokeStyle = col; g.lineWidth = w * sx; g.stroke(); };
+    for (const w of map.water) strokeLine(w.p, w.w + 2, '#3d5866');
+    for (const r of map.rail) strokeLine(r, 5, '#6b6252');
+    for (const r of map.roads) strokeLine(r.p, r.w + 2.5, '#6e6a5c');
+    for (const b of map.buildings) { // darker soil around houses
+      g.beginPath(); for (let i = 0; i < b.p.length; i += 2) { const [cx, cy] = tc(b.p[i], b.p[i + 1]); i ? g.lineTo(cx, cy) : g.moveTo(cx, cy); }
+      g.fillStyle = 'rgba(40,40,30,0.55)'; g.fill();
+    }
+    groundTex = new THREE.CanvasTexture(gc); groundTex.colorSpace = THREE.SRGBColorSpace; groundTex.anisotropy = 16;
   }
-  g.lineCap = 'round'; g.lineJoin = 'round';
-  const strokeLine = (p, w, col) => { g.beginPath(); for (let i = 0; i < p.length; i += 2) { const [cx, cy] = tc(p[i], p[i + 1]); i ? g.lineTo(cx, cy) : g.moveTo(cx, cy); } g.strokeStyle = col; g.lineWidth = w * sx; g.stroke(); };
-  for (const w of map.water) strokeLine(w.p, w.w + 2, '#3d5866');
-  for (const r of map.rail) strokeLine(r, 5, '#6b6252');
-  for (const r of map.roads) strokeLine(r.p, r.w + 2.5, '#6e6a5c');
-  for (const b of map.buildings) { // darker soil around houses
-    g.beginPath(); for (let i = 0; i < b.p.length; i += 2) { const [cx, cy] = tc(b.p[i], b.p[i + 1]); i ? g.lineTo(cx, cy) : g.moveTo(cx, cy); }
-    g.fillStyle = 'rgba(40,40,30,0.55)'; g.fill();
-  }
-  const groundTex = new THREE.CanvasTexture(gc); groundTex.colorSpace = THREE.SRGBColorSpace; groundTex.anisotropy = 16;
   const detail = canvasTex(256, (c, s) => {
     noise(c, s, '#9e9e9e', 0.35, 9000, 2);
     for (let i = 0; i < 2500; i++) { c.strokeStyle = `rgba(${Math.random() < 0.5 ? '0,0,0' : '255,255,255'},${Math.random() * 0.25})`; c.beginPath(); const x = Math.random() * s, y = Math.random() * s; c.moveTo(x, y); c.lineTo(x + (Math.random() - 0.5) * 3, y - 2 - Math.random() * 4); c.stroke(); }
@@ -1032,36 +1038,49 @@ export function buildWorld(scene, map, ortho) {
   }
   const crown = mergeGeometries(cards);
   const crownMat = weather(new THREE.MeshStandardMaterial({ map: leafTex, alphaTest: 0.5, side: THREE.DoubleSide, roughness: 0.85 }), 'leaf', { snow: 0.75, up: 0.3, wet: 0.25, wetRough: 0.4 });
-  const crowns = new THREE.InstancedMesh(crown, crownMat, nT * 2);
-  const trunk = new THREE.InstancedMesh(new THREE.CylinderGeometry(0.16, 0.24, 1, 6).translate(0, 0.5, 0), new THREE.MeshStandardMaterial({ color: '#4a3b2c', roughness: 1 }), nT);
+  // Instanced vegetation/lamps cut into 300 m chunks: each chunk is frustum-culled on its own (also by the sun's small
+  // shadow box), and chunks past maxD from the camera are hidden by updateLOD (a 1 m bush 800 m away is under a pixel).
+  const VCH = 300, lod = [];
+  const instanced = (geo, mat, list, shadow, recv, maxD) => { // list: [x, z, matrix, colour or null]
+    const groups = new Map();
+    for (const it of list) { const k = Math.floor(it[0] / VCH) * 100003 + Math.floor(it[1] / VCH); let g = groups.get(k); if (!g) groups.set(k, g = []); g.push(it); }
+    for (const g of groups.values()) {
+      const im = new THREE.InstancedMesh(geo, mat, g.length); let cx = 0, cz = 0;
+      g.forEach((it, i) => { im.setMatrixAt(i, it[2]); if (it[3]) im.setColorAt(i, it[3]); cx += it[0] / g.length; cz += it[1] / g.length; });
+      im.castShadow = shadow; im.receiveShadow = recv; scene.add(im);
+      if (maxD) lod.push({ m: im, x: cx, z: cz, d2: (maxD + VCH) ** 2 });
+    }
+  };
+  const trunkGeo = new THREE.CylinderGeometry(0.16, 0.24, 1, 6).translate(0, 0.5, 0), trunkMat = new THREE.MeshStandardMaterial({ color: '#4a3b2c', roughness: 1 });
   const m4 = new THREE.Matrix4(), q = new THREE.Quaternion(), sc = new THREE.Vector3(), ps = new THREE.Vector3(), col = new THREE.Color();
   const GREENS = ['#4f7034', '#5b7d38', '#678a3a', '#446631', '#6f8a40', '#557535', '#7a8f45'];
+  const trunkL = [], crownL = [];
   for (let i = 0; i < nT; i++) {
     const x = trees[i * 2], z = trees[i * 2 + 1], hgt = 6 + rnd() * 9, rad = 2.4 + rnd() * 2.8;
-    m4.compose(ps.set(x, 0, z), q.identity(), sc.set(1 + hgt / 20, hgt * 0.5, 1 + hgt / 20)); trunk.setMatrixAt(i, m4);
+    m4.compose(ps.set(x, 0, z), q.identity(), sc.set(1 + hgt / 20, hgt * 0.5, 1 + hgt / 20)); trunkL.push([x, z, m4.clone(), null]);
     col.set(GREENS[(rnd() * GREENS.length) | 0]);
     for (let k = 0; k < 2; k++) {
       q.setFromAxisAngle(ps.set(0, 1, 0), rnd() * 6.28);
       const r2 = rad * (k ? 0.72 : 1);
       m4.compose(ps.set(x + (k ? (rnd() - 0.5) * 1.5 : 0), hgt * (k ? 0.85 : 0.6), z + (k ? (rnd() - 0.5) * 1.5 : 0)), q, sc.set(r2, r2 * 1.1, r2));
-      crowns.setMatrixAt(i * 2 + k, m4); crowns.setColorAt(i * 2 + k, col.clone().multiplyScalar(0.85 + rnd() * 0.3));
+      crownL.push([x, z, m4.clone(), col.clone().multiplyScalar(0.85 + rnd() * 0.3)]);
     }
     const circ = [x, z, 0.35];
     forBox(x - 1, z - 1, x + 1, z + 1, c => c.circ.push(circ));
   }
-  crowns.castShadow = trunk.castShadow = true; crowns.receiveShadow = true;
-  scene.add(crowns, trunk);
+  instanced(crown, crownMat, crownL, true, true, 2500);
+  instanced(trunkGeo, trunkMat, trunkL, true, false, 1500);
   // bushes / hedges from the photo: low leaf clumps, no trunk, no collision (you can't see them as trees)
   const bush = [], BB = map.bushes || [];
   for (let i = 0; i < BB.length; i += 2) { const x = BB[i], z = BB[i + 1]; if (!inside(x, z) || inBuilding(x, z) || onPavement(x, z, 0.6)) continue; const r = roadAt(x, z); if (r && r.d < 0.8) continue; bush.push(x, z); }
-  const nB = Math.min(bush.length / 2, 12000), bushes = new THREE.InstancedMesh(crown, crownMat, Math.max(1, nB));
+  const nB = Math.min(bush.length / 2, 12000), bushL = [];
   for (let i = 0; i < nB; i++) {
     const j = Math.floor(i * bush.length / 2 / nB) * 2, x = bush[j], z = bush[j + 1], rad = 0.9 + rnd() * 0.8, hgt = 0.7 + rnd() * 0.9;
     q.setFromAxisAngle(ps.set(0, 1, 0), rnd() * 6.28);
-    m4.compose(ps.set(x, hgt * 0.55, z), q, sc.set(rad, hgt * 0.6, rad)); bushes.setMatrixAt(i, m4);
-    bushes.setColorAt(i, col.set(GREENS[(rnd() * GREENS.length) | 0]).multiplyScalar(0.75 + rnd() * 0.25));
+    m4.compose(ps.set(x, hgt * 0.55, z), q, sc.set(rad, hgt * 0.6, rad));
+    bushL.push([x, z, m4.clone(), col.set(GREENS[(rnd() * GREENS.length) | 0]).multiplyScalar(0.75 + rnd() * 0.25).clone()]);
   }
-  bushes.count = nB; bushes.castShadow = true; bushes.receiveShadow = true; scene.add(bushes);
+  instanced(crown, crownMat, bushL, true, true, 800);
 
   const lamps = [];
   for (const r of map.roads) if (r.t === 'primary' || r.t === 'tertiary' || r.t === 'residential') {
@@ -1075,18 +1094,18 @@ export function buildWorld(scene, map, ortho) {
   }
   const nL = lamps.length / 3;
   const poleG = mergeGeometries([new THREE.CylinderGeometry(0.07, 0.11, 7.5, 6).translate(0, 3.75, 0), new THREE.BoxGeometry(0.08, 0.08, 1.6).translate(0, 7.4, -0.8), new THREE.BoxGeometry(0.3, 0.12, 0.6).translate(0, 7.35, -1.5)]);
-  const poles = new THREE.InstancedMesh(poleG, new THREE.MeshStandardMaterial({ color: '#8d9196', metalness: 0.6, roughness: 0.45 }), nL);
+  const poleL = [];
   for (let i = 0; i < nL; i++) {
     const x = lamps[i * 3], z = lamps[i * 3 + 1];
     q.setFromAxisAngle(ps.set(0, 1, 0), -lamps[i * 3 + 2]);
-    m4.compose(ps.set(x, 0, z), q, sc.set(1, 1, 1)); poles.setMatrixAt(i, m4);
+    m4.compose(ps.set(x, 0, z), q, sc.set(1, 1, 1)); poleL.push([x, z, m4.clone(), null]);
     const circ = [x, z, 0.15]; forBox(x - 1, z - 1, x + 1, z + 1, c => c.circ.push(circ));
   }
-  poles.castShadow = true; scene.add(poles);
+  instanced(poleG, new THREE.MeshStandardMaterial({ color: '#8d9196', metalness: 0.6, roughness: 0.45 }), poleL, true, false, 1200);
   // lamp lens under the head: glows at night (world.setNight); the real light sources belong to the atmosphere module
   const lensMat = new THREE.MeshStandardMaterial({ color: '#f4efe4', roughness: 0.3, emissive: '#ffcf8a', emissiveIntensity: 0 });
-  const lenses = new THREE.InstancedMesh(new THREE.BoxGeometry(0.24, 0.05, 0.5).translate(0, 7.27, -1.5), lensMat, nL);
-  for (let i = 0; i < nL; i++) { poles.getMatrixAt(i, m4); lenses.setMatrixAt(i, m4); }
+  const lenses = new THREE.InstancedMesh(new THREE.BoxGeometry(0.24, 0.05, 0.5).translate(0, 7.27, -1.5), lensMat, Math.max(1, nL));
+  poleL.forEach((it, i) => lenses.setMatrixAt(i, it[2]));
   scene.add(lenses);
 
   // ---------- spawn: ul. Łąkowa between no. 30 and 34 (player's choice), facing north ----------
@@ -1113,6 +1132,7 @@ export function buildWorld(scene, map, ortho) {
   for (const r of map.roads) { mpath(r.p); mg.strokeStyle = r.t === 'primary' ? '#f0c060' : r.t === 'track' ? '#6b6352' : '#d8d8d8'; mg.lineWidth = Math.max(2, r.w / MM); mg.stroke(); }
   for (const r of map.rail) { mpath(r); mg.strokeStyle = '#8a7f9a'; mg.lineWidth = 1.5; mg.setLineDash([4, 3]); mg.stroke(); mg.setLineDash([]); }
 
+  const obsCache = { v: null };
   return {
     bounds: { minX, maxX, minZ, maxZ }, spawn, doorSpot, zebras, minimap: { canvas: mm, scale: MM, minX, minZ },
     surface(x, z) { const r = roadAt(x, z); if (!r || r.d > 0) return 'grass'; return r.road.t === 'track' || r.road.s === 'gravel' ? 'gravel' : 'asphalt'; },
@@ -1123,10 +1143,14 @@ export function buildWorld(scene, map, ortho) {
       return best;
     },
     // collision candidates around (x,z): wall segments and round obstacles
-    obstacles(x, z, r) {
+    obstacles(x, z, r) { // called 240x a second: the result is reused while the query covers the same grid cells
+      const ix1 = Math.floor((x - r) / CELL), ix2 = Math.floor((x + r) / CELL), iz1 = Math.floor((z - r) / CELL), iz2 = Math.floor((z + r) / CELL);
+      const o = obsCache;
+      if (o.v && o.ix1 === ix1 && o.ix2 === ix2 && o.iz1 === iz1 && o.iz2 === iz2) return o.v;
       const segs = new Set(), circ = new Set();
       forBoxRead(x - r, z - r, x + r, z + r, c => { c.segs.forEach(s => segs.add(s)); c.circ.forEach(s => circ.add(s)); });
-      return { segs, circ };
+      Object.assign(o, { ix1, ix2, iz1, iz2, v: { segs, circ } });
+      return o.v;
     },
     counts: { buildings: bi, trees: nT, lamps: nL }, stats: { ...stats, ...stats2 },
     // time of day / weather (atmosphere module): k 0..1, uniform changes only
@@ -1138,8 +1162,9 @@ export function buildWorld(scene, map, ortho) {
     // for src/feat/* modules
     map, lamps, inside, inBuilding,
     roadAt(x, z) { return roadAt(x, z); }, // {road, d}: nearest road, d = distance past its edge (<0 = on the road)
-    addCircle(x, z, r) { const c = [x, z, r]; forBox(x - r, z - r, x + r, z + r, g => g.circ.push(c)); return c; }, // static obstacle for the car
-    addSeg(x1, z1, x2, z2) { const s = [x1, z1, x2, z2]; forBox(Math.min(x1, x2), Math.min(z1, z2), Math.max(x1, x2), Math.max(z1, z2), g => g.segs.push(s)); return s; },
+    addCircle(x, z, r) { obsCache.v = null; const c = [x, z, r]; forBox(x - r, z - r, x + r, z + r, g => g.circ.push(c)); return c; }, // static obstacle for the car
+    addSeg(x1, z1, x2, z2) { obsCache.v = null; const s = [x1, z1, x2, z2]; forBox(Math.min(x1, x2), Math.min(z1, z2), Math.max(x1, x2), Math.max(z1, z2), g => g.segs.push(s)); return s; },
+    updateLOD(x, z) { for (const o of lod) o.m.visible = (o.x - x) ** 2 + (o.z - z) ** 2 < o.d2; },
   };
   function forBoxRead(x1, z1, x2, z2, fn) {
     for (let ix = Math.floor(x1 / CELL); ix <= Math.floor(x2 / CELL); ix++)

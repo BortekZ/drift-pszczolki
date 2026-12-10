@@ -33,6 +33,8 @@ addEventListener('resize', () => { camera.aspect = innerWidth / innerHeight; cam
 let composer = null, quality = localStorage.getItem('psz_q') || 'high';
 function setupComposer() {
   composer = null;
+  const sm = quality === 'high' ? 4096 : 2048; // low quality: a 4x smaller sun shadow map
+  if (light.shadow.mapSize.x !== sm) { light.shadow.mapSize.set(sm, sm); light.shadow.map?.dispose(); light.shadow.map = null; }
   if (quality !== 'high') return;
   composer = new EffectComposer(renderer);
   composer.addPass(new RenderPass(scene, camera));
@@ -76,7 +78,7 @@ const photo = {
 photo.osoba.castShadow = true;
 const SKY_DIR = new THREE.Vector3(0.15, 0.24, -1).normalize(); // north, above the horizon
 function loadPhoto(slot) {
-  texLoader.load(`data/${slot}.png?${Date.now()}`, t => {
+  texLoader.load(`data/${slot}.png?v=${window.__v}`, t => {
     t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 8;
     const m = photo[slot], asp = t.image.width / t.image.height;
     m.material.map?.dispose(); m.material.map = t; m.material.needsUpdate = true;
@@ -302,25 +304,31 @@ function updateCamera(dt, snap) {
 const TIERS = [[0, 'DRIFT', '#ffffff'], [1500, 'DOBRY', '#9dff7a'], [4000, 'ŚWIETNY', '#4fd2ff'], [9000, 'SZALONY', '#ffcf3a'], [18000, 'PSZCZÓŁKOWY BÓG', '#ff4fd8']];
 const mmc = $('mm'), mmx = mmc.getContext('2d');
 let nameT = 0;
+// HUD writes go through a cache: the DOM is touched only when a shown value really changes (no layout work every frame)
+const hudEl = {}, hudVal = {};
+const E = id => hudEl[id] || (hudEl[id] = $(id));
+const txt = (id, v) => { if (hudVal[id] !== v) { hudVal[id] = v; E(id).textContent = v; } };
+const sty = (id, k, v) => { const c = id + ' ' + k; if (hudVal[c] !== v) { hudVal[c] = v; if (k[0] === '-') E(id).style.setProperty(k, v); else E(id).style[k] = v; } };
+const pct = v => v.toFixed(1) + '%';
 function hud(dt) {
   const kmh = Math.round(car.speed * 3.6);
-  $('spd').textContent = kmh;
-  $('gear').textContent = car.reverse ? 'R' : (car.speed < 0.5 && !keys.KeyW ? 'N' : car.gear);
-  const rr = car.rpm / car.cfg.red; $('rpmbar').style.width = Math.min(100, rr * 100) + '%'; $('rpmbar').classList.toggle('red', rr > 0.9);
-  $('total').textContent = total.toLocaleString('pl-PL'); $('best').textContent = best.toLocaleString('pl-PL');
-  const d = $('drift');
+  txt('spd', kmh);
+  txt('gear', car.reverse ? 'R' : (car.speed < 0.5 && !keys.KeyW ? 'N' : car.gear));
+  const rr = car.rpm / car.cfg.red; sty('rpmbar', 'width', pct(Math.min(100, rr * 100))); E('rpmbar').classList.toggle('red', rr > 0.9);
+  txt('total', total.toLocaleString('pl-PL')); txt('best', best.toLocaleString('pl-PL'));
+  const d = E('drift');
   if (drift.active || drift.idle > 0) {
     d.classList.remove('hide');
     const pts = drift.score * drift.combo, tier = TIERS.findLast(t => pts >= t[0]), ang = Math.abs(THREE.MathUtils.radToDeg(car.driftAngle));
-    $('dtier').textContent = tier[1]; $('dtier').style.color = tier[2]; d.style.setProperty('--tc', tier[2]);
-    $('dscore').textContent = Math.round(drift.score).toLocaleString('pl-PL'); $('dcombo').textContent = 'x' + drift.combo;
-    $('dfill').style.width = (drift.combo >= 5 ? 100 : (drift.t % 2.5) / 2.5 * 100) + '%';
-    $('dang').style.width = Math.min(100, ang / 70 * 100) + '%'; $('dangv').textContent = Math.round(ang) + '°';
-    d.style.opacity = drift.active ? 1 : 0.55;
+    txt('dtier', tier[1]); sty('dtier', 'color', tier[2]); sty('drift', '--tc', tier[2]);
+    txt('dscore', Math.round(drift.score).toLocaleString('pl-PL')); txt('dcombo', 'x' + drift.combo);
+    sty('dfill', 'width', pct(drift.combo >= 5 ? 100 : (drift.t % 2.5) / 2.5 * 100));
+    sty('dang', 'width', pct(Math.min(100, ang / 70 * 100))); txt('dangv', Math.round(ang) + '°');
+    sty('drift', 'opacity', drift.active ? '1' : '0.55');
     if (drift.combo !== lastCombo) { lastCombo = drift.combo; const c = $('dcombo'); c.classList.remove('pop'); void c.offsetWidth; c.classList.add('pop'); }
   } else { d.classList.add('hide'); lastCombo = 1; }
-  $('nfill').style.width = nitro * 100 + '%';
-  if ((nameT -= dt) < 0) { nameT = 0.5; const n = world.roadName(car.x, car.z); $('street').textContent = n ? 'ul. ' + n : 'Pszczółki'; }
+  sty('nfill', 'width', pct(nitro * 100));
+  if ((nameT -= dt) < 0) { nameT = 0.5; const n = world.roadName(car.x, car.z); txt('street', n ? 'ul. ' + n : 'Pszczółki'); }
   if (flashT > 0) { flashT -= dt; if (flashT <= 0.4) $('flash').style.opacity = Math.max(0, flashT / 0.4); }
   // minimap (rotates with the car)
   const mm = world.minimap, W = mmc.width, sc = 1.6;
@@ -380,6 +388,7 @@ function frame(now) {
     if (mode === 'drive') hud(dt);
   }
   placePhotos();
+  world.updateLOD(camera.position.x, camera.position.z);
   if (composer) composer.render(); else renderer.render(scene, camera);
   runFeats('afterRender');
   autoQuality(dt);
@@ -397,8 +406,9 @@ function autoQuality(dt) {
 // ---------------- boot ----------------
 (async () => {
   $('loading').textContent = 'Ładuję mapę Pszczółek…';
-  const map = await fetch('data/map.json', { cache: 'no-store' }).then(r => r.json());
-  const ortho = map.ortho && !LITE ? await fetch('data/orto/index.json', { cache: 'no-store' }).then(r => r.json()).catch(() => null) : null;
+  // ?v= = this deploy's version (index.html): the browser may cache the 0.9 MB map between visits, but never an old one
+  const map = await fetch('data/map.json?v=' + window.__v).then(r => r.json());
+  const ortho = map.ortho && !LITE ? await fetch('data/orto/index.json?v=' + window.__v).then(r => r.json()).catch(() => null) : null;
   world = buildWorld(scene, map, ortho);
   setupComposer();
   buildMenu();
