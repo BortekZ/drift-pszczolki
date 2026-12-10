@@ -102,7 +102,7 @@ let nitro = 1, fovKick = 0, thrPrev = 0, popT = 0, lastCombo = 1;
 // ---------------- feature modules: src/feat/<name>.js ----------------
 // Each exports init(ctx) -> { update?(dt), afterCamera?(dt), afterRender?(), key?(code, down, event) } (init may be async).
 // They load after the game is already running; one that fails to load or throws is switched off, never the game.
-const FEATS = ['atmosphere', 'fences', 'landmarks', 'shops', 'leisure', 'traffic', 'trains', 'bees', 'police', 'garage', 'props', 'life', 'ambience', 'camera', 'ui'];
+const FEATS = ['fences', 'landmarks', 'shops', 'traffic', 'trains', 'bees', 'garage']; // finished modules only; the rest are added as they pass review
 // the player can switch these off in the settings; switched-off modules are not even loaded at the next start
 const OPTIONAL = [['traffic', 'Ruch na drogach'], ['police', 'Policja: fotoradary i pościgi'], ['atmosphere', 'Pora dnia i pogoda']];
 const off = new Set(JSON.parse(localStorage.getItem('psz_off') || '[]'));

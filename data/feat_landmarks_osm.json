@@ -1,0 +1,599 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-09T21:23:00Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 31528757,
+  "lat": 54.1566669,
+  "lon": 18.6525533,
+  "tags": {
+    "is_in": "gmina Pszczółki, powiat gdański, województwo pomorskie, Poland",
+    "is_in:county": "powiat gdański",
+    "is_in:municipality": "gmina Pszczółki",
+    "is_in:province": "województwo pomorskie",
+    "name": "Żelisławki",
+    "name:de": "Senslau",
+    "old_name:de": "Senslau",
+    "place": "village",
+    "population": "499",
+    "postal_code": "83-032",
+    "source:population": "wikipedia",
+    "wikidata": "Q2705714",
+    "wikipedia": "pl:Żelisławki"
+  }
+},
+{
+  "type": "node",
+  "id": 31530730,
+  "lat": 54.1842400,
+  "lon": 18.6790000,
+  "tags": {
+    "is_in:county": "powiat gdański",
+    "is_in:municipality": "gmina Pszczółki",
+    "is_in:province": "województwo pomorskie",
+    "name": "Skowarcz",
+    "name:de": "Schönwarling",
+    "old_name:de": "Schönwarling",
+    "place": "village",
+    "population": "1425",
+    "postal_code": "83-032",
+    "source:population": "wikipedia",
+    "teryt:rm": "01",
+    "teryt:simc": "0170274",
+    "teryt:stan_na": "2009-01-01",
+    "teryt:updated_by": "teryt2osm combine.py v. 43",
+    "wikidata": "Q7536507",
+    "wikipedia": "pl:Skowarcz"
+  }
+},
+{
+  "type": "node",
+  "id": 31530938,
+  "lat": 54.1542959,
+  "lon": 18.6691023,
+  "tags": {
+    "is_in:county": "powiat gdański",
+    "is_in:municipality": "gmina Pszczółki",
+    "is_in:province": "województwo pomorskie",
+    "name": "Rębielcz",
+    "name:de": "Rambeltsch",
+    "old_name:de": "Rambeltsch",
+    "place": "village",
+    "population": "670",
+    "postal_code": "83-032",
+    "source:population": "wikipedia",
+    "teryt:rm": "01",
+    "teryt:simc": "0170239",
+    "teryt:stan_na": "2009-01-01",
+    "teryt:updated_by": "teryt2osm combine.py v. 43",
+    "wikidata": "Q7386896",
+    "wikipedia": "pl:Rębielcz"
+  }
+},
+{
+  "type": "node",
+  "id": 31530963,
+  "lat": 54.1735247,
+  "lon": 18.6959942,
+  "tags": {
+    "is_in:county": "powiat gdański",
+    "is_in:province": "województwo pomorskie",
+    "name": "Pszczółki",
+    "name:de": "Hohenstein",
+    "place": "village",
+    "population": "4053",
+    "postal_code": "83-032",
+    "source:population": "wikipedia",
+    "teryt:rm": "01",
+    "teryt:simc": "0170222",
+    "teryt:stan_na": "2009-01-01",
+    "teryt:updated_by": "teryt2osm combine.py v. 43",
+    "wikidata": "Q254856",
+    "wikipedia": "pl:Pszczółki (województwo pomorskie)"
+  }
+},
+{
+  "type": "node",
+  "id": 31531871,
+  "lat": 54.1556841,
+  "lon": 18.7093109,
+  "tags": {
+    "name": "Kolnik",
+    "name:de": "Kohling",
+    "old_name:de": "Kohling",
+    "place": "village",
+    "population": "503",
+    "postal_code": "83-032",
+    "source:population": "wikipedia",
+    "teryt:rm": "01",
+    "teryt:simc": "0170216",
+    "teryt:stan_na": "2009-01-01",
+    "teryt:updated_by": "teryt2osm combine.py v. 43",
+    "wikidata": "Q2157981",
+    "wikipedia": "pl:Kolnik"
+  }
+},
+{
+  "type": "node",
+  "id": 1426089534,
+  "lat": 54.1850526,
+  "lon": 18.6824389,
+  "tags": {
+    "name": "Skowarcz",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "station",
+    "railway": "halt",
+    "train": "yes",
+    "wikidata": "Q5475570",
+    "wikipedia": "pl:Skowarcz (przystanek kolejowy)"
+  }
+},
+{
+  "type": "node",
+  "id": 1426276090,
+  "lat": 54.1746028,
+  "lon": 18.7016608,
+  "tags": {
+    "name": "Pszczółki",
+    "name:de": "Hohenstein",
+    "name:ru": "Пшчулки",
+    "name:uk": "Пщулкі",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "Pk",
+    "train": "yes",
+    "wikidata": "Q2258766",
+    "wikipedia": "pl:Pszczółki (stacja kolejowa)"
+  }
+},
+{
+  "type": "node",
+  "id": 1670705861,
+  "lat": 54.1888920,
+  "lon": 18.6495869,
+  "tags": {
+    "name": "Ulkowy",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 1846464129,
+  "lat": 54.1632972,
+  "lon": 18.6489806,
+  "tags": {
+    "name": "Żelisłąwki",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 3009663972,
+  "lat": 54.1816667,
+  "lon": 18.7427778,
+  "tags": {
+    "name": "Kolonia Krzywe Koło",
+    "name:genitive": "Kolonii Krzywego Koła",
+    "place": "hamlet",
+    "source": "PRNG"
+  }
+},
+{
+  "type": "node",
+  "id": 3009665121,
+  "lat": 54.1480556,
+  "lon": 18.7413889,
+  "tags": {
+    "name": "Mały Miłobądz",
+    "name:genitive": "Małego Miłobądza",
+    "place": "isolated_dwelling",
+    "source": "PRNG",
+    "teryt:simc": "0175805",
+    "wikidata": "Q950116",
+    "wikipedia": "pl:Mały Miłobądz"
+  }
+},
+{
+  "type": "node",
+  "id": 3009667771,
+  "lat": 54.1841667,
+  "lon": 18.6888889,
+  "tags": {
+    "name": "Skowarcz-Kolonia",
+    "name:genitive": "Skowarcza-Kolonii",
+    "place": "hamlet",
+    "source": "PRNG"
+  }
+},
+{
+  "type": "node",
+  "id": 3009668352,
+  "lat": 54.1713889,
+  "lon": 18.6588889,
+  "tags": {
+    "is_in:village": "Ulkowy",
+    "name": "Ulkowy Pierwsze",
+    "name:de": "Thärshöhe",
+    "name:genitive": "Ulkowów Pierwszych",
+    "old_name:de": "Thärshöhe",
+    "place": "hamlet",
+    "source": "PRNG"
+  }
+},
+{
+  "type": "node",
+  "id": 3009670261,
+  "lat": 54.1586208,
+  "lon": 18.6518146,
+  "tags": {
+    "name": "Żelisław",
+    "name:genitive": "Żelisławia",
+    "place": "isolated_dwelling",
+    "source": "PRNG",
+    "teryt:simc": "0170245",
+    "wikidata": "Q15994012",
+    "wikipedia": "pl:Żelisław (województwo pomorskie)"
+  }
+},
+{
+  "type": "node",
+  "id": 3955111466,
+  "lat": 54.1841118,
+  "lon": 18.6835066,
+  "tags": {
+    "name": "Skowarcz",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8635746956,
+  "lat": 54.1870883,
+  "lon": 18.7108111,
+  "tags": {
+    "is_in:country": "Poland",
+    "is_in:municipality": "gmina Pszczółki",
+    "is_in:province": "województwo pomorskie",
+    "name": "Ostrowite",
+    "place": "village",
+    "population": "179",
+    "postal_code": "83-032",
+    "source:population": "wikipedia",
+    "teryt:rm": "01",
+    "teryt:simc": "0170280",
+    "wikidata": "Q7107809"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217893,
+  "lat": 54.1480082,
+  "lon": 18.7396155,
+  "tags": {
+    "name": "Miłobądź",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217914,
+  "lat": 54.1745852,
+  "lon": 18.7016327,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217915,
+  "lat": 54.1744965,
+  "lon": 18.7015111,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217916,
+  "lat": 54.1746265,
+  "lon": 18.7016741,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217917,
+  "lat": 54.1747137,
+  "lon": 18.7018031,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929437683,
+  "lat": 54.1859226,
+  "lon": 18.6815212,
+  "tags": {
+    "name": "Skowarcz",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10797691658,
+  "lat": 54.1645999,
+  "lon": 18.6822010,
+  "tags": {
+    "city_limit": "begin",
+    "colour:back": "green",
+    "direction": "220",
+    "name": "Pszczółki",
+    "traffic_sign": "city_limit"
+  }
+},
+{
+  "type": "node",
+  "id": 11077230016,
+  "lat": 54.1487931,
+  "lon": 18.6524591,
+  "tags": {
+    "colour:back": "green",
+    "direction": "245",
+    "name": "Rębielcz",
+    "traffic_sign": "city_limit"
+  }
+},
+{
+  "type": "node",
+  "id": 11077230017,
+  "lat": 54.1549379,
+  "lon": 18.6524345,
+  "tags": {
+    "colour:back": "green",
+    "name": "Żelisławki",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 11077277825,
+  "lat": 54.1575643,
+  "lon": 18.6733136,
+  "tags": {
+    "city_limit": "begin",
+    "colour:back": "green",
+    "direction": "30",
+    "name": "Rębiecz",
+    "traffic_sign": "city_limit"
+  }
+},
+{
+  "type": "node",
+  "id": 11241916265,
+  "lat": 54.1710907,
+  "lon": 18.6464797,
+  "tags": {
+    "city_limit": "begin",
+    "colour:back": "green",
+    "name": "Ulkowy",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 11410461190,
+  "lat": 54.1802833,
+  "lon": 18.6827777,
+  "tags": {
+    "name": "Pszczółki",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 11410461191,
+  "lat": 54.1802593,
+  "lon": 18.6828161,
+  "tags": {
+    "name": "Skowarcz",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 12091531401,
+  "lat": 54.1711464,
+  "lon": 18.6511664,
+  "tags": {
+    "direction": "310",
+    "maxspeed": "60",
+    "traffic_sign": "maxspeed"
+  }
+},
+{
+  "type": "node",
+  "id": 12091531402,
+  "lat": 54.1703030,
+  "lon": 18.6540944,
+  "tags": {
+    "direction": "100",
+    "maxspeed": "60",
+    "traffic_sign": "maxspeed"
+  }
+},
+{
+  "type": "node",
+  "id": 12091531405,
+  "lat": 54.1714820,
+  "lon": 18.6632260,
+  "tags": {
+    "name": "Ulkowy",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "backward"
+  }
+},
+{
+  "type": "node",
+  "id": 12091531406,
+  "lat": 54.1722750,
+  "lon": 18.6725561,
+  "tags": {
+    "name": "Pszczółki",
+    "traffic_sign": "city_limit",
+    "traffic_sign:direction": "forward"
+  }
+},
+{
+  "type": "node",
+  "id": 12091608694,
+  "lat": 54.1731297,
+  "lon": 18.6844157,
+  "tags": {
+    "direction": "270",
+    "maxspeed": "40",
+    "traffic_sign": "maxspeed"
+  }
+},
+{
+  "type": "node",
+  "id": 12570965544,
+  "lat": 54.1514710,
+  "lon": 18.6615569,
+  "tags": {
+    "direction": "135",
+    "maxspeed": "60",
+    "overtaking": "no",
+    "traffic_sign": "PL:B-25;PL:B-33[60]"
+  }
+},
+{
+  "type": "node",
+  "id": 12570965550,
+  "lat": 54.1525079,
+  "lon": 18.6639057,
+  "tags": {
+    "direction": "60",
+    "maxspeed": "60",
+    "overtaking": "no",
+    "traffic_sign": "PL:B-25;PL:B-33[60]"
+  }
+},
+{
+  "type": "node",
+  "id": 14406485781,
+  "lat": 54.1512491,
+  "lon": 18.7127918,
+  "tags": {
+    "direction": "160",
+    "maxspeed": "70",
+    "overtaking": "no",
+    "traffic_sign": "PL:B-25;PL:B-33[70]"
+  }
+},
+{
+  "type": "node",
+  "id": 14406485782,
+  "lat": 54.1542943,
+  "lon": 18.7113587,
+  "tags": {
+    "direction": "175",
+    "maxspeed": "70",
+    "overtaking": "no",
+    "traffic_sign": "PL:B-25;PL:B-33[70]"
+  }
+},
+{
+  "type": "node",
+  "id": 14406485788,
+  "lat": 54.1662276,
+  "lon": 18.7053312,
+  "tags": {
+    "colour:back": "white",
+    "direction": "150",
+    "traffic_sign": "PL:D-42"
+  }
+},
+{
+  "type": "node",
+  "id": 14406485789,
+  "lat": 54.1661738,
+  "lon": 18.7051476,
+  "tags": {
+    "colour:back": "white",
+    "direction": "330",
+    "traffic_sign": "PL:D-43"
+  }
+},
+{
+  "type": "node",
+  "id": 14406485794,
+  "lat": 54.1646341,
+  "lon": 18.6821035,
+  "tags": {
+    "city_limit": "end",
+    "colour:back": "green",
+    "direction": "40",
+    "name": "Pszczółki",
+    "traffic_sign": "city_limit"
+  }
+},
+{
+  "type": "node",
+  "id": 14406485796,
+  "lat": 54.1572213,
+  "lon": 18.6728194,
+  "tags": {
+    "colour:back": "white",
+    "direction": "30",
+    "traffic_sign": "PL:D-42"
+  }
+},
+{
+  "type": "node",
+  "id": 14406665305,
+  "lat": 54.1526326,
+  "lon": 18.6642594,
+  "tags": {
+    "colour:back": "white",
+    "direction": "50",
+    "traffic_sign": "PL:D-43"
+  }
+}
+
+  ]
+}

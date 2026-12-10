@@ -298,6 +298,7 @@ const G = 9.81;
 const GEARS = [3.55, 2.2, 1.55, 1.2, 0.98, 0.8], FINAL = 3.73, REV = 3.4;
 const SURF = { asphalt: { mu: 1.08, drag: 0 }, gravel: { mu: 0.72, drag: 120 }, grass: { mu: 0.62, drag: 260 } };
 // normalised combined-slip curve: rises to 1 at s=1, settles to ~0.8 when sliding
+const KP = 0.09, AP = Math.tan(THREE.MathUtils.degToRad(7.5)); // peak longitudinal slip ratio, peak slip angle
 const DRIFT_DAMP = 1.8; // drift-mode slide-rate damping (1/s)
 const FUN = 1.6; // arcade power boost: real figures felt sluggish on a keyboard
 const curve = s => s < 1 ? Math.sin(s * Math.PI / 2) : 0.8 + 0.2 * Math.exp(-(s - 1) * 1.6);
@@ -309,6 +310,8 @@ export class Car {
     this.a = this.L * 0.49; this.b = this.L - this.a; this.h = 0.48;
     this.I = this.m * (model.length ** 2 + model.width ** 2) / 12 * 0.78;
     this.lock = THREE.MathUtils.degToRad(48);
+    this.tune = { power: 1, grip: 1, steer: 1, brake: 1, mass: 1 }; // garage upgrades (multipliers, read live)
+    this.env = { grip: 1 }; // weather
     this.reset(0, 0, 0);
   }
   reset(x, z, yaw) {
@@ -326,18 +329,22 @@ export class Car {
     const sn = Math.sin(this.yaw), cs = Math.cos(this.yaw);
     let u = sn * this.vx + cs * this.vz, v = cs * this.vx - sn * this.vz; // local: forward, left
     const spd = Math.hypot(u, v);
+    const tn = this.tune, kPow = tn.power ?? 1, kBrk = tn.brake ?? 1, kSt = tn.steer ?? 1, kMu = (tn.grip ?? 1) * (this.env.grip ?? 1);
+    const m = this.m * (tn.mass ?? 1), Iz = this.I * (tn.mass ?? 1);
 
-    // reverse / gear logic for brake key
-    if (inp.brake > 0 && u < 0.8 && !this.reverse && inp.throttle === 0) this.reverse = true;
+    // reverse / gear logic for brake key: only when (nearly) stopped, not in a slow-forward big-angle slide
+    if (inp.brake > 0 && spd < 1.5 && u < 0.8 && !this.reverse && inp.throttle === 0) this.reverse = true;
     if (this.reverse && (inp.throttle > 0 || u > 1.5)) this.reverse = false;
-    const thr = this.reverse ? inp.brake : inp.throttle;
+    // arcade: the brake pedal wins over the throttle while rolling forward (W+S = brake, no drive torque)
+    const brakeWins = !this.reverse && inp.brake > 0 && u > 0.5;
+    const thr = this.reverse ? inp.brake : brakeWins ? 0 : inp.throttle;
     const brk = this.reverse ? (u < -0.5 ? inp.throttle : 0) : inp.brake;
 
     // steering: input + automatic counter-steer toward the front axle's travel direction
     const vfx = v + this.r * this.a, align = spd > 2 ? Math.atan2(vfx, Math.max(Math.abs(u), 0.5)) * Math.sign(u || 1) : 0;
     // input adds a slip angle on top of the counter-steer: big lock when slow, ~14° beyond the travel line at speed
-    const inputLock = Math.max(Math.max(0.14, 0.3 - spd * 0.004), this.lock * (1 - spd / 15)); // less extra lock at speed: full A/D at 80+ no longer spins
-    const target = THREE.MathUtils.clamp(align + inp.steer * inputLock, -this.lock, this.lock);
+    const lock = this.lock * kSt, inputLock = Math.max(Math.max(0.14, 0.3 - spd * 0.004) * kSt, lock * (1 - spd / 15)); // less extra lock at speed: full A/D at 80+ no longer spins
+    const target = THREE.MathUtils.clamp(align + inp.steer * inputLock, -lock, lock);
     const rate = Math.abs(inp.steer) > 0.05 ? 7 : 10;
     this.steer += THREE.MathUtils.clamp(target - this.steer, -rate * dt, rate * dt);
     const d = this.steer;
@@ -359,14 +366,15 @@ export class Car {
     let Te = 0;
     if (this.shiftT > 0) Te = 0;
     else if (wheelRpm > this.cfg.red) Te = -this.cfg.nm * 0.2; // limiter
-    else Te = thr > 0 ? this.torque(this.rpm) * thr : -this.cfg.nm * 0.12 * (this.rpm / this.cfg.red);
+    else Te = thr > 0 ? this.torque(this.rpm) * thr * kPow : -this.cfg.nm * 0.12 * (this.rpm / this.cfg.red);
     if (wheelRpm < 50 && thr === 0) Te = 0;
     let Tdrive = Te * ratio * 0.88;
     // light traction control: straight & no steering -> keep wheelspin small; steering/handbrake/sliding lets it loose
     // steering alone must not break the rear loose (W+A just turns); handbrake or an existing >17° slide lets it drift
     // drift mode starts with the handbrake and ends once the car is straight again for 0.6 s
     const slide = Math.abs(Math.atan2(v, Math.abs(u) + 0.5));
-    if ((inp.handbrake && spd > 4) || (slide > 0.3 && spd > 8)) this.driftT = 0.6; // handbrake or a real power slide else if (slide < 0.14) this.driftT = (this.driftT || 0) - dt;
+    if ((inp.handbrake && spd > 4) || (slide > 0.3 && spd > 8)) this.driftT = 0.6; // handbrake or a real power slide
+    else if (slide < 0.14 || spd < 4) this.driftT = (this.driftT || 0) - dt;
     const loose = inp.handbrake ? 1 : this.driftT > 0 ? Math.min(1, Math.max(0, slide - 0.15) * 4 + 0.3) : 0;
     // grip mode keeps rear wheelspin under the peak so the tyres still have side grip left for cornering
     if (loose > 0) { const skTarget = 1.2 + loose * 6; this.tcK = 1; if (Te > 0 && this.skR > skTarget) Tdrive *= THREE.MathUtils.clamp(1 - (this.skR - skTarget) * 0.35, 0.2, 1); }
@@ -376,14 +384,13 @@ export class Car {
     }
 
     // loads with weight transfer (uses last step's accelerations)
-    const m = this.m, h = this.h, L = this.L, T = this.T;
+    const h = this.h, L = this.L, T = this.T;
     const Ff = m * G * this.b / L - m * this.ax * h / L, Fr = m * G * this.a / L + m * this.ax * h / L;
     const latT = m * this.ay * h / T; // +ay = left accel -> load on right wheels
     const Fz = [Fr / 2 + latT * 0.55, Fr / 2 - latT * 0.55, Ff / 2 + latT * 0.45, Ff / 2 - latT * 0.45].map(f => Math.max(80, f)); // RR, RL, FR, FL
     const pos = [[-T / 2, -this.b], [T / 2, -this.b], [-T / 2, this.a], [T / 2, this.a]]; // [x(left+), z(fwd)]
 
-    let Fx = 0, Fzl = 0, Tq = 0, rearFx = 0, rearK = 0, skSum = 0, skMin = 1e9;
-    const KP = 0.09, AP = Math.tan(THREE.MathUtils.degToRad(7.5));
+    let Fx = 0, Fzl = 0, Tq = 0, rearFx = 0, rearK = 0, skSum = 0, skMin = 1e9, rearWu = 0, rearDen = 0, rearSa = 0;
     for (let i = 0; i < 4; i++) {
       const [px, pz] = pos[i], front = i >= 2;
       const wvx = v + this.r * pz, wvz = u - this.r * px; // wheel velocity in car frame (left, fwd)
@@ -395,11 +402,12 @@ export class Car {
       const kappa = (w * this.R - wu) / den;
       const tanA = wv / den;
       const sk = kappa / KP, sa = tanA / AP, s = Math.hypot(sk, sa);
-      const mu = surf.mu * Fz[i] * (i < 2 ? (this.driftT > 0 || inp.handbrake ? 1.0 : 1.15) : 1.04); // grip mode: stable rear; drift mode (after handbrake): loose rear
+      const mu = kMu * surf.mu * Fz[i] * (i < 2 ? (this.driftT > 0 || inp.handbrake ? 1.0 : 1.15) : 1.04); // grip mode: stable rear; drift mode (after handbrake): loose rear
       // force direction uses capped wheelspin so a spinning rear still holds a share of side grip (drift stays controllable)
       const skc = THREE.MathUtils.clamp(sk, -2.5, 2.5), sc = Math.hypot(skc, sa);
       let fx = 0, fy = 0;
       if (s > 1e-4) { const F = mu * curve(s); fx = F * skc / sc; fy = -F * sa / sc; }
+      if (brk > 0 && fx * wu < 0) fx *= 1 + (kBrk - 1) * 0.5; // brake upgrade (arcade): braking is grip-limited, so the upgrade adds braking grip
       this.slip[i] = s;
       // dFx/d(omega), for the implicit wheel-speed update below
       const kw = mu * (Math.PI / 2) * Math.max(0.15, Math.cos(Math.min(s, 1) * Math.PI / 2)) / KP * this.R / den;
@@ -409,18 +417,18 @@ export class Car {
       Tq += pz * cfx - px * cfz;
       if (front) {
         // free-rolling front wheel: implicit tyre feedback (stable), then brakes (cannot reverse the wheel)
-        const Iw = 1.4, tb = brk * 2600;
+        const Iw = 1.4, tb = brk * 2600 * kBrk;
         let wn = this.wF[i - 2] - dt / Iw * fx * this.R / (1 + dt * this.R * kw / Iw);
-        wn -= Math.sign(wn) * Math.min(Math.abs(wn), tb / Iw * dt);
+        wn = this.brakeWheel(wn, tb / Iw * dt, wu, den, sa);
         this.wF[i - 2] = wn;
-      } else { rearFx += fx; rearK += kw; skSum += sk; skMin = Math.min(skMin, sk); }
+      } else { rearFx += fx; rearK += kw; skSum += sk; skMin = Math.min(skMin, sk); rearWu += wu / 2; rearDen += den / 2; rearSa = Math.max(rearSa, Math.abs(sa)); }
     }
     // rear axle (locked diff) driven by engine
     {
       const Ieff = 2.4 + 0.25 * ratio * ratio * (this.shiftT > 0 ? 0 : 1);
-      const tb = brk * 1600 * 2 + (inp.handbrake ? 6000 : 0);
       let wn = this.wR + dt / Ieff * (Tdrive - rearFx * this.R) / (1 + dt * this.R * rearK / Ieff);
-      wn -= Math.sign(wn) * Math.min(Math.abs(wn), tb / Ieff * dt);
+      if (inp.handbrake) wn -= Math.sign(wn) * Math.min(Math.abs(wn), 6000 / Ieff * dt); // handbrake locks, no ABS
+      wn = this.brakeWheel(wn, brk * 1600 * 2 * kBrk / Ieff * dt, rearWu, rearDen, rearSa);
       this.wR = wn;
       this.skR = skSum / 2; this.skMin = skMin; // locked axle in a turn: one wheel always slips a bit, only both slipping is wheelspin
     }
@@ -436,13 +444,13 @@ export class Car {
     // drift assist (keyboard-friendly, like Drift Hunters): past ~35° of slide, pull the nose back toward travel
     if (spd > 5 && u > 0) {
       const beta = Math.atan2(v, u), lim = 0.85, ex = Math.abs(beta) - lim; // allow ~50° before pulling back
-      if (ex > 0) Tq += Math.sign(beta) * ex * 12 * this.I; // beta>0: travelling left of the nose -> yaw left
+      if (ex > 0) Tq += Math.sign(beta) * ex * 12 * Iz; // beta>0: travelling left of the nose -> yaw left
     }
     // drift mode: damp how fast the slide angle changes, so the nose follows the travel line smoothly instead of swinging
     const vh = Math.atan2(this.vx, this.vz);
-    if (this.driftT > 0 && spd > 5 && this.vhPrev !== undefined) Tq -= (this.r - Math.atan2(Math.sin(vh - this.vhPrev), Math.cos(vh - this.vhPrev)) / dt) * DRIFT_DAMP * this.I;
+    if (this.driftT > 0 && spd > 5 && this.vhPrev !== undefined) Tq -= (this.r - Math.atan2(Math.sin(vh - this.vhPrev), Math.cos(vh - this.vhPrev)) / dt) * DRIFT_DAMP * Iz;
     this.vhPrev = vh;
-    this.r += Tq / this.I * dt;
+    this.r += Tq / Iz * dt;
     if (spd < 0.3 && thr === 0) { this.r *= 0.9; this.vx *= 0.96; this.vz *= 0.96; }
     this.yaw += this.r * dt;
     this.x += this.vx * dt; this.z += this.vz * dt;
@@ -452,9 +460,19 @@ export class Car {
     this.collide(world);
   }
 
+  // footbrake: slow wheel speed wn by up to dw; ABS keeps a rolling wheel near peak slip instead of locking it.
+  // No ABS in a slide (|sa| > 1.5): a locked wheel scrubs a sideways slide fastest.
+  brakeWheel(wn, dw, wu, den, sa) {
+    if (dw <= 0) return wn;
+    const b = wn - Math.sign(wn) * Math.min(Math.abs(wn), dw);
+    if (Math.abs(sa) > 1.5 || Math.abs(wu) < 3) return b;
+    const lim = (wu - Math.sign(wu) * KP * 0.9 * den) / this.R;
+    return wu > 0 ? Math.max(b, Math.min(wn, lim)) : Math.min(b, Math.max(wn, lim));
+  }
+
   collide(world) {
     if (!world) return;
-    const sn = Math.sin(this.yaw), cs = Math.cos(this.yaw);
+    const sn = Math.sin(this.yaw), cs = Math.cos(this.yaw), m = this.m * (this.tune.mass ?? 1), Iz = this.I * (this.tune.mass ?? 1);
     const len = this.model.length, wd = this.model.width, r = wd / 2 * 0.95;
     const offs = [-(len / 2 - r), 0, len / 2 - r];
     const { segs, circ } = world.obstacles(this.x, this.z, len);
@@ -468,10 +486,10 @@ export class Car {
         const vpx = this.vx + this.r * rz, vpz = this.vz - this.r * rx;
         const vn = vpx * nx + vpz * nz;
         if (vn >= 0) return;
-        const j = -(1.25 * vn) / (1 / this.m + c * c / this.I);
-        this.vx += j * nx / this.m; this.vz += j * nz / this.m; this.r += c * j / this.I;
-        const tx = -nz, tz = nx, vt = vpx * tx + vpz * tz, jt = THREE.MathUtils.clamp(-vt * this.m * 0.5, -0.3 * j, 0.3 * j);
-        this.vx += jt * tx / this.m; this.vz += jt * tz / this.m;
+        const j = -(1.25 * vn) / (1 / m + c * c / Iz);
+        this.vx += j * nx / m; this.vz += j * nz / m; this.r += c * j / Iz;
+        const tx = -nz, tz = nx, vt = vpx * tx + vpz * tz, jt = THREE.MathUtils.clamp(-vt * m * 0.5, -0.3 * j, 0.3 * j);
+        this.vx += jt * tx / m; this.vz += jt * tz / m;
         this.hitV = Math.max(this.hitV, -vn);
       };
       for (const s of segs) {

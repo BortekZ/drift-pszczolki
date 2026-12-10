@@ -1,0 +1,6009 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-09T21:23:59Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 2226460443,
+  "lat": 54.1705000,
+  "lon": 18.6886700,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "29",
+    "addr:postcode": "83-032",
+    "addr:street": "Szkolna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226460885,
+  "lat": 54.1568459,
+  "lon": 18.6500066,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "5B",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "28B",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226460928,
+  "lat": 54.1550177,
+  "lon": 18.7109977,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "50/2",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461020,
+  "lat": 54.1549657,
+  "lon": 18.7109793,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "50/3",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461109,
+  "lat": 54.1876400,
+  "lon": 18.6963000,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Klimatyczna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461307,
+  "lat": 54.1862900,
+  "lon": 18.6873400,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "19",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461584,
+  "lat": 54.1566184,
+  "lon": 18.6507938,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "3A",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "27A",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461637,
+  "lat": 54.1730200,
+  "lon": 18.7174100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "62",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461726,
+  "lat": 54.1594893,
+  "lon": 18.6505904,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "31",
+    "addr:postcode": "83-032",
+    "addr:street": "Pałacowa",
+    "entrance": "yes",
+    "old_addr:housenumber": "14",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461748,
+  "lat": 54.1568211,
+  "lon": 18.6494765,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "7B",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "29B",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461855,
+  "lat": 54.1896500,
+  "lon": 18.6752400,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "70",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226461929,
+  "lat": 54.1582800,
+  "lon": 18.7083500,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "45",
+    "addr:postcode": "83-032",
+    "addr:street": "Dębowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462036,
+  "lat": 54.1690400,
+  "lon": 18.6873800,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "21",
+    "addr:postcode": "83-032",
+    "addr:street": "Lipowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462045,
+  "lat": 54.1562449,
+  "lon": 18.7091529,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462105,
+  "lat": 54.1566424,
+  "lon": 18.6513792,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "1B",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "26B",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462252,
+  "lat": 54.1865400,
+  "lon": 18.6915200,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462281,
+  "lat": 54.1762157,
+  "lon": 18.6875722,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "18",
+    "addr:postcode": "83-032",
+    "addr:street": "Adama Mickiewicza",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462444,
+  "lat": 54.1822500,
+  "lon": 18.7092400,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Przemysłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462473,
+  "lat": 54.1718400,
+  "lon": 18.7133100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Polna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462532,
+  "lat": 54.1662700,
+  "lon": 18.6969400,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "19",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462539,
+  "lat": 54.1720100,
+  "lon": 18.6789800,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "8",
+    "addr:postcode": "83-032",
+    "addr:street": "Miodowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462630,
+  "lat": 54.1671900,
+  "lon": 18.7049700,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Przy Wiatraku",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462662,
+  "lat": 54.1653798,
+  "lon": 18.6973632,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "25",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462692,
+  "lat": 54.1687900,
+  "lon": 18.7027300,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "17A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462981,
+  "lat": 54.1841450,
+  "lon": 18.6712197,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226462997,
+  "lat": 54.1734984,
+  "lon": 18.6787624,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Marii Konopnickiej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226463321,
+  "lat": 54.1899400,
+  "lon": 18.6944700,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Platynowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226463564,
+  "lat": 54.1539000,
+  "lon": 18.7059400,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226463707,
+  "lat": 54.1856700,
+  "lon": 18.6744300,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "32",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226463957,
+  "lat": 54.1811066,
+  "lon": 18.6737831,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "16",
+    "addr:postcode": "83-032",
+    "addr:street": "Polna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226464110,
+  "lat": 54.1897100,
+  "lon": 18.6957900,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Platynowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226464120,
+  "lat": 54.1852400,
+  "lon": 18.6840300,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "12A",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226464130,
+  "lat": 54.1895400,
+  "lon": 18.6933100,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226464548,
+  "lat": 54.1872500,
+  "lon": 18.7022900,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Klimatyczna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226464569,
+  "lat": 54.1567163,
+  "lon": 18.6501266,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "5A",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "28A",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226464754,
+  "lat": 54.1740300,
+  "lon": 18.6922100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Cypriana Kamila Norwida",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465080,
+  "lat": 54.1747400,
+  "lon": 18.7003100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Dworcowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465180,
+  "lat": 54.1737400,
+  "lon": 18.7124700,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Bałtycka",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465275,
+  "lat": 54.1881100,
+  "lon": 18.7103400,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Przemysłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465494,
+  "lat": 54.1878000,
+  "lon": 18.6758500,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465729,
+  "lat": 54.1566954,
+  "lon": 18.6495946,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "7A",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "29A",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465817,
+  "lat": 54.1843335,
+  "lon": 18.6887839,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465879,
+  "lat": 54.1848800,
+  "lon": 18.6811800,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226465940,
+  "lat": 54.1899300,
+  "lon": 18.6957200,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Platynowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466007,
+  "lat": 54.1898500,
+  "lon": 18.6914000,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "22",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466198,
+  "lat": 54.1515200,
+  "lon": 18.7059200,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "17",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466318,
+  "lat": 54.1742000,
+  "lon": 18.6975600,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "13A",
+    "addr:postcode": "83-032",
+    "addr:street": "Kościelna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466326,
+  "lat": 54.1674800,
+  "lon": 18.7053100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Przy Wiatraku",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466389,
+  "lat": 54.1709719,
+  "lon": 18.6963046,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Klonowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466391,
+  "lat": 54.1892200,
+  "lon": 18.6943900,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466616,
+  "lat": 54.1724700,
+  "lon": 18.6977000,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466795,
+  "lat": 54.1725900,
+  "lon": 18.7013800,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "37",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226466932,
+  "lat": 54.1896100,
+  "lon": 18.6928500,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "16",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226467091,
+  "lat": 54.1726274,
+  "lon": 18.6789117,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "47",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226467431,
+  "lat": 54.1700900,
+  "lon": 18.6860900,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Elizy Orzeszkowej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226467716,
+  "lat": 54.1869800,
+  "lon": 18.6729100,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "20",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226467817,
+  "lat": 54.1522542,
+  "lon": 18.7059100,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226467873,
+  "lat": 54.1876234,
+  "lon": 18.6921143,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "41A",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226467909,
+  "lat": 54.1819600,
+  "lon": 18.6766900,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Modrzewiowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226468107,
+  "lat": 54.1713005,
+  "lon": 18.6812485,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Miodowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226468262,
+  "lat": 54.1897900,
+  "lon": 18.6953600,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Platynowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226468541,
+  "lat": 54.1726400,
+  "lon": 18.6907000,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Janusza Korczaka",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226468646,
+  "lat": 54.1898600,
+  "lon": 18.6949200,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Platynowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226468805,
+  "lat": 54.1897900,
+  "lon": 18.6965400,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Platynowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226469236,
+  "lat": 54.1848100,
+  "lon": 18.6806500,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226469395,
+  "lat": 54.1859400,
+  "lon": 18.7099400,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Przemysłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226469558,
+  "lat": 54.1732700,
+  "lon": 18.6779700,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Marii Konopnickiej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226469595,
+  "lat": 54.1823103,
+  "lon": 18.6901584,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "19",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwiatowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226469787,
+  "lat": 54.1763100,
+  "lon": 18.7000100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Fabryczna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226469883,
+  "lat": 54.1680300,
+  "lon": 18.7056900,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Przy Wiatraku",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226470007,
+  "lat": 54.1869000,
+  "lon": 18.6910200,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226470051,
+  "lat": 54.1687700,
+  "lon": 18.6962100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Kasztanowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226470475,
+  "lat": 54.1682800,
+  "lon": 18.6932100,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "23",
+    "addr:postcode": "83-032",
+    "addr:street": "Macieja Rataja",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226470738,
+  "lat": 54.1802536,
+  "lon": 18.6809768,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Akacjowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226470852,
+  "lat": 54.1730200,
+  "lon": 18.7179600,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "64",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226470863,
+  "lat": 54.1578539,
+  "lon": 18.6511006,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "6A",
+    "addr:postcode": "83-032",
+    "addr:street": "Wspólna",
+    "entrance": "staircase",
+    "old_addr:housenumber": "5B",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226471084,
+  "lat": 54.1731200,
+  "lon": 18.7028600,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Dworcowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226471597,
+  "lat": 54.1511200,
+  "lon": 18.7059200,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "19",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226471643,
+  "lat": 54.1863826,
+  "lon": 18.6744225,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "23",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226471898,
+  "lat": 54.1703900,
+  "lon": 18.6892000,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Lipowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226472025,
+  "lat": 54.1846226,
+  "lon": 18.6753052,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1D",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226472252,
+  "lat": 54.1861000,
+  "lon": 18.6873600,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226472418,
+  "lat": 54.1873239,
+  "lon": 18.6742895,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226472690,
+  "lat": 54.1550602,
+  "lon": 18.7110076,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "50/1",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226472722,
+  "lat": 54.1875500,
+  "lon": 18.6743700,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226472921,
+  "lat": 54.1549500,
+  "lon": 18.7089200,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226472981,
+  "lat": 54.1736302,
+  "lon": 18.6804699,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Marii Konopnickiej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473121,
+  "lat": 54.1874500,
+  "lon": 18.6738800,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473337,
+  "lat": 54.1737300,
+  "lon": 18.7131200,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Bałtycka",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473395,
+  "lat": 54.1699100,
+  "lon": 18.6974700,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473438,
+  "lat": 54.1539400,
+  "lon": 18.7044500,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Akacjowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473442,
+  "lat": 54.1893400,
+  "lon": 18.6751100,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "68",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473455,
+  "lat": 54.1891100,
+  "lon": 18.6951100,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473506,
+  "lat": 54.1520800,
+  "lon": 18.7060600,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473512,
+  "lat": 54.1731200,
+  "lon": 18.6864800,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473513,
+  "lat": 54.1704700,
+  "lon": 18.6975600,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473518,
+  "lat": 54.1846000,
+  "lon": 18.6793200,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473550,
+  "lat": 54.1871800,
+  "lon": 18.6907300,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "37",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473610,
+  "lat": 54.1567378,
+  "lon": 18.6506798,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "3B",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "27B",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473643,
+  "lat": 54.1696200,
+  "lon": 18.6881500,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "19",
+    "addr:postcode": "83-032",
+    "addr:street": "Lipowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473672,
+  "lat": 54.1565106,
+  "lon": 18.6514989,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "1A",
+    "addr:postcode": "83-032",
+    "addr:street": "Rycerska",
+    "entrance": "staircase",
+    "old_addr:housenumber": "26A",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473755,
+  "lat": 54.1834000,
+  "lon": 18.7097300,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:housenumber": "8",
+    "addr:postcode": "83-032",
+    "addr:street": "Przemysłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473769,
+  "lat": 54.1729300,
+  "lon": 18.6792800,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "44",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473815,
+  "lat": 54.1849300,
+  "lon": 18.6901200,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473827,
+  "lat": 54.1505500,
+  "lon": 18.7059400,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "21",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226473988,
+  "lat": 54.1765696,
+  "lon": 18.6880550,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "27",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474000,
+  "lat": 54.1737400,
+  "lon": 18.7127900,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Bałtycka",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474006,
+  "lat": 54.1740200,
+  "lon": 18.6913600,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Cypriana Kamila Norwida",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474007,
+  "lat": 54.1682870,
+  "lon": 18.6953472,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "14B",
+    "addr:postcode": "83-032",
+    "addr:street": "Kasztanowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474075,
+  "lat": 54.1724200,
+  "lon": 18.7037300,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "38",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474189,
+  "lat": 54.1725900,
+  "lon": 18.6772000,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "55",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474260,
+  "lat": 54.1877200,
+  "lon": 18.6742900,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474391,
+  "lat": 54.1843500,
+  "lon": 18.6712400,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "24",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474403,
+  "lat": 54.1844300,
+  "lon": 18.6892700,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474430,
+  "lat": 54.1883057,
+  "lon": 18.6755428,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "29",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474438,
+  "lat": 54.1896400,
+  "lon": 18.6747600,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "72",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474585,
+  "lat": 54.1735747,
+  "lon": 18.6796871,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "8",
+    "addr:postcode": "83-032",
+    "addr:street": "Marii Konopnickiej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474635,
+  "lat": 54.1534000,
+  "lon": 18.7060900,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474638,
+  "lat": 54.1871200,
+  "lon": 18.6912800,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "28",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474677,
+  "lat": 54.1894700,
+  "lon": 18.6937600,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474685,
+  "lat": 54.1858500,
+  "lon": 18.7063000,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Klimatyczna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474689,
+  "lat": 54.1891800,
+  "lon": 18.6955400,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474698,
+  "lat": 54.1764548,
+  "lon": 18.6882738,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "25",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474713,
+  "lat": 54.1712715,
+  "lon": 18.6881652,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Pogodna",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474728,
+  "lat": 54.1849200,
+  "lon": 18.6817500,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474771,
+  "lat": 54.1701089,
+  "lon": 18.6998525,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "8/2",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474775,
+  "lat": 54.1519700,
+  "lon": 18.7079600,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474790,
+  "lat": 54.1803776,
+  "lon": 18.6814294,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Akacjowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474795,
+  "lat": 54.1875300,
+  "lon": 18.6773700,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "60",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474801,
+  "lat": 54.1540400,
+  "lon": 18.7063000,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Leszczynowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474829,
+  "lat": 54.1875800,
+  "lon": 18.6776300,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "62",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474837,
+  "lat": 54.1894000,
+  "lon": 18.6942000,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474838,
+  "lat": 54.1815036,
+  "lon": 18.6793552,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "23",
+    "addr:postcode": "83-032",
+    "addr:street": "Akacjowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474858,
+  "lat": 54.1730124,
+  "lon": 18.6861832,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "17",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474860,
+  "lat": 54.1727900,
+  "lon": 18.6775900,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "52",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474929,
+  "lat": 54.1700772,
+  "lon": 18.6997553,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "8/1",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474953,
+  "lat": 54.1811600,
+  "lon": 18.6799400,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "19",
+    "addr:postcode": "83-032",
+    "addr:street": "Akacjowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474955,
+  "lat": 54.1703329,
+  "lon": 18.6850464,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Elizy Orzeszkowej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226474982,
+  "lat": 54.1657262,
+  "lon": 18.6974327,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "23",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475000,
+  "lat": 54.1736761,
+  "lon": 18.6810474,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Marii Konopnickiej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475021,
+  "lat": 54.1879134,
+  "lon": 18.6747316,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "8",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475022,
+  "lat": 54.1744700,
+  "lon": 18.6899800,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Cypriana Kamila Norwida",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475027,
+  "lat": 54.1864100,
+  "lon": 18.6877500,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "21",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475045,
+  "lat": 54.1858800,
+  "lon": 18.6791400,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "32",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475055,
+  "lat": 54.1715700,
+  "lon": 18.6804000,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "9A",
+    "addr:postcode": "83-032",
+    "addr:street": "Miodowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475088,
+  "lat": 54.1709761,
+  "lon": 18.6837473,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Elizy Orzeszkowej",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475123,
+  "lat": 54.1899900,
+  "lon": 18.6839500,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "3A",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475278,
+  "lat": 54.1892000,
+  "lon": 18.6735600,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Dębowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475286,
+  "lat": 54.1840746,
+  "lon": 18.6707206,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475358,
+  "lat": 54.1727000,
+  "lon": 18.6797000,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "43",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475365,
+  "lat": 54.1854700,
+  "lon": 18.6848800,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "12B",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475370,
+  "lat": 54.1869900,
+  "lon": 18.6739300,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "17",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475393,
+  "lat": 54.1737500,
+  "lon": 18.7117600,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Bałtycka",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475483,
+  "lat": 54.1726600,
+  "lon": 18.6797900,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Bartnicka",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475597,
+  "lat": 54.1848300,
+  "lon": 18.6787200,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "26B",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475711,
+  "lat": 54.1739100,
+  "lon": 18.7118800,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Bałtycka",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475779,
+  "lat": 54.1579218,
+  "lon": 18.6508849,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "6B",
+    "addr:postcode": "83-032",
+    "addr:street": "Wspólna",
+    "entrance": "staircase",
+    "old_addr:housenumber": "5",
+    "old_addr:place": "Żelisławki",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226475827,
+  "lat": 54.1890400,
+  "lon": 18.6955300,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226476092,
+  "lat": 54.1893300,
+  "lon": 18.6939800,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226476269,
+  "lat": 54.1527300,
+  "lon": 18.7059000,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Brzozowa",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226488784,
+  "lat": 54.1744931,
+  "lon": 18.7617137,
+  "tags": {
+    "addr:housenumber": "84",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226488909,
+  "lat": 54.1618900,
+  "lon": 18.7720500,
+  "tags": {
+    "addr:housenumber": "99",
+    "addr:place": "Koźliny",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226489041,
+  "lat": 54.1744502,
+  "lon": 18.7608924,
+  "tags": {
+    "addr:housenumber": "78",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226489474,
+  "lat": 54.1682300,
+  "lon": 18.7452600,
+  "tags": {
+    "addr:housenumber": "111",
+    "addr:place": "Koźliny",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226490464,
+  "lat": 54.1869700,
+  "lon": 18.7361900,
+  "tags": {
+    "addr:housenumber": "105",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226490546,
+  "lat": 54.1747600,
+  "lon": 18.7601100,
+  "tags": {
+    "addr:housenumber": "64",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226490585,
+  "lat": 54.1810300,
+  "lon": 18.7399300,
+  "tags": {
+    "addr:housenumber": "102",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226490793,
+  "lat": 54.1747384,
+  "lon": 18.7611722,
+  "tags": {
+    "addr:housenumber": "70",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226490919,
+  "lat": 54.1810741,
+  "lon": 18.7418811,
+  "tags": {
+    "addr:housenumber": "104A",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226491075,
+  "lat": 54.1750500,
+  "lon": 18.7617000,
+  "tags": {
+    "addr:housenumber": "80",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226491111,
+  "lat": 54.1747700,
+  "lon": 18.7617400,
+  "tags": {
+    "addr:housenumber": "82",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226492578,
+  "lat": 54.1820000,
+  "lon": 18.7754600,
+  "tags": {
+    "addr:housenumber": "65",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226492654,
+  "lat": 54.1822400,
+  "lon": 18.7752400,
+  "tags": {
+    "addr:housenumber": "73",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226492707,
+  "lat": 54.1859700,
+  "lon": 18.7378900,
+  "tags": {
+    "addr:housenumber": "110",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226492745,
+  "lat": 54.1814500,
+  "lon": 18.7437100,
+  "tags": {
+    "addr:housenumber": "103",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226492882,
+  "lat": 54.1747700,
+  "lon": 18.7605000,
+  "tags": {
+    "addr:housenumber": "66",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226493508,
+  "lat": 54.1812500,
+  "lon": 18.7436000,
+  "tags": {
+    "addr:housenumber": "106",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226493831,
+  "lat": 54.1744700,
+  "lon": 18.7594500,
+  "tags": {
+    "addr:housenumber": "72",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226494412,
+  "lat": 54.1747086,
+  "lon": 18.7597783,
+  "tags": {
+    "addr:housenumber": "62",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226494938,
+  "lat": 54.1814600,
+  "lon": 18.7431700,
+  "tags": {
+    "addr:housenumber": "101",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226495031,
+  "lat": 54.1745100,
+  "lon": 18.7601900,
+  "tags": {
+    "addr:housenumber": "76",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226495142,
+  "lat": 54.1824200,
+  "lon": 18.7751900,
+  "tags": {
+    "addr:housenumber": "71",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226495174,
+  "lat": 54.1747790,
+  "lon": 18.7608913,
+  "tags": {
+    "addr:housenumber": "68",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226495865,
+  "lat": 54.1824300,
+  "lon": 18.7757400,
+  "tags": {
+    "addr:housenumber": "61",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226496097,
+  "lat": 54.1859600,
+  "lon": 18.7377100,
+  "tags": {
+    "addr:housenumber": "108",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2226496169,
+  "lat": 54.1745000,
+  "lon": 18.7598200,
+  "tags": {
+    "addr:housenumber": "74",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "suchydab.e-mapa.net"
+  }
+},
+{
+  "type": "node",
+  "id": 2264381206,
+  "lat": 54.1480112,
+  "lon": 18.7417519,
+  "tags": {
+    "addr:housenumber": "5",
+    "addr:place": "Mały Miłobądz",
+    "addr:postcode": "83-111"
+  }
+},
+{
+  "type": "node",
+  "id": 2317537385,
+  "lat": 54.1792646,
+  "lon": 18.6854217,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Rosa"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568838,
+  "lat": 54.1730965,
+  "lon": 18.6912799,
+  "tags": {
+    "addr:housenumber": "1a",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "amenity": "restaurant",
+    "cuisine": "pizza",
+    "name": "Primo"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568854,
+  "lat": 54.1738989,
+  "lon": 18.7004599,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Kościelna",
+    "contact:facebook": "https://www.facebook.com/palcemczesaneizabelawesierskaohl/",
+    "contact:instagram": "https://www.instagram.com/izabelawesierskaohl",
+    "name": "Palcem Czesane",
+    "phone": "+48 781 938 683",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 5698853518,
+  "lat": 54.1781992,
+  "lon": 18.7123125,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 6565998780,
+  "lat": 54.1763465,
+  "lon": 18.7100244,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 7226978298,
+  "lat": 54.1485071,
+  "lon": 18.7349266,
+  "tags": {
+    "access": "private",
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 7226978299,
+  "lat": 54.1481019,
+  "lon": 18.7353185,
+  "tags": {
+    "access": "private",
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 7563293867,
+  "lat": 54.1581483,
+  "lon": 18.6907386,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 7563293868,
+  "lat": 54.1581381,
+  "lon": 18.6908654,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 7651986704,
+  "lat": 54.1710397,
+  "lon": 18.6454093,
+  "tags": {
+    "barrier": "lift_gate",
+    "bicycle": "yes",
+    "foot": "yes",
+    "motor_vehicle": "permit"
+  }
+},
+{
+  "type": "node",
+  "id": 7828034329,
+  "lat": 54.1709413,
+  "lon": 18.7082306,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8047185023,
+  "lat": 54.1842472,
+  "lon": 18.6780008,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8047200247,
+  "lat": 54.1842721,
+  "lon": 18.6787225,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8069842126,
+  "lat": 54.1747022,
+  "lon": 18.7090235,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8069842178,
+  "lat": 54.1731858,
+  "lon": 18.7192150,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8069842597,
+  "lat": 54.1740391,
+  "lon": 18.6981234,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8069842599,
+  "lat": 54.1739400,
+  "lon": 18.6978081,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8069842704,
+  "lat": 54.1739815,
+  "lon": 18.6991643,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8069842706,
+  "lat": 54.1727834,
+  "lon": 18.6989096,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8094585767,
+  "lat": 54.1525179,
+  "lon": 18.6644008,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8094585779,
+  "lat": 54.1536310,
+  "lon": 18.6670788,
+  "tags": {
+    "addr:city": "Rębielcz",
+    "addr:housenumber": "46",
+    "addr:postcode": "83-032",
+    "addr:street": "Główna",
+    "brand": "Groszek",
+    "brand:wikidata": "Q9280965",
+    "name": "Groszek",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 8338610597,
+  "lat": 54.1895626,
+  "lon": 18.6705211,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Turkusowa",
+    "addr:street:sym_ul": "23160",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8418304967,
+  "lat": 54.1480025,
+  "lon": 18.7419100,
+  "tags": {
+    "addr:housenumber": "5A",
+    "addr:place": "Mały Miłobądz",
+    "addr:postcode": "83-111"
+  }
+},
+{
+  "type": "node",
+  "id": 8686572356,
+  "lat": 54.1706253,
+  "lon": 18.6580176,
+  "tags": {
+    "addr:city": "Ulkowy",
+    "addr:city:simc": "0170297",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Bukowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8686573007,
+  "lat": 54.1595702,
+  "lon": 18.6504534,
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "33",
+    "addr:postcode": "83-032",
+    "addr:street": "Pałacowa",
+    "entrance": "yes",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8686575388,
+  "lat": 54.1723754,
+  "lon": 18.6845726,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "3A",
+    "addr:postcode": "83-032",
+    "addr:street": "Szkolna",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8686592540,
+  "lat": 54.1559159,
+  "lon": 18.6716391,
+  "tags": {
+    "addr:city": "Rębielcz",
+    "addr:city:simc": "0170239",
+    "addr:housenumber": "7A",
+    "addr:postcode": "83-032",
+    "addr:street": "Główna",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8686601876,
+  "lat": 54.1824533,
+  "lon": 18.6802379,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8686602168,
+  "lat": 54.1752319,
+  "lon": 18.6854706,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "6A",
+    "addr:postcode": "83-032",
+    "addr:street": "Henryka Sienkiewicza",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8686603915,
+  "lat": 54.1743375,
+  "lon": 18.6838507,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Władysława Reymonta",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8772768751,
+  "lat": 54.1570450,
+  "lon": 18.7102156,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:city:simc": "0170216",
+    "addr:housenumber": "28/2",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8772772756,
+  "lat": 54.1487166,
+  "lon": 18.6899864,
+  "tags": {
+    "addr:city": "Malenin",
+    "addr:city:simc": "0175745",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-111",
+    "addr:street": "Sadowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8772774043,
+  "lat": 54.1517886,
+  "lon": 18.7021552,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:city:simc": "0170216",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Jałowcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8772775766,
+  "lat": 54.1571258,
+  "lon": 18.7102472,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:city:simc": "0170216",
+    "addr:housenumber": "28/1",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844794812,
+  "lat": 54.1740638,
+  "lon": 18.6856857,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "19/1",
+    "addr:postcode": "83-032",
+    "addr:street": "Jana Matejki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844794947,
+  "lat": 54.1847353,
+  "lon": 18.6835179,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Kolejowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844795435,
+  "lat": 54.1746790,
+  "lon": 18.7612626,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "70/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844796107,
+  "lat": 54.1710261,
+  "lon": 18.6950376,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Topolowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844796243,
+  "lat": 54.1732418,
+  "lon": 18.7146607,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "71A",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844796654,
+  "lat": 54.1758204,
+  "lon": 18.6857518,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "11E",
+    "addr:postcode": "83-032",
+    "addr:street": "Adama Mickiewicza",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844796928,
+  "lat": 54.1697882,
+  "lon": 18.6944026,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Macieja Rataja",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844797075,
+  "lat": 54.1751231,
+  "lon": 18.7616856,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "80/4",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844798223,
+  "lat": 54.1740288,
+  "lon": 18.6963579,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "2D",
+    "addr:postcode": "83-032",
+    "addr:street": "Kościelna",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844798634,
+  "lat": 54.1717626,
+  "lon": 18.6871806,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "13A",
+    "addr:postcode": "83-032",
+    "addr:street": "Szkolna",
+    "entrance": "staircase",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844799392,
+  "lat": 54.1745573,
+  "lon": 18.7616536,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "84/4",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844800210,
+  "lat": 54.1730289,
+  "lon": 18.7064749,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "55",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844800265,
+  "lat": 54.1844504,
+  "lon": 18.6800964,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844801095,
+  "lat": 54.1745108,
+  "lon": 18.7598664,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "74/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844801231,
+  "lat": 54.1748243,
+  "lon": 18.7612510,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "70/4",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844801767,
+  "lat": 54.1825981,
+  "lon": 18.6938568,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Storczykowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844802114,
+  "lat": 54.1681965,
+  "lon": 18.7454317,
+  "tags": {
+    "addr:city:simc": "0174480",
+    "addr:housenumber": "113",
+    "addr:place": "Koźliny",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8844802314,
+  "lat": 54.1740670,
+  "lon": 18.6855705,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "19/2",
+    "addr:postcode": "83-032",
+    "addr:street": "Jana Matejki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 8889948128,
+  "lat": 54.1625908,
+  "lon": 18.7672608,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 8889948132,
+  "lat": 54.1626540,
+  "lon": 18.7689524,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 9152046442,
+  "lat": 54.1749825,
+  "lon": 18.7617111,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "80/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9152046443,
+  "lat": 54.1747766,
+  "lon": 18.7605484,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "66/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9152046444,
+  "lat": 54.1748240,
+  "lon": 18.7609664,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "68/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9543572493,
+  "lat": 54.1729872,
+  "lon": 18.6901525,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "1B",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "amenity": "pharmacy",
+    "healthcare": "pharmacy",
+    "name": "Medical",
+    "ref:csioz": "1032092"
+  }
+},
+{
+  "type": "node",
+  "id": 9651585971,
+  "lat": 54.1724015,
+  "lon": 18.7023582,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "30A",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9651585981,
+  "lat": 54.1848057,
+  "lon": 18.6942267,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "22",
+    "addr:postcode": "83-032",
+    "addr:street": "Lawendowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9651586048,
+  "lat": 54.1511887,
+  "lon": 18.7066423,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:city:simc": "0170216",
+    "addr:housenumber": "19B",
+    "addr:postcode": "83-032",
+    "addr:street": "Świerkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9651586094,
+  "lat": 54.1511908,
+  "lon": 18.7068008,
+  "tags": {
+    "addr:city": "Kolnik",
+    "addr:city:simc": "0170216",
+    "addr:housenumber": "19A",
+    "addr:postcode": "83-032",
+    "addr:street": "Świerkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9651586126,
+  "lat": 54.1843759,
+  "lon": 18.6913837,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Lawendowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9651586132,
+  "lat": 54.1856365,
+  "lon": 18.6760217,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "29D",
+    "addr:postcode": "83-032",
+    "addr:street": "Jodłowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9651586134,
+  "lat": 54.1878056,
+  "lon": 18.6833580,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Jeżynowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 9651586137,
+  "lat": 54.1837354,
+  "lon": 18.6916526,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "30",
+    "addr:postcode": "83-032",
+    "addr:street": "Daliowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064586,
+  "lat": 54.1747292,
+  "lon": 18.7612474,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "70/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064587,
+  "lat": 54.1745078,
+  "lon": 18.7617570,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "84/3",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064588,
+  "lat": 54.1747304,
+  "lon": 18.7597084,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "62/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064589,
+  "lat": 54.1747350,
+  "lon": 18.7598400,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "62/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064590,
+  "lat": 54.1747445,
+  "lon": 18.7600745,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "64/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064591,
+  "lat": 54.1747452,
+  "lon": 18.7601672,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "64/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064592,
+  "lat": 54.1744791,
+  "lon": 18.7594827,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "72/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064593,
+  "lat": 54.1744714,
+  "lon": 18.7593898,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "72/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064594,
+  "lat": 54.1745102,
+  "lon": 18.7597319,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "74/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064595,
+  "lat": 54.1745435,
+  "lon": 18.7602489,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "76/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800064596,
+  "lat": 54.1745294,
+  "lon": 18.7601202,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "76/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067898,
+  "lat": 54.1747718,
+  "lon": 18.7612429,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "70/3",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067899,
+  "lat": 54.1744594,
+  "lon": 18.7616790,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "84/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067900,
+  "lat": 54.1747455,
+  "lon": 18.7616554,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "82/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067901,
+  "lat": 54.1750295,
+  "lon": 18.7617027,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "80/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067902,
+  "lat": 54.1750732,
+  "lon": 18.7616952,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "80/3",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067903,
+  "lat": 54.1743787,
+  "lon": 18.7609431,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "78/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067904,
+  "lat": 54.1745144,
+  "lon": 18.7609284,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "78/4",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067905,
+  "lat": 54.1744130,
+  "lon": 18.7617741,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "84/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800067906,
+  "lat": 54.1744199,
+  "lon": 18.7609389,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "78/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800068000,
+  "lat": 54.1618043,
+  "lon": 18.7720443,
+  "tags": {
+    "addr:city:simc": "0174480",
+    "addr:housenumber": "99/2",
+    "addr:place": "Koźliny",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800068002,
+  "lat": 54.1746992,
+  "lon": 18.7617449,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "82/1",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800068003,
+  "lat": 54.1747649,
+  "lon": 18.7604557,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "66/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800068006,
+  "lat": 54.1747913,
+  "lon": 18.7617287,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "82/3",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800068007,
+  "lat": 54.1748285,
+  "lon": 18.7616373,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "82/4",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800068008,
+  "lat": 54.1744606,
+  "lon": 18.7608337,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "78/3",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10800068009,
+  "lat": 54.1747923,
+  "lon": 18.7608436,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "68/2",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469033,
+  "lat": 54.1836092,
+  "lon": 18.6928188,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Niezapominajki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469034,
+  "lat": 54.1838049,
+  "lon": 18.6935260,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Niezapominajki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469035,
+  "lat": 54.1841106,
+  "lon": 18.6949875,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Niezapominajki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469045,
+  "lat": 54.1841780,
+  "lon": 18.6920707,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Lawendowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469046,
+  "lat": 54.1847098,
+  "lon": 18.6918786,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Lawendowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469055,
+  "lat": 54.1835237,
+  "lon": 18.6949167,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Frezji",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469062,
+  "lat": 54.1829129,
+  "lon": 18.6928978,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Frezji",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469079,
+  "lat": 54.1831760,
+  "lon": 18.6920100,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Stokrotki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469080,
+  "lat": 54.1829367,
+  "lon": 18.6921353,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Stokrotki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469087,
+  "lat": 54.1815115,
+  "lon": 18.7430794,
+  "tags": {
+    "addr:city:simc": "0174504",
+    "addr:housenumber": "101A",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469102,
+  "lat": 54.1678457,
+  "lon": 18.6971222,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469104,
+  "lat": 54.1652601,
+  "lon": 18.6823360,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "38",
+    "addr:postcode": "83-032",
+    "addr:street": "Lipowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469106,
+  "lat": 54.1691944,
+  "lon": 18.6946770,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Jesionowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469126,
+  "lat": 54.1691403,
+  "lon": 18.6915707,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Generała Józefa Hallera",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469130,
+  "lat": 54.1558285,
+  "lon": 18.6699702,
+  "tags": {
+    "addr:city": "Rębielcz",
+    "addr:city:simc": "0170239",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Zacisze",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 10840469131,
+  "lat": 54.1559020,
+  "lon": 18.6699098,
+  "tags": {
+    "addr:city": "Rębielcz",
+    "addr:city:simc": "0170239",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Zacisze",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733330,
+  "lat": 54.1825205,
+  "lon": 18.6764508,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Modrzewiowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733386,
+  "lat": 54.1836766,
+  "lon": 18.6931184,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "13B",
+    "addr:postcode": "83-032",
+    "addr:street": "Niezapominajki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733387,
+  "lat": 54.1837067,
+  "lon": 18.6932470,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "13A",
+    "addr:postcode": "83-032",
+    "addr:street": "Niezapominajki",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733388,
+  "lat": 54.1709737,
+  "lon": 18.6765082,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "17",
+    "addr:postcode": "83-032",
+    "addr:street": "Nektarowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733389,
+  "lat": 54.1822214,
+  "lon": 18.6765549,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "4",
+    "addr:postcode": "83-032",
+    "addr:street": "Modrzewiowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733390,
+  "lat": 54.1834703,
+  "lon": 18.6771808,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "12B",
+    "addr:postcode": "83-032",
+    "addr:street": "Modrzewiowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733391,
+  "lat": 54.1827434,
+  "lon": 18.6763599,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "8",
+    "addr:postcode": "83-032",
+    "addr:street": "Modrzewiowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733393,
+  "lat": 54.1830282,
+  "lon": 18.6761608,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Modrzewiowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733396,
+  "lat": 54.1891316,
+  "lon": 18.6820838,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733405,
+  "lat": 54.1836753,
+  "lon": 18.6766320,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Jaśminowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733406,
+  "lat": 54.1835333,
+  "lon": 18.6759837,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Jaśminowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733407,
+  "lat": 54.1837833,
+  "lon": 18.6759803,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "8",
+    "addr:postcode": "83-032",
+    "addr:street": "Jaśminowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733410,
+  "lat": 54.1852118,
+  "lon": 18.6912509,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733411,
+  "lat": 54.1849651,
+  "lon": 18.6908472,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733412,
+  "lat": 54.1857261,
+  "lon": 18.6938592,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "24",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733413,
+  "lat": 54.1851763,
+  "lon": 18.6916839,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733414,
+  "lat": 54.1858095,
+  "lon": 18.6941880,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "26",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733415,
+  "lat": 54.1855935,
+  "lon": 18.6928185,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733416,
+  "lat": 54.1855594,
+  "lon": 18.6932199,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "20",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733417,
+  "lat": 54.1853129,
+  "lon": 18.6922517,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733418,
+  "lat": 54.1855346,
+  "lon": 18.6924267,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733419,
+  "lat": 54.1854193,
+  "lon": 18.6926760,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "16",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733420,
+  "lat": 54.1854370,
+  "lon": 18.6921693,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Hiacyntowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733421,
+  "lat": 54.1830832,
+  "lon": 18.6926224,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "16",
+    "addr:postcode": "83-032",
+    "addr:street": "Frezji",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733422,
+  "lat": 54.1654116,
+  "lon": 18.6952561,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Figowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733423,
+  "lat": 54.1837756,
+  "lon": 18.6900635,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "20",
+    "addr:postcode": "83-032",
+    "addr:street": "Daliowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733429,
+  "lat": 54.1748484,
+  "lon": 18.6891089,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "3C",
+    "addr:postcode": "83-032",
+    "addr:street": "Adama Mickiewicza",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733435,
+  "lat": 54.1685049,
+  "lon": 18.6812907,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Wrzosowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733440,
+  "lat": 54.1732503,
+  "lon": 18.6871762,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "16",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733446,
+  "lat": 54.1689249,
+  "lon": 18.6825698,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Rumiankowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733447,
+  "lat": 54.1690775,
+  "lon": 18.6805547,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Rumiankowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733449,
+  "lat": 54.1850013,
+  "lon": 18.7097703,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:city:simc": "0170280",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Przemysłowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733450,
+  "lat": 54.1855008,
+  "lon": 18.7100869,
+  "tags": {
+    "addr:city": "Ostrowite",
+    "addr:city:simc": "0170280",
+    "addr:housenumber": "20",
+    "addr:postcode": "83-032",
+    "addr:street": "Przemysłowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733453,
+  "lat": 54.1861623,
+  "lon": 18.6908895,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733454,
+  "lat": 54.1862483,
+  "lon": 18.6917230,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733455,
+  "lat": 54.1860487,
+  "lon": 18.6904352,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733456,
+  "lat": 54.1858056,
+  "lon": 18.6904362,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "17",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12035733457,
+  "lat": 54.1857176,
+  "lon": 18.6900575,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 12241787491,
+  "lat": 54.1719246,
+  "lon": 18.6983492,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "name": "Oko-Pasja",
+    "shop": "optician"
+  }
+},
+{
+  "type": "node",
+  "id": 12241787492,
+  "lat": 54.1718570,
+  "lon": 18.6984126,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "amenity": "post_office",
+    "brand": "Poczta Polska",
+    "brand:wikidata": "Q168833"
+  }
+},
+{
+  "type": "node",
+  "id": 12241787493,
+  "lat": 54.1717954,
+  "lon": 18.6984921,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "brand": "Pepco",
+    "brand:wikidata": "Q11815580",
+    "name": "Pepco",
+    "shop": "clothes"
+  }
+},
+{
+  "type": "node",
+  "id": 12241787494,
+  "lat": 54.1716649,
+  "lon": 18.6986248,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "brand": "Rossmann",
+    "brand:wikidata": "Q316004",
+    "name": "Rossmann",
+    "shop": "chemist",
+    "website": "https://www.rossmann.pl/drogerie/Drogeria-Rossmann-tczewska-2a,pszczolki,22,2457"
+  }
+},
+{
+  "type": "node",
+  "id": 12570965520,
+  "lat": 54.1481096,
+  "lon": 18.6659603,
+  "tags": {
+    "barrier": "gate",
+    "locked": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040728,
+  "lat": 54.1518396,
+  "lon": 18.6659246,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040732,
+  "lat": 54.1510041,
+  "lon": 18.6672939,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12571043480,
+  "lat": 54.1554478,
+  "lon": 18.6524832,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12571043491,
+  "lat": 54.1556553,
+  "lon": 18.6525856,
+  "tags": {
+    "barrier": "wicket_gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12571152718,
+  "lat": 54.1566405,
+  "lon": 18.6533672,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12571276432,
+  "lat": 54.1583444,
+  "lon": 18.6527863,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 12986090174,
+  "lat": 54.1554861,
+  "lon": 18.7082563,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769957,
+  "lat": 54.1899455,
+  "lon": 18.6891061,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "27A",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769958,
+  "lat": 54.1898536,
+  "lon": 18.6895596,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "25A",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769959,
+  "lat": 54.1898431,
+  "lon": 18.6880572,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769961,
+  "lat": 54.1895540,
+  "lon": 18.6893101,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "3",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769964,
+  "lat": 54.1899880,
+  "lon": 18.6888640,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "27B",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769965,
+  "lat": 54.1898847,
+  "lon": 18.6893348,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "25B",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769966,
+  "lat": 54.1898287,
+  "lon": 18.6900867,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "23",
+    "addr:postcode": "83-032",
+    "addr:street": "Piaskowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769967,
+  "lat": 54.1896909,
+  "lon": 18.6886257,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769968,
+  "lat": 54.1895212,
+  "lon": 18.6895236,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "1",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769969,
+  "lat": 54.1897376,
+  "lon": 18.6883686,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "11",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769970,
+  "lat": 54.1896362,
+  "lon": 18.6888544,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "7",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769971,
+  "lat": 54.1899328,
+  "lon": 18.6881007,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "15",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13124769972,
+  "lat": 54.1895999,
+  "lon": 18.6890725,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:city:simc": "0170274",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Kwarcowa",
+    "source:addr": "gugik.gov.pl"
+  }
+},
+{
+  "type": "node",
+  "id": 13740791985,
+  "lat": 54.1483442,
+  "lon": 18.7443837,
+  "tags": {
+    "barrier": "gate"
+  }
+},
+{
+  "type": "node",
+  "id": 14209076099,
+  "lat": 54.1623574,
+  "lon": 18.7713238,
+  "tags": {
+    "addr:housenumber": "103",
+    "addr:place": "Koźliny",
+    "addr:postcode": "83-022"
+  }
+},
+{
+  "type": "node",
+  "id": 14209288468,
+  "lat": 54.1682361,
+  "lon": 18.7462470,
+  "tags": {
+    "addr:housenumber": "115",
+    "addr:place": "Koźliny",
+    "addr:postcode": "83-022"
+  }
+},
+{
+  "type": "node",
+  "id": 14209288470,
+  "lat": 54.1830453,
+  "lon": 18.7761448,
+  "tags": {
+    "addr:housenumber": "55A",
+    "addr:place": "Krzywe Koło",
+    "addr:postcode": "83-022"
+  }
+},
+{
+  "type": "node",
+  "id": 14209288484,
+  "lat": 54.1726705,
+  "lon": 18.7253051,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "70",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska"
+  }
+},
+{
+  "type": "node",
+  "id": 14209288495,
+  "lat": 54.1733360,
+  "lon": 18.7110865,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "65C",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319623,
+  "lat": 54.1682018,
+  "lon": 18.6974725,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "11A",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319624,
+  "lat": 54.1681976,
+  "lon": 18.6979264,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "11B",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319665,
+  "lat": 54.1686728,
+  "lon": 18.6818911,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Wrzosowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319706,
+  "lat": 54.1709497,
+  "lon": 18.6774260,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "8",
+    "addr:postcode": "83-032",
+    "addr:street": "Nektarowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319707,
+  "lat": 54.1710931,
+  "lon": 18.6770513,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "10",
+    "addr:postcode": "83-032",
+    "addr:street": "Nektarowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319708,
+  "lat": 54.1712492,
+  "lon": 18.6766875,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "12",
+    "addr:postcode": "83-032",
+    "addr:street": "Nektarowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319713,
+  "lat": 54.1715002,
+  "lon": 18.6760518,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Nektarowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319768,
+  "lat": 54.1827470,
+  "lon": 18.6947115,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Storczykowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319800,
+  "lat": 54.1848950,
+  "lon": 18.6911611,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "2",
+    "addr:postcode": "83-032",
+    "addr:street": "Lawendowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319824,
+  "lat": 54.1857191,
+  "lon": 18.6911741,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "11B",
+    "addr:postcode": "83-032",
+    "addr:street": "Parkowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209319841,
+  "lat": 54.1887730,
+  "lon": 18.6937822,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Agatowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209320036,
+  "lat": 54.1892820,
+  "lon": 18.6804266,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1C",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209320037,
+  "lat": 54.1892971,
+  "lon": 18.6805080,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1D",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209320038,
+  "lat": 54.1893534,
+  "lon": 18.6807615,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1A",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209320039,
+  "lat": 54.1893630,
+  "lon": 18.6808524,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "1B",
+    "addr:postcode": "83-032",
+    "addr:street": "Łąkowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14209320131,
+  "lat": 54.1887128,
+  "lon": 18.6671045,
+  "tags": {
+    "addr:city": "Skowarcz",
+    "addr:housenumber": "14",
+    "addr:postcode": "83-032",
+    "addr:street": "Turkusowa"
+  }
+},
+{
+  "type": "node",
+  "id": 14305358301,
+  "lat": 54.1735267,
+  "lon": 18.6933837,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "Pomorska",
+    "shop": "variety_store"
+  }
+},
+{
+  "type": "node",
+  "id": 14409298201,
+  "lat": 54.1600768,
+  "lon": 18.7038220,
+  "tags": {
+    "addr:housenumber": "7",
+    "addr:street": "Cicha",
+    "craft": "beekeeper"
+  }
+},
+{
+  "type": "node",
+  "id": 14459927601,
+  "lat": 54.1733691,
+  "lon": 18.6968068,
+  "tags": {
+    "addr:housenumber": "13",
+    "addr:street": "Pomorska",
+    "shop": "florist"
+  }
+},
+{
+  "type": "way",
+  "id": 175054398,
+  "bounds": {
+    "minlat": 54.1482127,
+    "minlon": 18.7335620,
+    "maxlat": 54.1491015,
+    "maxlon": 18.7349570
+  },
+  "nodes": [
+    1857023264,
+    1857023187,
+    7226978307,
+    7226978304,
+    1857023260,
+    7226978298,
+    1857023276,
+    1857023264
+  ],
+  "geometry": [
+    { "lat": 54.1488376, "lon": 18.7335620 },
+    { "lat": 54.1482127, "lon": 18.7341829 },
+    { "lat": 54.1482902, "lon": 18.7344170 },
+    { "lat": 54.1484731, "lon": 18.7349402 },
+    { "lat": 54.1484765, "lon": 18.7349570 },
+    { "lat": 54.1485071, "lon": 18.7349266 },
+    { "lat": 54.1491015, "lon": 18.7343361 },
+    { "lat": 54.1488376, "lon": 18.7335620 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "location": "outdoor",
+    "name": "Stacja elektroenergetyczna 110kV Milobądz",
+    "power": "substation",
+    "substation": "distribution",
+    "voltage": "110000"
+  }
+},
+{
+  "type": "way",
+  "id": 177788821,
+  "bounds": {
+    "minlat": 54.1731857,
+    "minlon": 18.7182613,
+    "maxlat": 54.1743306,
+    "maxlon": 18.7200636
+  },
+  "nodes": [
+    1882028582,
+    8069842178,
+    8069842180,
+    1882028581,
+    1882028583,
+    1882028584,
+    1882028587,
+    1882028588,
+    1882028582
+  ],
+  "geometry": [
+    { "lat": 54.1731866, "lon": 18.7182613 },
+    { "lat": 54.1731858, "lon": 18.7192150 },
+    { "lat": 54.1731857, "lon": 18.7192810 },
+    { "lat": 54.1731865, "lon": 18.7200586 },
+    { "lat": 54.1738123, "lon": 18.7200636 },
+    { "lat": 54.1739598, "lon": 18.7197465 },
+    { "lat": 54.1743169, "lon": 18.7197450 },
+    { "lat": 54.1743306, "lon": 18.7182999 },
+    { "lat": 54.1731866, "lon": 18.7182613 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "barrier": "fence",
+    "denomination": "roman_catholic",
+    "landuse": "cemetery",
+    "name": "Nowy cmentarz parafialny w Pszczółkach",
+    "operator": "Parafia Najświętszego Serca Pana Jezusa w Pszczółkach",
+    "operator:phone": "+48 58 682 91 84",
+    "operator:type": "religious",
+    "operator:website": "http://www.diecezja.gda.pl/parafie/413",
+    "operator:wikidata": "Q11804738",
+    "operator:wikipedia": "pl:Parafia Najświętszego Serca Pana Jezusa w Pszczółkach",
+    "religion": "christian"
+  }
+},
+{
+  "type": "way",
+  "id": 361609526,
+  "bounds": {
+    "minlat": 54.1763024,
+    "minlon": 18.7089338,
+    "maxlat": 54.1798139,
+    "maxlon": 18.7154612
+  },
+  "nodes": [
+    3660699636,
+    9311086453,
+    3660699637,
+    3660699638,
+    5698853518,
+    3660699639,
+    6565998780,
+    3660699640,
+    3660699641,
+    3660699642,
+    3660699643,
+    3660699644,
+    3660699645,
+    3660699646,
+    3660699647,
+    3660699636
+  ],
+  "geometry": [
+    { "lat": 54.1798139, "lon": 18.7103927 },
+    { "lat": 54.1795488, "lon": 18.7139603 },
+    { "lat": 54.1794689, "lon": 18.7150355 },
+    { "lat": 54.1780213, "lon": 18.7154612 },
+    { "lat": 54.1781992, "lon": 18.7123125 },
+    { "lat": 54.1782516, "lon": 18.7113853 },
+    { "lat": 54.1763465, "lon": 18.7100244 },
+    { "lat": 54.1763024, "lon": 18.7099933 },
+    { "lat": 54.1764472, "lon": 18.7089338 },
+    { "lat": 54.1771242, "lon": 18.7089840 },
+    { "lat": 54.1773070, "lon": 18.7093694 },
+    { "lat": 54.1776207, "lon": 18.7094341 },
+    { "lat": 54.1781149, "lon": 18.7091816 },
+    { "lat": 54.1786425, "lon": 18.7090834 },
+    { "lat": 54.1784156, "lon": 18.7100273 },
+    { "lat": 54.1798139, "lon": 18.7103927 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "5",
+    "addr:postcode": "83-032",
+    "addr:street": "Żuławska",
+    "area:highway": "raceway",
+    "barrier": "fence",
+    "leisure": "stadium",
+    "name": "Ośrodek Doskonalenia Techniki Jazdy (PORD)",
+    "sport": "karting;motor"
+  }
+},
+{
+  "type": "way",
+  "id": 637890404,
+  "bounds": {
+    "minlat": 54.1715228,
+    "minlon": 18.6858632,
+    "maxlat": 54.1720657,
+    "maxlon": 18.6870195
+  },
+  "nodes": [
+    6012879371,
+    6012879369,
+    6012879370
+  ],
+  "geometry": [
+    { "lat": 54.1717222, "lon": 18.6858632 },
+    { "lat": 54.1715228, "lon": 18.6863021 },
+    { "lat": 54.1720657, "lon": 18.6870195 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 637890405,
+  "bounds": {
+    "minlat": 54.1715437,
+    "minlon": 18.6864817,
+    "maxlat": 54.1717686,
+    "maxlon": 18.6867628
+  },
+  "nodes": [
+    6012879372,
+    6012879373
+  ],
+  "geometry": [
+    { "lat": 54.1715437, "lon": 18.6864817 },
+    { "lat": 54.1717686, "lon": 18.6867628 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 774597458,
+  "bounds": {
+    "minlat": 54.1478463,
+    "minlon": 18.7344170,
+    "maxlat": 54.1484731,
+    "maxlon": 18.7353926
+  },
+  "nodes": [
+    7226978307,
+    7226978306,
+    7226978305,
+    7226978299,
+    7226978304,
+    7226978307
+  ],
+  "geometry": [
+    { "lat": 54.1482902, "lon": 18.7344170 },
+    { "lat": 54.1478463, "lon": 18.7348694 },
+    { "lat": 54.1480292, "lon": 18.7353926 },
+    { "lat": 54.1481019, "lon": 18.7353185 },
+    { "lat": 54.1484731, "lon": 18.7349402 },
+    { "lat": 54.1482902, "lon": 18.7344170 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "landuse": "railway",
+    "location": "indoor",
+    "name": "Podstacja trakcyjna \"Miłobądz\"",
+    "operator": "PGE Energetyka Kolejowa",
+    "operator:wikidata": "Q7119525",
+    "operator:wikipedia": "pl:PKP Energetyka",
+    "power": "substation",
+    "short_name": "PT Miłobądz",
+    "substation": "traction",
+    "voltage": "15000"
+  }
+},
+{
+  "type": "way",
+  "id": 779558544,
+  "bounds": {
+    "minlat": 54.1722571,
+    "minlon": 18.6871360,
+    "maxlat": 54.1731433,
+    "maxlon": 18.6872929
+  },
+  "nodes": [
+    7279525843,
+    7279525842,
+    7279525841,
+    7279525840
+  ],
+  "geometry": [
+    { "lat": 54.1722571, "lon": 18.6871360 },
+    { "lat": 54.1722626, "lon": 18.6872097 },
+    { "lat": 54.1723183, "lon": 18.6872739 },
+    { "lat": 54.1731433, "lon": 18.6872929 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "concrete"
+  }
+},
+{
+  "type": "way",
+  "id": 808836989,
+  "bounds": {
+    "minlat": 54.1561256,
+    "minlon": 18.6867509,
+    "maxlat": 54.1586500,
+    "maxlon": 18.6907539
+  },
+  "nodes": [
+    7563311929,
+    14255791718,
+    7563311928,
+    2879324605,
+    7563293867,
+    7563308728,
+    8111395334,
+    7563311925,
+    7563311927,
+    14255791717,
+    7563311929
+  ],
+  "geometry": [
+    { "lat": 54.1586500, "lon": 18.6868457 },
+    { "lat": 54.1586187, "lon": 18.6899339 },
+    { "lat": 54.1585253, "lon": 18.6903134 },
+    { "lat": 54.1585215, "lon": 18.6907539 },
+    { "lat": 54.1581483, "lon": 18.6907386 },
+    { "lat": 54.1579531, "lon": 18.6907294 },
+    { "lat": 54.1561256, "lon": 18.6906497 },
+    { "lat": 54.1561322, "lon": 18.6869643 },
+    { "lat": 54.1564258, "lon": 18.6869805 },
+    { "lat": 54.1564356, "lon": 18.6867509 },
+    { "lat": 54.1586500, "lon": 18.6868457 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "landuse": "industrial",
+    "name": "WRG Kolnik",
+    "operator": "Gaz-System",
+    "operator:wikidata": "Q5528948",
+    "pipeline": "substation",
+    "substance": "gas",
+    "substation": "transmission",
+    "utility": "gas"
+  }
+},
+{
+  "type": "way",
+  "id": 808839281,
+  "bounds": {
+    "minlat": 54.1578722,
+    "minlon": 18.6908455,
+    "maxlat": 54.1581629,
+    "maxlon": 18.6911659
+  },
+  "nodes": [
+    7563311272,
+    7563293868,
+    7563311273,
+    7563311274,
+    7563311275,
+    7563311272
+  ],
+  "geometry": [
+    { "lat": 54.1581629, "lon": 18.6908673 },
+    { "lat": 54.1581381, "lon": 18.6908654 },
+    { "lat": 54.1578801, "lon": 18.6908455 },
+    { "lat": 54.1578722, "lon": 18.6911441 },
+    { "lat": 54.1581550, "lon": 18.6911659 },
+    { "lat": 54.1581629, "lon": 18.6908673 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "landuse": "industrial",
+    "pipeline": "substation",
+    "utility": "gas"
+  }
+},
+{
+  "type": "way",
+  "id": 838847389,
+  "bounds": {
+    "minlat": 54.1701301,
+    "minlon": 18.7073028,
+    "maxlat": 54.1712100,
+    "maxlon": 18.7087212
+  },
+  "nodes": [
+    7828034338,
+    7828034329,
+    3685250792,
+    3685250791,
+    7828034337,
+    7828034336,
+    7828034338
+  ],
+  "geometry": [
+    { "lat": 54.1712100, "lon": 18.7077185 },
+    { "lat": 54.1709413, "lon": 18.7082306 },
+    { "lat": 54.1706839, "lon": 18.7087212 },
+    { "lat": 54.1701301, "lon": 18.7080204 },
+    { "lat": 54.1705726, "lon": 18.7077400 },
+    { "lat": 54.1709117, "lon": 18.7073028 },
+    { "lat": 54.1712100, "lon": 18.7077185 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "craft": "stonemason",
+    "email": "biuro@orangestone.pl",
+    "landuse": "industrial",
+    "name": "Orange Stone",
+    "opening_hours": "Mo-Fr 08:00-16:00",
+    "phone": "+48 602 738 862",
+    "website": "https://orangestone.pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 863774541,
+  "bounds": {
+    "minlat": 54.1840229,
+    "minlon": 18.6778793,
+    "maxlat": 54.1846900,
+    "maxlon": 18.6788257
+  },
+  "nodes": [
+    8047185032,
+    8047185030,
+    8047185029,
+    8047200147,
+    8047200247,
+    8932680247,
+    8932680242,
+    8932680241,
+    8047185024,
+    8047185023,
+    8047185032
+  ],
+  "geometry": [
+    { "lat": 54.1844329, "lon": 18.6778793 },
+    { "lat": 54.1844807, "lon": 18.6780846 },
+    { "lat": 54.1846057, "lon": 18.6780036 },
+    { "lat": 54.1846900, "lon": 18.6784743 },
+    { "lat": 54.1842721, "lon": 18.6787225 },
+    { "lat": 54.1840835, "lon": 18.6788257 },
+    { "lat": 54.1840519, "lon": 18.6786129 },
+    { "lat": 54.1840710, "lon": 18.6784725 },
+    { "lat": 54.1840229, "lon": 18.6781527 },
+    { "lat": 54.1842472, "lon": 18.6780008 },
+    { "lat": 54.1844329, "lon": 18.6778793 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 865764796,
+  "bounds": {
+    "minlat": 54.1744674,
+    "minlon": 18.7088587,
+    "maxlat": 54.1754158,
+    "maxlon": 18.7111262
+  },
+  "nodes": [
+    2766726556,
+    8069842127,
+    8069842126,
+    8069842125,
+    2504262227,
+    2504262228,
+    2504262229,
+    2766726556
+  ],
+  "geometry": [
+    { "lat": 54.1753219, "lon": 18.7099365 },
+    { "lat": 54.1754158, "lon": 18.7095670 },
+    { "lat": 54.1747022, "lon": 18.7090235 },
+    { "lat": 54.1744774, "lon": 18.7088587 },
+    { "lat": 54.1744674, "lon": 18.7098008 },
+    { "lat": 54.1745225, "lon": 18.7107711 },
+    { "lat": 54.1749984, "lon": 18.7111262 },
+    { "lat": 54.1753219, "lon": 18.7099365 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "landuse": "industrial",
+    "name": "KLIMOR",
+    "website": "https://www.klimor.com/pl/"
+  }
+},
+{
+  "type": "way",
+  "id": 865764866,
+  "bounds": {
+    "minlat": 54.1731212,
+    "minlon": 18.6971040,
+    "maxlat": 54.1731683,
+    "maxlon": 18.6971144
+  },
+  "nodes": [
+    8069842556,
+    8069842555
+  ],
+  "geometry": [
+    { "lat": 54.1731212, "lon": 18.6971040 },
+    { "lat": 54.1731683, "lon": 18.6971144 }
+  ],
+  "tags": {
+    "barrier": "hedge"
+  }
+},
+{
+  "type": "way",
+  "id": 865764867,
+  "bounds": {
+    "minlat": 54.1730443,
+    "minlon": 18.6973363,
+    "maxlat": 54.1730661,
+    "maxlon": 18.6974997
+  },
+  "nodes": [
+    8069842559,
+    8069842558,
+    8069842557
+  ],
+  "geometry": [
+    { "lat": 54.1730475, "lon": 18.6973363 },
+    { "lat": 54.1730443, "lon": 18.6974436 },
+    { "lat": 54.1730661, "lon": 18.6974997 }
+  ],
+  "tags": {
+    "barrier": "hedge"
+  }
+},
+{
+  "type": "way",
+  "id": 865764868,
+  "bounds": {
+    "minlat": 54.1730454,
+    "minlon": 18.6970860,
+    "maxlat": 54.1731080,
+    "maxlon": 18.6972722
+  },
+  "nodes": [
+    8069842563,
+    8069842562,
+    8069842561
+  ],
+  "geometry": [
+    { "lat": 54.1731080, "lon": 18.6971001 },
+    { "lat": 54.1730495, "lon": 18.6970860 },
+    { "lat": 54.1730454, "lon": 18.6972722 }
+  ],
+  "tags": {
+    "barrier": "hedge"
+  }
+},
+{
+  "type": "way",
+  "id": 865764876,
+  "bounds": {
+    "minlat": 54.1733894,
+    "minlon": 18.6978036,
+    "maxlat": 54.1740561,
+    "maxlon": 18.6986849
+  },
+  "nodes": [
+    8069842716,
+    8069842597,
+    8069842604,
+    8069842599,
+    8069842603,
+    8069842602
+  ],
+  "geometry": [
+    { "lat": 54.1740093, "lon": 18.6986849 },
+    { "lat": 54.1740391, "lon": 18.6981234 },
+    { "lat": 54.1740561, "lon": 18.6978036 },
+    { "lat": 54.1739400, "lon": 18.6978081 },
+    { "lat": 54.1733990, "lon": 18.6978292 },
+    { "lat": 54.1733894, "lon": 18.6986830 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 865764888,
+  "bounds": {
+    "minlat": 54.1727622,
+    "minlon": 18.6986830,
+    "maxlat": 54.1740093,
+    "maxlon": 18.6996713
+  },
+  "nodes": [
+    8069842716,
+    8069842602,
+    11626464491,
+    11626464490,
+    8069842581,
+    8069842714,
+    8069842706,
+    8069842713,
+    8069842696,
+    8069842695,
+    8069842694,
+    8069842709,
+    8069842692,
+    8069842707,
+    8069842704,
+    8069842716
+  ],
+  "geometry": [
+    { "lat": 54.1740093, "lon": 18.6986849 },
+    { "lat": 54.1733894, "lon": 18.6986830 },
+    { "lat": 54.1729386, "lon": 18.6986875 },
+    { "lat": 54.1729300, "lon": 18.6987881 },
+    { "lat": 54.1727973, "lon": 18.6987537 },
+    { "lat": 54.1727847, "lon": 18.6988911 },
+    { "lat": 54.1727834, "lon": 18.6989096 },
+    { "lat": 54.1727816, "lon": 18.6989356 },
+    { "lat": 54.1727622, "lon": 18.6991881 },
+    { "lat": 54.1730237, "lon": 18.6992211 },
+    { "lat": 54.1730069, "lon": 18.6996048 },
+    { "lat": 54.1734463, "lon": 18.6996713 },
+    { "lat": 54.1734649, "lon": 18.6991741 },
+    { "lat": 54.1739808, "lon": 18.6991805 },
+    { "lat": 54.1739815, "lon": 18.6991643 },
+    { "lat": 54.1740093, "lon": 18.6986849 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 865764928,
+  "bounds": {
+    "minlat": 54.1712880,
+    "minlon": 18.6976803,
+    "maxlat": 54.1722900,
+    "maxlon": 18.6992993
+  },
+  "nodes": [
+    8069843047,
+    8069843046,
+    8069843045,
+    8069843044,
+    8069843043,
+    8069843042,
+    8069843040,
+    8069843047
+  ],
+  "geometry": [
+    { "lat": 54.1722900, "lon": 18.6983381 },
+    { "lat": 54.1713986, "lon": 18.6992993 },
+    { "lat": 54.1712880, "lon": 18.6992422 },
+    { "lat": 54.1713654, "lon": 18.6976831 },
+    { "lat": 54.1715871, "lon": 18.6976803 },
+    { "lat": 54.1718109, "lon": 18.6977154 },
+    { "lat": 54.1720764, "lon": 18.6977849 },
+    { "lat": 54.1722900, "lon": 18.6983381 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 868416071,
+  "bounds": {
+    "minlat": 54.1517075,
+    "minlon": 18.6637250,
+    "maxlat": 54.1525581,
+    "maxlon": 18.6653987
+  },
+  "nodes": [
+    8094585772,
+    8094585767,
+    8094585769,
+    8094585770,
+    8094585771,
+    8094585773,
+    8094585772
+  ],
+  "geometry": [
+    { "lat": 54.1522015, "lon": 18.6637250 },
+    { "lat": 54.1525179, "lon": 18.6644008 },
+    { "lat": 54.1525581, "lon": 18.6644867 },
+    { "lat": 54.1521937, "lon": 18.6652994 },
+    { "lat": 54.1521497, "lon": 18.6653987 },
+    { "lat": 54.1517075, "lon": 18.6648247 },
+    { "lat": 54.1522015, "lon": 18.6637250 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "landuse": "industrial"
+  }
+},
+{
+  "type": "way",
+  "id": 870751001,
+  "bounds": {
+    "minlat": 54.1558829,
+    "minlon": 18.7087054,
+    "maxlat": 54.1565412,
+    "maxlon": 18.7094696
+  },
+  "nodes": [
+    8111396000,
+    8111395999,
+    8111395998,
+    8111395997,
+    8111395996,
+    8111395995,
+    8111396000
+  ],
+  "geometry": [
+    { "lat": 54.1565412, "lon": 18.7087054 },
+    { "lat": 54.1559441, "lon": 18.7087969 },
+    { "lat": 54.1558870, "lon": 18.7088350 },
+    { "lat": 54.1558829, "lon": 18.7090929 },
+    { "lat": 54.1561045, "lon": 18.7092091 },
+    { "lat": 54.1564622, "lon": 18.7094696 },
+    { "lat": 54.1565412, "lon": 18.7087054 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 1028804438,
+  "bounds": {
+    "minlat": 54.1706100,
+    "minlon": 18.6856313,
+    "maxlat": 54.1708909,
+    "maxlon": 18.6862502
+  },
+  "nodes": [
+    9484904367,
+    9484904368
+  ],
+  "geometry": [
+    { "lat": 54.1708909, "lon": 18.6856313 },
+    { "lat": 54.1706100, "lon": 18.6862502 }
+  ],
+  "tags": {
+    "barrier": "hedge",
+    "height": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1028804439,
+  "bounds": {
+    "minlat": 54.1705720,
+    "minlon": 18.6855754,
+    "maxlat": 54.1708550,
+    "maxlon": 18.6861907
+  },
+  "nodes": [
+    9484904369,
+    9484904370
+  ],
+  "geometry": [
+    { "lat": 54.1708550, "lon": 18.6855754 },
+    { "lat": 54.1705720, "lon": 18.6861907 }
+  ],
+  "tags": {
+    "barrier": "hedge",
+    "height": "1"
+  }
+},
+{
+  "type": "way",
+  "id": 1313028166,
+  "bounds": {
+    "minlat": 54.1726251,
+    "minlon": 18.6983598,
+    "maxlat": 54.1726695,
+    "maxlon": 18.6984320
+  },
+  "nodes": [
+    12153692733,
+    12153692734,
+    12153692735,
+    12153692736,
+    12153692733
+  ],
+  "geometry": [
+    { "lat": 54.1726695, "lon": 18.6983644 },
+    { "lat": 54.1726674, "lon": 18.6984320 },
+    { "lat": 54.1726251, "lon": 18.6984289 },
+    { "lat": 54.1726269, "lon": 18.6983598 },
+    { "lat": 54.1726695, "lon": 18.6983644 }
+  ],
+  "tags": {
+    "barrier": "fence"
+  }
+},
+{
+  "type": "way",
+  "id": 1358327482,
+  "bounds": {
+    "minlat": 54.1511153,
+    "minlon": 18.6606087,
+    "maxlat": 54.1513814,
+    "maxlon": 18.6613078
+  },
+  "nodes": [
+    12570954700,
+    12570965501
+  ],
+  "geometry": [
+    { "lat": 54.1511153, "lon": 18.6606087 },
+    { "lat": 54.1513814, "lon": 18.6613078 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "material": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1358327484,
+  "bounds": {
+    "minlat": 54.1514445,
+    "minlon": 18.6614682,
+    "maxlat": 54.1516545,
+    "maxlon": 18.6620147
+  },
+  "nodes": [
+    12570965504,
+    12570965505
+  ],
+  "geometry": [
+    { "lat": 54.1514445, "lon": 18.6614682 },
+    { "lat": 54.1516545, "lon": 18.6620147 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "material": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1358327485,
+  "bounds": {
+    "minlat": 54.1516934,
+    "minlon": 18.6621104,
+    "maxlat": 54.1523270,
+    "maxlon": 18.6637768
+  },
+  "nodes": [
+    12570965506,
+    12570965507,
+    12570965508
+  ],
+  "geometry": [
+    { "lat": 54.1516934, "lon": 18.6621104 },
+    { "lat": 54.1517570, "lon": 18.6622915 },
+    { "lat": 54.1523270, "lon": 18.6637768 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "material": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1358327492,
+  "bounds": {
+    "minlat": 54.1513947,
+    "minlon": 18.6615668,
+    "maxlat": 54.1516786,
+    "maxlon": 18.6620804
+  },
+  "nodes": [
+    12570965526,
+    12570965527,
+    12570965528,
+    12570965529,
+    12570965530
+  ],
+  "geometry": [
+    { "lat": 54.1516786, "lon": 18.6620804 },
+    { "lat": 54.1516364, "lon": 18.6620448 },
+    { "lat": 54.1515925, "lon": 18.6619743 },
+    { "lat": 54.1514065, "lon": 18.6615698 },
+    { "lat": 54.1513947, "lon": 18.6615668 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "material": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1358327493,
+  "bounds": {
+    "minlat": 54.1513669,
+    "minlon": 18.6615579,
+    "maxlat": 54.1516964,
+    "maxlon": 18.6624092
+  },
+  "nodes": [
+    12570965531,
+    12570965532,
+    12570965533,
+    12570965534,
+    12570965535,
+    12570965536
+  ],
+  "geometry": [
+    { "lat": 54.1513669, "lon": 18.6615579 },
+    { "lat": 54.1513700, "lon": 18.6615883 },
+    { "lat": 54.1515982, "lon": 18.6623446 },
+    { "lat": 54.1516186, "lon": 18.6623862 },
+    { "lat": 54.1516468, "lon": 18.6624092 },
+    { "lat": 54.1516964, "lon": 18.6624025 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "material": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1358327499,
+  "bounds": {
+    "minlat": 54.1502047,
+    "minlon": 18.6629869,
+    "maxlat": 54.1519873,
+    "maxlon": 18.6650374
+  },
+  "nodes": [
+    12570965551,
+    12570965552,
+    12570965553,
+    12570965554
+  ],
+  "geometry": [
+    { "lat": 54.1519873, "lon": 18.6629869 },
+    { "lat": 54.1518728, "lon": 18.6632229 },
+    { "lat": 54.1512753, "lon": 18.6638892 },
+    { "lat": 54.1502047, "lon": 18.6650374 }
+  ],
+  "tags": {
+    "barrier": "wall",
+    "material": "metal",
+    "wall": "noise_barrier"
+  }
+},
+{
+  "type": "way",
+  "id": 1358363512,
+  "bounds": {
+    "minlat": 54.1607635,
+    "minlon": 18.6490517,
+    "maxlat": 54.1608098,
+    "maxlon": 18.6491266
+  },
+  "nodes": [
+    12571276448,
+    12571276449
+  ],
+  "geometry": [
+    { "lat": 54.1608098, "lon": 18.6490517 },
+    { "lat": 54.1607635, "lon": 18.6491266 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "material": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1358363513,
+  "bounds": {
+    "minlat": 54.1607983,
+    "minlon": 18.6491205,
+    "maxlat": 54.1608490,
+    "maxlon": 18.6492050
+  },
+  "nodes": [
+    12571276450,
+    12571276451
+  ],
+  "geometry": [
+    { "lat": 54.1608490, "lon": 18.6491205 },
+    { "lat": 54.1607983, "lon": 18.6492050 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "material": "metal"
+  }
+},
+{
+  "type": "way",
+  "id": 1413076345,
+  "bounds": {
+    "minlat": 54.1586564,
+    "minlon": 18.7093682,
+    "maxlat": 54.1587250,
+    "maxlon": 18.7095644
+  },
+  "nodes": [
+    12986090196,
+    12986090197,
+    12986090198,
+    12986090199,
+    12986090200,
+    12986098801
+  ],
+  "geometry": [
+    { "lat": 54.1586564, "lon": 18.7093682 },
+    { "lat": 54.1586724, "lon": 18.7094010 },
+    { "lat": 54.1586900, "lon": 18.7094419 },
+    { "lat": 54.1587021, "lon": 18.7094787 },
+    { "lat": 54.1587122, "lon": 18.7095129 },
+    { "lat": 54.1587250, "lon": 18.7095644 }
+  ],
+  "tags": {
+    "barrier": "fence",
+    "fence_type": "railing",
+    "height": "1",
+    "material": "metal"
+  }
+}
+
+  ]
+}

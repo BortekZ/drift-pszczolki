@@ -1,0 +1,3252 @@
+{
+  "version": 0.6,
+  "generator": "Overpass API 0.7.62.11 87bfad18",
+  "osm3s": {
+    "timestamp_osm_base": "2026-12-09T21:21:58Z",
+    "copyright": "The data included in this document is from www.openstreetmap.org. The data is made available under ODbL."
+  },
+  "elements": [
+
+{
+  "type": "node",
+  "id": 1426089534,
+  "lat": 54.1850526,
+  "lon": 18.6824389,
+  "tags": {
+    "name": "Skowarcz",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "station",
+    "railway": "halt",
+    "train": "yes",
+    "wikidata": "Q5475570",
+    "wikipedia": "pl:Skowarcz (przystanek kolejowy)"
+  }
+},
+{
+  "type": "node",
+  "id": 1426090136,
+  "lat": 54.1847276,
+  "lon": 18.6784623,
+  "tags": {
+    "bench": "yes",
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Skowarcz",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 1426090326,
+  "lat": 54.1852620,
+  "lon": 18.6784044,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Skowarcz",
+    "public_transport": "platform",
+    "shelter": "yes",
+    "tactile_paving": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 1426276090,
+  "lat": 54.1746028,
+  "lon": 18.7016608,
+  "tags": {
+    "name": "Pszczółki",
+    "name:de": "Hohenstein",
+    "name:ru": "Пшчулки",
+    "name:uk": "Пщулкі",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "station",
+    "railway": "station",
+    "railway:ref": "Pk",
+    "train": "yes",
+    "wikidata": "Q2258766",
+    "wikipedia": "pl:Pszczółki (stacja kolejowa)"
+  }
+},
+{
+  "type": "node",
+  "id": 1426278720,
+  "lat": 54.1885746,
+  "lon": 18.6753608,
+  "tags": {
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 1426278880,
+  "lat": 54.1859699,
+  "lon": 18.6857750,
+  "tags": {
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 2317537386,
+  "lat": 54.1725093,
+  "lon": 18.6995677,
+  "tags": {
+    "amenity": "atm",
+    "name": "Bankomat Bank Spółdzielczy",
+    "operator": "BS"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568813,
+  "lat": 54.1727951,
+  "lon": 18.6972959,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "linia 50",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568821,
+  "lat": 54.1741154,
+  "lon": 18.6992727,
+  "tags": {
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568834,
+  "lat": 54.1730184,
+  "lon": 18.6963917,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "linia 50",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568848,
+  "lat": 54.1765874,
+  "lon": 18.6889677,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pszczółki Gdańska",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568851,
+  "lat": 54.1757863,
+  "lon": 18.6898356,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 2317568854,
+  "lat": 54.1738989,
+  "lon": 18.7004599,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "6",
+    "addr:postcode": "83-032",
+    "addr:street": "Kościelna",
+    "contact:facebook": "https://www.facebook.com/palcemczesaneizabelawesierskaohl/",
+    "contact:instagram": "https://www.instagram.com/izabelawesierskaohl",
+    "name": "Palcem Czesane",
+    "phone": "+48 781 938 683",
+    "shop": "hairdresser"
+  }
+},
+{
+  "type": "node",
+  "id": 2339609435,
+  "lat": 54.1727142,
+  "lon": 18.7008360,
+  "tags": {
+    "name": "Piekarnia Pszczółka",
+    "shop": "bakery"
+  }
+},
+{
+  "type": "node",
+  "id": 3955111466,
+  "lat": 54.1841118,
+  "lon": 18.6835066,
+  "tags": {
+    "name": "Skowarcz",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 5698762637,
+  "lat": 54.1835918,
+  "lon": 18.7095169,
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "capacity": "5",
+    "fee": "no",
+    "parking": "street_side",
+    "supervised": "no",
+    "surface": "gravel"
+  }
+},
+{
+  "type": "node",
+  "id": 6016102874,
+  "lat": 54.1751577,
+  "lon": 18.7580480,
+  "tags": {
+    "bench": "yes",
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8069842580,
+  "lat": 54.1734166,
+  "lon": 18.6974085,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "name": "Pszczółki Gdańska",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 8094585779,
+  "lat": 54.1536310,
+  "lon": 18.6670788,
+  "tags": {
+    "addr:city": "Rębielcz",
+    "addr:housenumber": "46",
+    "addr:postcode": "83-032",
+    "addr:street": "Główna",
+    "brand": "Groszek",
+    "brand:wikidata": "Q9280965",
+    "name": "Groszek",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 8111395700,
+  "lat": 54.1554987,
+  "lon": 18.7112534,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 8634432468,
+  "lat": 54.1731605,
+  "lon": 18.6962483,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "Przy automyjni",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "operator:wikipedia": "pl:InPost",
+    "parcel_mail_in": "yes",
+    "ref": "PSC01M",
+    "website": "https://inpost.pl/paczkomat-pszczolki-psc01m-pomorska-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 9340668510,
+  "lat": 54.1765986,
+  "lon": 18.6891479,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "Przy szkole nauki jazdy PLUS",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "operator:wikipedia": "pl:InPost",
+    "parcel_mail_in": "yes",
+    "ref": "PSC02N",
+    "website": "https://inpost.pl/paczkomat-pszczolki-psc02n-gdanska-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 9340668511,
+  "lat": 54.1730180,
+  "lon": 18.6836071,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "przy supermarkecie ZET",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "operator:wikipedia": "pl:InPost",
+    "parcel_mail_in": "yes",
+    "parcel_pickup": "yes",
+    "ref": "PSC02M",
+    "website": "https://inpost.pl/paczkomat-pszczolki-psc02m-sportowa-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217893,
+  "lat": 54.1480082,
+  "lon": 18.7396155,
+  "tags": {
+    "name": "Miłobądź",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217914,
+  "lat": 54.1745852,
+  "lon": 18.7016327,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217915,
+  "lat": 54.1744965,
+  "lon": 18.7015111,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217916,
+  "lat": 54.1746265,
+  "lon": 18.7016741,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929217917,
+  "lat": 54.1747137,
+  "lon": 18.7018031,
+  "tags": {
+    "name": "Pszczółki",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 9929437683,
+  "lat": 54.1859226,
+  "lon": 18.6815212,
+  "tags": {
+    "name": "Skowarcz",
+    "public_transport": "stop_position",
+    "railway": "stop",
+    "train": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 10090360122,
+  "lat": 54.1610184,
+  "lon": 18.6486035,
+  "tags": {
+    "amenity": "shelter",
+    "bench": "yes",
+    "bin": "yes",
+    "lit": "no",
+    "name": "Żelisławki Leśna",
+    "shelter_type": "public_transport"
+  }
+},
+{
+  "type": "node",
+  "id": 10106121726,
+  "lat": 54.1572067,
+  "lon": 18.7123094,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 10106121763,
+  "lat": 54.1631022,
+  "lon": 18.7084849,
+  "tags": {
+    "bus": "yes",
+    "highway": "bus_stop",
+    "public_transport": "platform"
+  }
+},
+{
+  "type": "node",
+  "id": 11077239243,
+  "lat": 54.1556973,
+  "lon": 18.6526682,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Żelisławki Kościół",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11077239244,
+  "lat": 54.1557034,
+  "lon": 18.6528313,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Żelisławki Kościół",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11077239245,
+  "lat": 54.1610469,
+  "lon": 18.6488410,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Żelisławki Lesna",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11077277824,
+  "lat": 54.1543331,
+  "lon": 18.6686900,
+  "tags": {
+    "bin": "yes",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Rębiecz",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 11241913878,
+  "lat": 54.1849899,
+  "lon": 18.6462533,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Ulkowy Tartak",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11241913879,
+  "lat": 54.1850099,
+  "lon": 18.6461490,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Ulkowy Tartak",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11241913880,
+  "lat": 54.1886391,
+  "lon": 18.6493977,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Ulkowy Wschód",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 11241913881,
+  "lat": 54.1886834,
+  "lon": 18.6493204,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "name": "Ulkowy Wschód",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092626,
+  "lat": 54.1720813,
+  "lon": 18.6911056,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "no",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092627,
+  "lat": 54.1713513,
+  "lon": 18.6901352,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "no",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092628,
+  "lat": 54.1702446,
+  "lon": 18.6886549,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "no",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092633,
+  "lat": 54.1701860,
+  "lon": 18.6886377,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092634,
+  "lat": 54.1702066,
+  "lon": 18.6888246,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092635,
+  "lat": 54.1693555,
+  "lon": 18.6874737,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "no",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092636,
+  "lat": 54.1660454,
+  "lon": 18.6834062,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12078092637,
+  "lat": 54.1660208,
+  "lon": 18.6835185,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12091531411,
+  "lat": 54.1727598,
+  "lon": 18.6787649,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12091531413,
+  "lat": 54.1728786,
+  "lon": 18.6795157,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12091608696,
+  "lat": 54.1731419,
+  "lon": 18.6871480,
+  "tags": {
+    "bus": "yes",
+    "departures_board": "no",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12091608698,
+  "lat": 54.1731456,
+  "lon": 18.6872406,
+  "tags": {
+    "amenity": "bench",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12241787491,
+  "lat": 54.1719246,
+  "lon": 18.6983492,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "name": "Oko-Pasja",
+    "shop": "optician"
+  }
+},
+{
+  "type": "node",
+  "id": 12241787493,
+  "lat": 54.1717954,
+  "lon": 18.6984921,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "brand": "Pepco",
+    "brand:wikidata": "Q11815580",
+    "name": "Pepco",
+    "shop": "clothes"
+  }
+},
+{
+  "type": "node",
+  "id": 12241787494,
+  "lat": 54.1716649,
+  "lon": 18.6986248,
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "2A",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "brand": "Rossmann",
+    "brand:wikidata": "Q316004",
+    "name": "Rossmann",
+    "shop": "chemist",
+    "website": "https://www.rossmann.pl/drogerie/Drogeria-Rossmann-tczewska-2a,pszczolki,22,2457"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040735,
+  "lat": 54.1542083,
+  "lon": 18.6683069,
+  "tags": {
+    "bench": "no",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "no"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040737,
+  "lat": 54.1542882,
+  "lon": 18.6683630,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "no",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040744,
+  "lat": 54.1546642,
+  "lon": 18.6696109,
+  "tags": {
+    "amenity": "shelter",
+    "shelter_type": "picnic_shelter"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040746,
+  "lat": 54.1544501,
+  "lon": 18.6697095,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040747,
+  "lat": 54.1544877,
+  "lon": 18.6697866,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040749,
+  "lat": 54.1547102,
+  "lon": 18.6702649,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "no",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040756,
+  "lat": 54.1546538,
+  "lon": 18.6693184,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040757,
+  "lat": 54.1546114,
+  "lon": 18.6692135,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040758,
+  "lat": 54.1545817,
+  "lon": 18.6691447,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040759,
+  "lat": 54.1542212,
+  "lon": 18.6683059,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040760,
+  "lat": 54.1535422,
+  "lon": 18.6670025,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040761,
+  "lat": 54.1535963,
+  "lon": 18.6672218,
+  "tags": {
+    "amenity": "waste_basket"
+  }
+},
+{
+  "type": "node",
+  "id": 12571040762,
+  "lat": 54.1536066,
+  "lon": 18.6671063,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "no",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12571152707,
+  "lat": 54.1558076,
+  "lon": 18.6528784,
+  "tags": {
+    "amenity": "waste_basket",
+    "colour": "#008000",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 12571152750,
+  "lat": 54.1571113,
+  "lon": 18.6500164,
+  "tags": {
+    "amenity": "waste_basket",
+    "colour": "#008000",
+    "material": "plastic"
+  }
+},
+{
+  "type": "node",
+  "id": 12983450669,
+  "lat": 54.1572086,
+  "lon": 18.7101444,
+  "tags": {
+    "amenity": "waste_basket",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 12983450671,
+  "lat": 54.1564724,
+  "lon": 18.7094844,
+  "tags": {
+    "bench": "yes",
+    "bin": "no",
+    "bus": "yes",
+    "departures_board": "timetable",
+    "highway": "bus_stop",
+    "public_transport": "platform",
+    "shelter": "yes"
+  }
+},
+{
+  "type": "node",
+  "id": 12983450673,
+  "lat": 54.1557360,
+  "lon": 18.7089870,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "Przy sklepie Maja",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "parcel_pickup": "yes",
+    "ref": "KOLN01M",
+    "website": "https://inpost.pl/paczkomat-kolnik-koln01m-topolowa-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 12983450674,
+  "lat": 54.1556929,
+  "lon": 18.7090495,
+  "tags": {
+    "amenity": "waste_basket",
+    "colour": "#008000",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 12986090160,
+  "lat": 54.1543760,
+  "lon": 18.7088270,
+  "tags": {
+    "amenity": "waste_basket",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 12986090168,
+  "lat": 54.1542984,
+  "lon": 18.7086549,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12986090169,
+  "lat": 54.1543037,
+  "lon": 18.7085326,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "yes",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12986090170,
+  "lat": 54.1543276,
+  "lon": 18.7083027,
+  "tags": {
+    "amenity": "waste_basket",
+    "material": "steel"
+  }
+},
+{
+  "type": "node",
+  "id": 12986090175,
+  "lat": 54.1556207,
+  "lon": 18.7085455,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "no",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 12986098810,
+  "lat": 54.1587331,
+  "lon": 18.7095628,
+  "tags": {
+    "amenity": "waste_basket",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 12986098813,
+  "lat": 54.1588260,
+  "lon": 18.7106032,
+  "tags": {
+    "amenity": "waste_basket",
+    "material": "metal"
+  }
+},
+{
+  "type": "node",
+  "id": 12986098828,
+  "lat": 54.1539231,
+  "lon": 18.7092685,
+  "tags": {
+    "amenity": "bench",
+    "armrest": "no",
+    "backrest": "yes",
+    "material": "wood"
+  }
+},
+{
+  "type": "node",
+  "id": 13384308311,
+  "lat": 54.1713362,
+  "lon": 18.6989573,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "Na Parkingu Parku Handlowego",
+    "fixme": "Lokalizacja z danych InPost - do weryfikacji",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "ref": "PSC03M"
+  }
+},
+{
+  "type": "node",
+  "id": 13384308312,
+  "lat": 54.1697752,
+  "lon": 18.6885370,
+  "tags": {
+    "amenity": "parcel_locker",
+    "app_operated": "only",
+    "brand": "Appkomat InPost",
+    "brand:wikidata": "Q130375314",
+    "description": "Parking przy prywatnej posesji",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "parcel_pickup": "yes",
+    "payment:app": "yes",
+    "ref": "PSC02BAPP",
+    "website": "https://inpost.pl/paczkomat-pszczolki-psc02bapp-lipowa-paczkomaty-pomorskie",
+    "wheelchair": "limited"
+  }
+},
+{
+  "type": "node",
+  "id": 13384308313,
+  "lat": 54.1836549,
+  "lon": 18.6919274,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "Na posesji prywatnej",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "ref": "XWC01M",
+    "website": "https://inpost.pl/paczkomat-skowarcz-xwc01m-daliowa-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 13384308332,
+  "lat": 54.1783730,
+  "lon": 18.6870416,
+  "tags": {
+    "brand": "Lidl",
+    "brand:wikidata": "Q151954",
+    "name": "Lidl",
+    "shop": "supermarket"
+  }
+},
+{
+  "type": "node",
+  "id": 13384311621,
+  "lat": 54.1785277,
+  "lon": 18.6871725,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Appkomat InPost",
+    "brand:wikidata": "Q130375314",
+    "description": "Przy supermarkecie Lidl",
+    "fixme": "Lokalizacja z danych InPost - do weryfikacji",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "ref": "PSC01BAPP"
+  }
+},
+{
+  "type": "node",
+  "id": 13384311622,
+  "lat": 54.1852069,
+  "lon": 18.6788422,
+  "tags": {
+    "name": "Mini Max",
+    "shop": "convenience"
+  }
+},
+{
+  "type": "node",
+  "id": 13384311623,
+  "lat": 54.1852641,
+  "lon": 18.6786137,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "Przy sklepie Mini Max",
+    "fixme": "Lokalizacja z danych InPost - do weryfikacji",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "ref": "XWC02M",
+    "website": "https://inpost.pl/paczkomat-skowarcz-xwc02m-gdanska-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 13384311626,
+  "lat": 54.1536597,
+  "lon": 18.6672056,
+  "tags": {
+    "amenity": "parcel_locker",
+    "app_operated": "only",
+    "brand": "Appkomat InPost",
+    "brand:wikidata": "Q130375314",
+    "description": "przy sklepie Groszek",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "ref": "RBL01BAPP",
+    "website": "https://inpost.pl/paczkomat-rebielcz-rbl01bapp-glowna-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 13384311627,
+  "lat": 54.1584261,
+  "lon": 18.6524915,
+  "tags": {
+    "amenity": "parcel_locker",
+    "brand": "Paczkomat InPost",
+    "brand:wikidata": "Q110970254",
+    "description": "przy sklepie",
+    "fixme": "Lokalizacja z danych InPost - do weryfikacji",
+    "opening_hours": "24/7",
+    "operator": "InPost",
+    "operator:wikidata": "Q3182097",
+    "parcel_mail_in": "yes",
+    "ref": "ZEQ01M",
+    "website": "https://inpost.pl/paczkomat-zelislawki-zeq01m-palacowa-paczkomaty-pomorskie"
+  }
+},
+{
+  "type": "node",
+  "id": 14305358301,
+  "lat": 54.1735267,
+  "lon": 18.6933837,
+  "tags": {
+    "addr:housenumber": "1",
+    "addr:street": "Pomorska",
+    "shop": "variety_store"
+  }
+},
+{
+  "type": "node",
+  "id": 14459927601,
+  "lat": 54.1733691,
+  "lon": 18.6968068,
+  "tags": {
+    "addr:housenumber": "13",
+    "addr:street": "Pomorska",
+    "shop": "florist"
+  }
+},
+{
+  "type": "way",
+  "id": 177388004,
+  "bounds": {
+    "minlat": 54.1739093,
+    "minlon": 18.6931190,
+    "maxlat": 54.1740909,
+    "maxlon": 18.6937320
+  },
+  "nodes": [
+    1878401418,
+    1878401421,
+    1878401409,
+    9449814290,
+    9449814292,
+    9449814293,
+    9449814291,
+    9449814288,
+    9449814289,
+    1878401406,
+    1878401418
+  ],
+  "geometry": [
+    { "lat": 54.1740625, "lon": 18.6931190 },
+    { "lat": 54.1740909, "lon": 18.6937049 },
+    { "lat": 54.1739308, "lon": 18.6937320 },
+    { "lat": 54.1739243, "lon": 18.6936116 },
+    { "lat": 54.1739419, "lon": 18.6936071 },
+    { "lat": 54.1739320, "lon": 18.6934486 },
+    { "lat": 54.1739159, "lon": 18.6934494 },
+    { "lat": 54.1739093, "lon": 18.6932872 },
+    { "lat": 54.1739261, "lon": 18.6932865 },
+    { "lat": 54.1739189, "lon": 18.6931454 },
+    { "lat": 54.1740625, "lon": 18.6931190 }
+  ],
+  "tags": {
+    "brand": "Biedronka",
+    "brand:wikidata": "Q857182",
+    "brand:wikipedia": "pl:Biedronka (sieć handlowa)",
+    "building": "retail",
+    "name": "Biedronka",
+    "opening_hours": "Mo-Sa 07:00-21:00; Su 09:00-20:00",
+    "operator": "Jeronimo Martins Polska S.A.",
+    "shop": "supermarket",
+    "website": "https://www.biedronka.pl/pl/shop,id,1673"
+  }
+},
+{
+  "type": "way",
+  "id": 177388009,
+  "bounds": {
+    "minlat": 54.1730462,
+    "minlon": 18.6963544,
+    "maxlat": 54.1736828,
+    "maxlon": 18.6971467
+  },
+  "nodes": [
+    8069843387,
+    8069843419,
+    1878401386,
+    2542024107,
+    2542024105,
+    2542024103,
+    2542024101,
+    1878401377,
+    1878401379,
+    1878401387,
+    8069843397,
+    8069843396,
+    8069843395,
+    8069843394,
+    8069843393,
+    1878401402,
+    8069843391,
+    8069843390,
+    8069843389,
+    8069843388,
+    8069843387
+  ],
+  "geometry": [
+    { "lat": 54.1733989, "lon": 18.6969876 },
+    { "lat": 54.1733906, "lon": 18.6971079 },
+    { "lat": 54.1733724, "lon": 18.6971467 },
+    { "lat": 54.1732690, "lon": 18.6971325 },
+    { "lat": 54.1732785, "lon": 18.6969776 },
+    { "lat": 54.1732058, "lon": 18.6969609 },
+    { "lat": 54.1731952, "lon": 18.6971125 },
+    { "lat": 54.1730462, "lon": 18.6970777 },
+    { "lat": 54.1730665, "lon": 18.6968007 },
+    { "lat": 54.1734060, "lon": 18.6968850 },
+    { "lat": 54.1734192, "lon": 18.6967354 },
+    { "lat": 54.1734647, "lon": 18.6967458 },
+    { "lat": 54.1734761, "lon": 18.6965960 },
+    { "lat": 54.1735170, "lon": 18.6966055 },
+    { "lat": 54.1736086, "lon": 18.6963544 },
+    { "lat": 54.1736828, "lon": 18.6964446 },
+    { "lat": 54.1736003, "lon": 18.6966562 },
+    { "lat": 54.1735121, "lon": 18.6968434 },
+    { "lat": 54.1734516, "lon": 18.6969275 },
+    { "lat": 54.1734048, "lon": 18.6969855 },
+    { "lat": 54.1733989, "lon": 18.6969876 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 177388010,
+  "bounds": {
+    "minlat": 54.1735639,
+    "minlon": 18.6933413,
+    "maxlat": 54.1740853,
+    "maxlon": 18.6942209
+  },
+  "nodes": [
+    1878401404,
+    1878401407,
+    1878401419,
+    1878401416,
+    1878401390,
+    8069843440,
+    8069843441,
+    1878401394,
+    1878401400,
+    3152804218,
+    1878401404
+  ],
+  "geometry": [
+    { "lat": 54.1738984, "lon": 18.6933413 },
+    { "lat": 54.1739212, "lon": 18.6937548 },
+    { "lat": 54.1740853, "lon": 18.6937269 },
+    { "lat": 54.1740427, "lon": 18.6941994 },
+    { "lat": 54.1736470, "lon": 18.6942209 },
+    { "lat": 54.1736445, "lon": 18.6938855 },
+    { "lat": 54.1736900, "lon": 18.6938784 },
+    { "lat": 54.1736915, "lon": 18.6937065 },
+    { "lat": 54.1735790, "lon": 18.6937207 },
+    { "lat": 54.1735639, "lon": 18.6933876 },
+    { "lat": 54.1738984, "lon": 18.6933413 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 177789704,
+  "bounds": {
+    "minlat": 54.1790738,
+    "minlon": 18.6853396,
+    "maxlat": 54.1793853,
+    "maxlon": 18.6858617
+  },
+  "nodes": [
+    1882036868,
+    1882036872,
+    1882036882,
+    1882036879,
+    1882036868
+  ],
+  "geometry": [
+    { "lat": 54.1790738, "lon": 18.6857258 },
+    { "lat": 54.1791482, "lon": 18.6858617 },
+    { "lat": 54.1793853, "lon": 18.6854830 },
+    { "lat": 54.1793097, "lon": 18.6853396 },
+    { "lat": 54.1790738, "lon": 18.6857258 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "32",
+    "addr:postcode": "83-032",
+    "addr:street": "Gdańska",
+    "amenity": "fuel",
+    "brand": "Orlen",
+    "brand:wikidata": "Q971649",
+    "brand:wikipedia": "en:PKN Orlen",
+    "building": "yes",
+    "building:levels": "1",
+    "fuel:diesel": "yes",
+    "fuel:lpg": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Orlen",
+    "opening_hours": "24/7",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 177789725,
+  "bounds": {
+    "minlat": 54.1794883,
+    "minlon": 18.6846689,
+    "maxlat": 54.1797548,
+    "maxlon": 18.6855281
+  },
+  "nodes": [
+    1882036889,
+    5366980736,
+    1882036886,
+    1882036891,
+    1882036889
+  ],
+  "geometry": [
+    { "lat": 54.1796546, "lon": 18.6846689 },
+    { "lat": 54.1794883, "lon": 18.6849233 },
+    { "lat": 54.1795990, "lon": 18.6855281 },
+    { "lat": 54.1797548, "lon": 18.6852882 },
+    { "lat": 54.1796546, "lon": 18.6846689 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 177797729,
+  "bounds": {
+    "minlat": 54.1730865,
+    "minlon": 18.6963188,
+    "maxlat": 54.1735365,
+    "maxlon": 18.6968553
+  },
+  "nodes": [
+    1882103614,
+    1882103539,
+    1882103535,
+    1882103543,
+    1882103538,
+    1882103594,
+    1882103597,
+    1882103603,
+    1882103604,
+    1882103610,
+    9448353937,
+    9448353938,
+    9448353940,
+    9448353939,
+    1882103614
+  ],
+  "geometry": [
+    { "lat": 54.1735365, "lon": 18.6964070 },
+    { "lat": 54.1730942, "lon": 18.6963188 },
+    { "lat": 54.1730865, "lon": 18.6964349 },
+    { "lat": 54.1731212, "lon": 18.6964425 },
+    { "lat": 54.1730944, "lon": 18.6968056 },
+    { "lat": 54.1734051, "lon": 18.6968553 },
+    { "lat": 54.1734189, "lon": 18.6966959 },
+    { "lat": 54.1734646, "lon": 18.6967058 },
+    { "lat": 54.1734758, "lon": 18.6965589 },
+    { "lat": 54.1735251, "lon": 18.6965683 },
+    { "lat": 54.1735293, "lon": 18.6964997 },
+    { "lat": 54.1735045, "lon": 18.6964936 },
+    { "lat": 54.1735101, "lon": 18.6964115 },
+    { "lat": 54.1735359, "lon": 18.6964156 },
+    { "lat": 54.1735365, "lon": 18.6964070 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "13",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "building": "retail",
+    "name": "Zet Delikatesy",
+    "opening_hours": "Mo-Sa 06:00-22:00; Su 10:00-20:00",
+    "shop": "supermarket",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 177797745,
+  "bounds": {
+    "minlat": 54.1727594,
+    "minlon": 18.6967951,
+    "maxlat": 54.1728449,
+    "maxlon": 18.6969543
+  },
+  "nodes": [
+    6353130066,
+    6353130065,
+    6353130064,
+    6353130063,
+    6353130066
+  ],
+  "geometry": [
+    { "lat": 54.1728449, "lon": 18.6968202 },
+    { "lat": 54.1727762, "lon": 18.6967951 },
+    { "lat": 54.1727594, "lon": 18.6969292 },
+    { "lat": 54.1728281, "lon": 18.6969543 },
+    { "lat": 54.1728449, "lon": 18.6968202 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "12B",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "building": "yes",
+    "name": "Jędruś",
+    "opening_hours": "Mo-Fr 06:00-18:00; Sa 06:00-17:00; Su 09:00-17:00",
+    "shop": "bakery",
+    "source:addr": "pszczolki.e-mapa.net",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 177797749,
+  "bounds": {
+    "minlat": 54.1731038,
+    "minlon": 18.6952379,
+    "maxlat": 54.1732371,
+    "maxlon": 18.6954495
+  },
+  "nodes": [
+    1882103548,
+    11824047877,
+    11824047879,
+    11824047880,
+    11824047878,
+    1882103549,
+    11824047881,
+    1882103573,
+    1882103570,
+    1882103548
+  ],
+  "geometry": [
+    { "lat": 54.1731198, "lon": 18.6952390 },
+    { "lat": 54.1731200, "lon": 18.6953144 },
+    { "lat": 54.1731038, "lon": 18.6953146 },
+    { "lat": 54.1731040, "lon": 18.6953825 },
+    { "lat": 54.1731224, "lon": 18.6953823 },
+    { "lat": 54.1731226, "lon": 18.6954495 },
+    { "lat": 54.1732371, "lon": 18.6954485 },
+    { "lat": 54.1732371, "lon": 18.6954301 },
+    { "lat": 54.1732365, "lon": 18.6952379 },
+    { "lat": 54.1731198, "lon": 18.6952390 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "9",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "building": "retail",
+    "name": "Koydo",
+    "shop": "supermarket",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 177797783,
+  "bounds": {
+    "minlat": 54.1729278,
+    "minlon": 18.6984098,
+    "maxlat": 54.1730964,
+    "maxlon": 18.6985563
+  },
+  "nodes": [
+    6353163841,
+    6353163840,
+    6353163843,
+    6353163839,
+    6353163838,
+    6353163837,
+    6353163836,
+    6353163841
+  ],
+  "geometry": [
+    { "lat": 54.1730964, "lon": 18.6985508 },
+    { "lat": 54.1730959, "lon": 18.6985058 },
+    { "lat": 54.1730944, "lon": 18.6985058 },
+    { "lat": 54.1730104, "lon": 18.6985085 },
+    { "lat": 54.1730093, "lon": 18.6984098 },
+    { "lat": 54.1729278, "lon": 18.6984124 },
+    { "lat": 54.1729294, "lon": 18.6985563 },
+    { "lat": 54.1730964, "lon": 18.6985508 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:city:simc": "0170222",
+    "addr:housenumber": "21",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "brand": "Żabka",
+    "brand:wikidata": "Q2589061",
+    "building": "retail",
+    "name": "Żabka",
+    "name:pl": "Żabka",
+    "name:uk": "Жабка",
+    "opening_hours": "Mo-Sa 07:00-20:30; Su 09:00-21:00",
+    "shop": "convenience",
+    "source:addr": "gugik.gov.pl",
+    "website": "https://www.zabka.pl/znajdz-sklep/ID04388-pszczolki-pomorska-21/",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 224519594,
+  "bounds": {
+    "minlat": 54.1725736,
+    "minlon": 18.7015606,
+    "maxlat": 54.1726721,
+    "maxlon": 18.7018569
+  },
+  "nodes": [
+    3439831104,
+    3439819783,
+    3439819784,
+    3439831105,
+    3439831104
+  ],
+  "geometry": [
+    { "lat": 54.1726721, "lon": 18.7015720 },
+    { "lat": 54.1725865, "lon": 18.7015606 },
+    { "lat": 54.1725736, "lon": 18.7018455 },
+    { "lat": 54.1726592, "lon": 18.7018569 },
+    { "lat": 54.1726721, "lon": 18.7015720 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "39",
+    "addr:postcode": "83-032",
+    "addr:street": "Pomorska",
+    "brand": "Lewiatan",
+    "brand:wikidata": "Q11755396",
+    "building": "retail",
+    "name": "Lewiatan",
+    "opening_hours": "Mo-Sa 05:00-17:00; Su 09:00-15:00; PH closed \"niedziele tylko handlowe\"",
+    "shop": "supermarket",
+    "source:addr": "pszczolki.e-mapa.net",
+    "website": "https://www.lewiatan.pl/znajdz-sklep/lewiatan-pszczolki-pomorska-39",
+    "wheelchair": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 224521617,
+  "bounds": {
+    "minlat": 54.1723927,
+    "minlon": 18.6984309,
+    "maxlat": 54.1726953,
+    "maxlon": 18.6994315
+  },
+  "nodes": [
+    2333422369,
+    2333422358,
+    8069842810,
+    8069842809,
+    2333422297,
+    2333422355,
+    2333422379,
+    2333422369
+  ],
+  "geometry": [
+    { "lat": 54.1726953, "lon": 18.6984537 },
+    { "lat": 54.1726280, "lon": 18.6994315 },
+    { "lat": 54.1723927, "lon": 18.6993801 },
+    { "lat": 54.1724132, "lon": 18.6991498 },
+    { "lat": 54.1725788, "lon": 18.6989634 },
+    { "lat": 54.1724272, "lon": 18.6985478 },
+    { "lat": 54.1725386, "lon": 18.6984309 },
+    { "lat": 54.1726953, "lon": 18.6984537 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 224521621,
+  "bounds": {
+    "minlat": 54.1722697,
+    "minlon": 18.6977692,
+    "maxlat": 54.1726575,
+    "maxlon": 18.6982170
+  },
+  "nodes": [
+    2333422260,
+    2333422365,
+    8069842850,
+    2333422299,
+    2333422257,
+    8069843330,
+    8069843329,
+    2333422260
+  ],
+  "geometry": [
+    { "lat": 54.1726231, "lon": 18.6977951 },
+    { "lat": 54.1726575, "lon": 18.6979076 },
+    { "lat": 54.1724966, "lon": 18.6980657 },
+    { "lat": 54.1723452, "lon": 18.6982170 },
+    { "lat": 54.1722697, "lon": 18.6980026 },
+    { "lat": 54.1725224, "lon": 18.6977692 },
+    { "lat": 54.1725503, "lon": 18.6978625 },
+    { "lat": 54.1726231, "lon": 18.6977951 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 224521622,
+  "bounds": {
+    "minlat": 54.1716903,
+    "minlon": 18.6990863,
+    "maxlat": 54.1720850,
+    "maxlon": 18.6995988
+  },
+  "nodes": [
+    2333422321,
+    2333422326,
+    2333422335,
+    2333422291,
+    8069842848,
+    8069842849,
+    2333422325,
+    2333422321
+  ],
+  "geometry": [
+    { "lat": 54.1719932, "lon": 18.6990863 },
+    { "lat": 54.1716907, "lon": 18.6994403 },
+    { "lat": 54.1716903, "lon": 18.6995800 },
+    { "lat": 54.1719845, "lon": 18.6995988 },
+    { "lat": 54.1719927, "lon": 18.6994870 },
+    { "lat": 54.1720637, "lon": 18.6994954 },
+    { "lat": 54.1720850, "lon": 18.6991058 },
+    { "lat": 54.1719932, "lon": 18.6990863 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 224522357,
+  "bounds": {
+    "minlat": 54.1725804,
+    "minlon": 18.7012186,
+    "maxlat": 54.1728284,
+    "maxlon": 18.7015553
+  },
+  "nodes": [
+    2333429774,
+    2333429777,
+    2333429783,
+    2333429759,
+    2333429760,
+    2333429774
+  ],
+  "geometry": [
+    { "lat": 54.1725961, "lon": 18.7012186 },
+    { "lat": 54.1725804, "lon": 18.7015339 },
+    { "lat": 54.1728176, "lon": 18.7015553 },
+    { "lat": 54.1728284, "lon": 18.7013152 },
+    { "lat": 54.1727609, "lon": 18.7012428 },
+    { "lat": 54.1725961, "lon": 18.7012186 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 224675050,
+  "bounds": {
+    "minlat": 54.1729625,
+    "minlon": 18.6899795,
+    "maxlat": 54.1731348,
+    "maxlon": 18.6900770
+  },
+  "nodes": [
+    2334728316,
+    2334728310,
+    2334728337,
+    2334728327,
+    2334728316
+  ],
+  "geometry": [
+    { "lat": 54.1731348, "lon": 18.6899824 },
+    { "lat": 54.1731343, "lon": 18.6900770 },
+    { "lat": 54.1729625, "lon": 18.6900748 },
+    { "lat": 54.1729647, "lon": 18.6899795 },
+    { "lat": 54.1731348, "lon": 18.6899824 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 225156950,
+  "bounds": {
+    "minlat": 54.1728092,
+    "minlon": 18.6833687,
+    "maxlat": 54.1730152,
+    "maxlon": 18.6836786
+  },
+  "nodes": [
+    6353131807,
+    6353131806,
+    6353131805,
+    6353131804,
+    6353131803,
+    6353131802,
+    6353131807
+  ],
+  "geometry": [
+    { "lat": 54.1730024, "lon": 18.6833687 },
+    { "lat": 54.1728892, "lon": 18.6833845 },
+    { "lat": 54.1728903, "lon": 18.6834065 },
+    { "lat": 54.1728092, "lon": 18.6834176 },
+    { "lat": 54.1728216, "lon": 18.6836786 },
+    { "lat": 54.1730152, "lon": 18.6836515 },
+    { "lat": 54.1730024, "lon": 18.6833687 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "27",
+    "addr:postcode": "83-032",
+    "addr:street": "Sportowa",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Zet",
+    "shop": "supermarket",
+    "source:addr": "pszczolki.e-mapa.net",
+    "source:building": "BDOT",
+    "source:geometry": "EGiB"
+  }
+},
+{
+  "type": "way",
+  "id": 247280010,
+  "bounds": {
+    "minlat": 54.1741899,
+    "minlon": 18.6978676,
+    "maxlat": 54.1748228,
+    "maxlon": 18.6980263
+  },
+  "nodes": [
+    2541948522,
+    2541948523,
+    2541948524,
+    2541948525,
+    2541948522
+  ],
+  "geometry": [
+    { "lat": 54.1748228, "lon": 18.6979255 },
+    { "lat": 54.1748195, "lon": 18.6980263 },
+    { "lat": 54.1741899, "lon": 18.6979893 },
+    { "lat": 54.1741980, "lon": 18.6978676 },
+    { "lat": 54.1748228, "lon": 18.6979255 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 265639783,
+  "bounds": {
+    "minlat": 54.1737196,
+    "minlon": 18.7006898,
+    "maxlat": 54.1738944,
+    "maxlon": 18.7008666
+  },
+  "nodes": [
+    2712752212,
+    2712752214,
+    2712752216,
+    2712752220,
+    2712752212
+  ],
+  "geometry": [
+    { "lat": 54.1738944, "lon": 18.7007034 },
+    { "lat": 54.1738866, "lon": 18.7008666 },
+    { "lat": 54.1737196, "lon": 18.7008616 },
+    { "lat": 54.1737239, "lon": 18.7006898 },
+    { "lat": 54.1738944, "lon": 18.7007034 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 265642998,
+  "bounds": {
+    "minlat": 54.1722021,
+    "minlon": 18.6993869,
+    "maxlat": 54.1724354,
+    "maxlon": 18.6999258
+  },
+  "nodes": [
+    2712776058,
+    2712776062,
+    2712776064,
+    2712776067,
+    2712776069,
+    2712776072,
+    8069842788,
+    2712776076,
+    8069842787,
+    2712776079,
+    2712776058
+  ],
+  "geometry": [
+    { "lat": 54.1723730, "lon": 18.6994154 },
+    { "lat": 54.1723522, "lon": 18.6997341 },
+    { "lat": 54.1724354, "lon": 18.6997505 },
+    { "lat": 54.1724237, "lon": 18.6999258 },
+    { "lat": 54.1723230, "lon": 18.6999114 },
+    { "lat": 54.1723269, "lon": 18.6998362 },
+    { "lat": 54.1722337, "lon": 18.6998193 },
+    { "lat": 54.1722376, "lon": 18.6997390 },
+    { "lat": 54.1722021, "lon": 18.6997318 },
+    { "lat": 54.1722241, "lon": 18.6993869 },
+    { "lat": 54.1723730, "lon": 18.6994154 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 265643000,
+  "bounds": {
+    "minlat": 54.1722332,
+    "minlon": 18.7000067,
+    "maxlat": 54.1723963,
+    "maxlon": 18.7002585
+  },
+  "nodes": [
+    2712776082,
+    2712776085,
+    2712776089,
+    2712776091,
+    2712776094,
+    2712776097,
+    2712776082
+  ],
+  "geometry": [
+    { "lat": 54.1723963, "lon": 18.7000163 },
+    { "lat": 54.1723387, "lon": 18.7000067 },
+    { "lat": 54.1723332, "lon": 18.7001022 },
+    { "lat": 54.1722416, "lon": 18.7000870 },
+    { "lat": 54.1722332, "lon": 18.7002336 },
+    { "lat": 54.1723824, "lon": 18.7002585 },
+    { "lat": 54.1723963, "lon": 18.7000163 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 309946614,
+  "bounds": {
+    "minlat": 54.1732953,
+    "minlon": 18.6934555,
+    "maxlat": 54.1734216,
+    "maxlon": 18.6938580
+  },
+  "nodes": [
+    3152806810,
+    3152806811,
+    3152806815,
+    3152806814,
+    3152806812,
+    3152806813,
+    8069843438,
+    3152806810
+  ],
+  "geometry": [
+    { "lat": 54.1732953, "lon": 18.6934558 },
+    { "lat": 54.1733670, "lon": 18.6934555 },
+    { "lat": 54.1733674, "lon": 18.6937308 },
+    { "lat": 54.1734214, "lon": 18.6937306 },
+    { "lat": 54.1734216, "lon": 18.6938574 },
+    { "lat": 54.1732961, "lon": 18.6938580 },
+    { "lat": 54.1732959, "lon": 18.6937764 },
+    { "lat": 54.1732953, "lon": 18.6934558 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 340191756,
+  "bounds": {
+    "minlat": 54.1734674,
+    "minlon": 18.7023485,
+    "maxlat": 54.1738222,
+    "maxlon": 18.7026747
+  },
+  "nodes": [
+    3474035867,
+    3474035864,
+    3474035862,
+    8069842627,
+    8069842626,
+    8069842628,
+    8069842630,
+    8069842629,
+    3474035865,
+    3474035866,
+    3474035863,
+    3474035867
+  ],
+  "geometry": [
+    { "lat": 54.1737214, "lon": 18.7023640 },
+    { "lat": 54.1736819, "lon": 18.7023485 },
+    { "lat": 54.1736210, "lon": 18.7024610 },
+    { "lat": 54.1735723, "lon": 18.7023939 },
+    { "lat": 54.1735300, "lon": 18.7024010 },
+    { "lat": 54.1734674, "lon": 18.7024081 },
+    { "lat": 54.1736295, "lon": 18.7026428 },
+    { "lat": 54.1736810, "lon": 18.7025394 },
+    { "lat": 54.1737770, "lon": 18.7026747 },
+    { "lat": 54.1738222, "lon": 18.7025838 },
+    { "lat": 54.1737162, "lon": 18.7024313 },
+    { "lat": 54.1737214, "lon": 18.7023640 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 385962704,
+  "bounds": {
+    "minlat": 54.1739317,
+    "minlon": 18.7003429,
+    "maxlat": 54.1751690,
+    "maxlon": 18.7027649
+  },
+  "nodes": [
+    3893045050,
+    3893045159,
+    3893045161,
+    3893045160,
+    3893045050
+  ],
+  "geometry": [
+    { "lat": 54.1739987, "lon": 18.7027649 },
+    { "lat": 54.1751690, "lon": 18.7004379 },
+    { "lat": 54.1751028, "lon": 18.7003429 },
+    { "lat": 54.1739317, "lon": 18.7026642 },
+    { "lat": 54.1739987, "lon": 18.7027649 }
+  ],
+  "tags": {
+    "area": "yes",
+    "departures_board": "realtime",
+    "name": "peron 1",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2;4",
+    "surface": "paving_stones",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 385962705,
+  "bounds": {
+    "minlat": 54.1740533,
+    "minlon": 18.7005203,
+    "maxlat": 54.1752895,
+    "maxlon": 18.7029421
+  },
+  "nodes": [
+    3893045158,
+    3893045052,
+    3893045055,
+    3893045051,
+    3893045158
+  ],
+  "geometry": [
+    { "lat": 54.1741184, "lon": 18.7029421 },
+    { "lat": 54.1740533, "lon": 18.7028449 },
+    { "lat": 54.1752245, "lon": 18.7005203 },
+    { "lat": 54.1752895, "lon": 18.7006160 },
+    { "lat": 54.1741184, "lon": 18.7029421 }
+  ],
+  "tags": {
+    "area": "yes",
+    "departures_board": "realtime",
+    "name": "peron 2",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "1;3",
+    "surface": "paving_stones",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 392266129,
+  "bounds": {
+    "minlat": 54.1471974,
+    "minlon": 18.7387412,
+    "maxlat": 54.1487778,
+    "maxlon": 18.7403588
+  },
+  "nodes": [
+    3955074536,
+    3955074541,
+    13564120363,
+    3955074547,
+    9929217875,
+    9929217888,
+    3955074550,
+    3955074536
+  ],
+  "geometry": [
+    { "lat": 54.1487778, "lon": 18.7388118 },
+    { "lat": 54.1487533, "lon": 18.7387412 },
+    { "lat": 54.1481764, "lon": 18.7393143 },
+    { "lat": 54.1471974, "lon": 18.7402867 },
+    { "lat": 54.1472040, "lon": 18.7403060 },
+    { "lat": 54.1472120, "lon": 18.7403295 },
+    { "lat": 54.1472220, "lon": 18.7403588 },
+    { "lat": 54.1487778, "lon": 18.7388118 }
+  ],
+  "tags": {
+    "area": "yes",
+    "departures_board": "timetable",
+    "name": "peron 2",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "surface": "paving_stones",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 392270037,
+  "bounds": {
+    "minlat": 54.1833569,
+    "minlon": 18.6825239,
+    "maxlat": 54.1848063,
+    "maxlon": 18.6844870
+  },
+  "nodes": [
+    3955107804,
+    9929437633,
+    9929437637,
+    9929437641,
+    8932488583,
+    9929437642,
+    9929437647,
+    11690432959,
+    3955107825,
+    11704285007,
+    8047199589,
+    3955107800,
+    11690432960,
+    9929437648,
+    11690432958,
+    8932488584,
+    11690432961,
+    9929437632,
+    11690432965,
+    3955107821,
+    8047199593,
+    11704284997,
+    3955107804
+  ],
+  "geometry": [
+    { "lat": 54.1833896, "lon": 18.6844870 },
+    { "lat": 54.1834620, "lon": 18.6843829 },
+    { "lat": 54.1836772, "lon": 18.6840723 },
+    { "lat": 54.1838890, "lon": 18.6837798 },
+    { "lat": 54.1841032, "lon": 18.6834881 },
+    { "lat": 54.1843265, "lon": 18.6831932 },
+    { "lat": 54.1845287, "lon": 18.6829303 },
+    { "lat": 54.1847649, "lon": 18.6826357 },
+    { "lat": 54.1848063, "lon": 18.6825859 },
+    { "lat": 54.1847961, "lon": 18.6825627 },
+    { "lat": 54.1847915, "lon": 18.6825522 },
+    { "lat": 54.1847791, "lon": 18.6825239 },
+    { "lat": 54.1847385, "lon": 18.6825736 },
+    { "lat": 54.1845018, "lon": 18.6828672 },
+    { "lat": 54.1843000, "lon": 18.6831299 },
+    { "lat": 54.1840739, "lon": 18.6834287 },
+    { "lat": 54.1838637, "lon": 18.6837101 },
+    { "lat": 54.1836484, "lon": 18.6840073 },
+    { "lat": 54.1834302, "lon": 18.6843201 },
+    { "lat": 54.1833569, "lon": 18.6844264 },
+    { "lat": 54.1833732, "lon": 18.6844564 },
+    { "lat": 54.1833783, "lon": 18.6844659 },
+    { "lat": 54.1833896, "lon": 18.6844870 }
+  ],
+  "tags": {
+    "area": "yes",
+    "departures_board": "timetable",
+    "name": "peron 2",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "2",
+    "surface": "paving_stones",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 392270038,
+  "bounds": {
+    "minlat": 54.1852406,
+    "minlon": 18.6806890,
+    "maxlat": 54.1867912,
+    "maxlon": 18.6823803
+  },
+  "nodes": [
+    3955107823,
+    3955107820,
+    11690432937,
+    3955107815,
+    11690432944,
+    3955107822,
+    11690432949,
+    3955107819,
+    11690432951,
+    3955107802,
+    11704285012,
+    3955107801,
+    11690432945,
+    3955107803,
+    11690432938,
+    3955107817,
+    3955107810,
+    8047199255,
+    3955107823
+  ],
+  "geometry": [
+    { "lat": 54.1867666, "lon": 18.6806890 },
+    { "lat": 54.1865941, "lon": 18.6808558 },
+    { "lat": 54.1863631, "lon": 18.6810870 },
+    { "lat": 54.1861536, "lon": 18.6813010 },
+    { "lat": 54.1859300, "lon": 18.6815404 },
+    { "lat": 54.1857271, "lon": 18.6817619 },
+    { "lat": 54.1854876, "lon": 18.6820313 },
+    { "lat": 54.1852406, "lon": 18.6823149 },
+    { "lat": 54.1852485, "lon": 18.6823328 },
+    { "lat": 54.1852692, "lon": 18.6823803 },
+    { "lat": 54.1855133, "lon": 18.6821016 },
+    { "lat": 54.1857526, "lon": 18.6818363 },
+    { "lat": 54.1859550, "lon": 18.6816209 },
+    { "lat": 54.1861806, "lon": 18.6813757 },
+    { "lat": 54.1863860, "lon": 18.6811646 },
+    { "lat": 54.1866158, "lon": 18.6809312 },
+    { "lat": 54.1867912, "lon": 18.6807657 },
+    { "lat": 54.1867771, "lon": 18.6807216 },
+    { "lat": 54.1867666, "lon": 18.6806890 }
+  ],
+  "tags": {
+    "area": "yes",
+    "departures_board": "timetable",
+    "name": "peron 1",
+    "operator": "PKP Polskie Linie Kolejowe",
+    "operator:short": "PKP PLK",
+    "public_transport": "platform",
+    "railway": "platform",
+    "ref": "3",
+    "surface": "paving_stones",
+    "train": "yes"
+  }
+},
+{
+  "type": "way",
+  "id": 598795406,
+  "bounds": {
+    "minlat": 54.1782705,
+    "minlon": 18.7118874,
+    "maxlat": 54.1785971,
+    "maxlon": 18.7125050
+  },
+  "nodes": [
+    5698854192,
+    5698854193,
+    5698854194,
+    5698854195,
+    5698854196,
+    5698854197,
+    5698854192
+  ],
+  "geometry": [
+    { "lat": 54.1785971, "lon": 18.7122491 },
+    { "lat": 54.1785873, "lon": 18.7125050 },
+    { "lat": 54.1782705, "lon": 18.7124697 },
+    { "lat": 54.1782927, "lon": 18.7118874 },
+    { "lat": 54.1784503, "lon": 18.7119049 },
+    { "lat": 54.1784379, "lon": 18.7122314 },
+    { "lat": 54.1785971, "lon": 18.7122491 }
+  ],
+  "tags": {
+    "access": "customers",
+    "amenity": "parking",
+    "fee": "no",
+    "park_ride": "no",
+    "parking": "surface",
+    "supervised": "no",
+    "surface": "paved"
+  }
+},
+{
+  "type": "way",
+  "id": 699216217,
+  "bounds": {
+    "minlat": 54.1663607,
+    "minlon": 18.7034222,
+    "maxlat": 54.1666388,
+    "maxlon": 18.7038051
+  },
+  "nodes": [
+    6565998719,
+    6565998720,
+    6565998721,
+    6565998722,
+    6565998719
+  ],
+  "geometry": [
+    { "lat": 54.1663607, "lon": 18.7036619 },
+    { "lat": 54.1665868, "lon": 18.7034222 },
+    { "lat": 54.1666388, "lon": 18.7035654 },
+    { "lat": 54.1664127, "lon": 18.7038051 },
+    { "lat": 54.1663607, "lon": 18.7036619 }
+  ],
+  "tags": {
+    "addr:city": "Pszczółki",
+    "addr:housenumber": "22",
+    "addr:postcode": "83-032",
+    "addr:street": "Tczewska",
+    "amenity": "fuel",
+    "brand": "Orlen",
+    "brand:wikidata": "Q971649",
+    "building": "retail",
+    "fuel:diesel": "yes",
+    "fuel:lpg": "yes",
+    "fuel:octane_95": "yes",
+    "fuel:octane_98": "yes",
+    "name": "Orlen",
+    "opening_hours": "24/7",
+    "source:addr": "pszczolki.e-mapa.net"
+  }
+},
+{
+  "type": "way",
+  "id": 790909811,
+  "bounds": {
+    "minlat": 54.1732538,
+    "minlon": 18.6960457,
+    "maxlat": 54.1734110,
+    "maxlon": 18.6961462
+  },
+  "nodes": [
+    7393842227,
+    7393842226,
+    7393842224,
+    7393842223,
+    7393842227
+  ],
+  "geometry": [
+    { "lat": 54.1734110, "lon": 18.6960551 },
+    { "lat": 54.1732552, "lon": 18.6960457 },
+    { "lat": 54.1732538, "lon": 18.6961379 },
+    { "lat": 54.1734095, "lon": 18.6961462 },
+    { "lat": 54.1734110, "lon": 18.6960551 }
+  ],
+  "tags": {
+    "amenity": "car_wash",
+    "automated": "no",
+    "building": "yes",
+    "self_service": "yes",
+    "source": "Krajowa Integracja Ewidencji Gruntów: Budynki"
+  }
+},
+{
+  "type": "way",
+  "id": 863774314,
+  "bounds": {
+    "minlat": 54.1872006,
+    "minlon": 18.6991177,
+    "maxlat": 54.1873628,
+    "maxlon": 18.6997778
+  },
+  "nodes": [
+    8047198887,
+    8047198886,
+    8047198885,
+    8047198884,
+    8047198887
+  ],
+  "geometry": [
+    { "lat": 54.1872006, "lon": 18.6991476 },
+    { "lat": 54.1872936, "lon": 18.6997778 },
+    { "lat": 54.1873628, "lon": 18.6997480 },
+    { "lat": 54.1872698, "lon": 18.6991177 },
+    { "lat": 54.1872006, "lon": 18.6991476 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 863774419,
+  "bounds": {
+    "minlat": 54.1850493,
+    "minlon": 18.6785396,
+    "maxlat": 54.1852822,
+    "maxlon": 18.6788571
+  },
+  "nodes": [
+    8047199435,
+    8047199434,
+    8047199433,
+    8047199432,
+    8047199435
+  ],
+  "geometry": [
+    { "lat": 54.1852446, "lon": 18.6785396 },
+    { "lat": 54.1850493, "lon": 18.6786370 },
+    { "lat": 54.1850869, "lon": 18.6788571 },
+    { "lat": 54.1852822, "lon": 18.6787597 },
+    { "lat": 54.1852446, "lon": 18.6785396 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 863774514,
+  "bounds": {
+    "minlat": 54.1853051,
+    "minlon": 18.6777561,
+    "maxlat": 54.1855668,
+    "maxlon": 18.6780552
+  },
+  "nodes": [
+    8047200100,
+    8047200099,
+    8047200098,
+    8047200097,
+    8047200096,
+    8047200095,
+    8047200100
+  ],
+  "geometry": [
+    { "lat": 54.1855304, "lon": 18.6777561 },
+    { "lat": 54.1853051, "lon": 18.6778782 },
+    { "lat": 54.1853331, "lon": 18.6780296 },
+    { "lat": 54.1853817, "lon": 18.6780000 },
+    { "lat": 54.1853919, "lon": 18.6780552 },
+    { "lat": 54.1855668, "lon": 18.6779531 },
+    { "lat": 54.1855304, "lon": 18.6777561 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 863774557,
+  "bounds": {
+    "minlat": 54.1798524,
+    "minlon": 18.6820802,
+    "maxlat": 54.1803481,
+    "maxlon": 18.6829795
+  },
+  "nodes": [
+    8047200355,
+    8047200354,
+    8047200353,
+    8047200352,
+    8047200351,
+    8047200350,
+    8047200355
+  ],
+  "geometry": [
+    { "lat": 54.1798524, "lon": 18.6828843 },
+    { "lat": 54.1799033, "lon": 18.6829795 },
+    { "lat": 54.1803481, "lon": 18.6822854 },
+    { "lat": 54.1802384, "lon": 18.6820802 },
+    { "lat": 54.1800291, "lon": 18.6824069 },
+    { "lat": 54.1800878, "lon": 18.6825169 },
+    { "lat": 54.1798524, "lon": 18.6828843 }
+  ],
+  "tags": {
+    "access": "permissive",
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 865764784,
+  "bounds": {
+    "minlat": 54.1773198,
+    "minlon": 18.6972557,
+    "maxlat": 54.1774902,
+    "maxlon": 18.6975366
+  },
+  "nodes": [
+    8069842035,
+    8069842034,
+    8069842033,
+    8069842032,
+    8069842035
+  ],
+  "geometry": [
+    { "lat": 54.1774902, "lon": 18.6972590 },
+    { "lat": 54.1773254, "lon": 18.6972557 },
+    { "lat": 54.1773198, "lon": 18.6975301 },
+    { "lat": 54.1774865, "lon": 18.6975366 },
+    { "lat": 54.1774902, "lon": 18.6972590 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 865764797,
+  "bounds": {
+    "minlat": 54.1753504,
+    "minlon": 18.7096169,
+    "maxlat": 54.1758971,
+    "maxlon": 18.7103015
+  },
+  "nodes": [
+    8069842133,
+    8069842132,
+    8069842131,
+    8069842130,
+    8069842129,
+    8069842128,
+    8069842133
+  ],
+  "geometry": [
+    { "lat": 54.1758971, "lon": 18.7100887 },
+    { "lat": 54.1756286, "lon": 18.7097667 },
+    { "lat": 54.1755180, "lon": 18.7096811 },
+    { "lat": 54.1754241, "lon": 18.7096169 },
+    { "lat": 54.1753504, "lon": 18.7099283 },
+    { "lat": 54.1758415, "lon": 18.7103015 },
+    { "lat": 54.1758971, "lon": 18.7100887 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 865764809,
+  "bounds": {
+    "minlat": 54.1736806,
+    "minlon": 18.7130122,
+    "maxlat": 54.1738827,
+    "maxlon": 18.7144077
+  },
+  "nodes": [
+    8069842202,
+    8069842201,
+    8069842200,
+    8069842199,
+    8069842198,
+    8069842197,
+    8069842196,
+    8069842195,
+    8069842194,
+    8069842202
+  ],
+  "geometry": [
+    { "lat": 54.1738364, "lon": 18.7130122 },
+    { "lat": 54.1738081, "lon": 18.7135464 },
+    { "lat": 54.1736806, "lon": 18.7137603 },
+    { "lat": 54.1737585, "lon": 18.7137627 },
+    { "lat": 54.1737526, "lon": 18.7144074 },
+    { "lat": 54.1738335, "lon": 18.7144077 },
+    { "lat": 54.1738380, "lon": 18.7139498 },
+    { "lat": 54.1738688, "lon": 18.7139475 },
+    { "lat": 54.1738827, "lon": 18.7130134 },
+    { "lat": 54.1738364, "lon": 18.7130122 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 865764836,
+  "bounds": {
+    "minlat": 54.1778620,
+    "minlon": 18.6863745,
+    "maxlat": 54.1787640,
+    "maxlon": 18.6876227
+  },
+  "nodes": [
+    8069842359,
+    8069842364,
+    8069842363,
+    8069842362,
+    8069842361,
+    13384308323,
+    13384308322,
+    13384308321,
+    13384308320,
+    13384308319,
+    13384308318,
+    13384308317,
+    13384308316,
+    8069842360,
+    8069842359
+  ],
+  "geometry": [
+    { "lat": 54.1786448, "lon": 18.6863745 },
+    { "lat": 54.1783559, "lon": 18.6864153 },
+    { "lat": 54.1783150, "lon": 18.6864531 },
+    { "lat": 54.1778620, "lon": 18.6871864 },
+    { "lat": 54.1779277, "lon": 18.6873156 },
+    { "lat": 54.1782688, "lon": 18.6867616 },
+    { "lat": 54.1785621, "lon": 18.6872668 },
+    { "lat": 54.1785340, "lon": 18.6873293 },
+    { "lat": 54.1786237, "lon": 18.6874903 },
+    { "lat": 54.1786518, "lon": 18.6874541 },
+    { "lat": 54.1787426, "lon": 18.6876227 },
+    { "lat": 54.1787640, "lon": 18.6875912 },
+    { "lat": 54.1786852, "lon": 18.6865679 },
+    { "lat": 54.1786492, "lon": 18.6864516 },
+    { "lat": 54.1786448, "lon": 18.6863745 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "operator": "Lidl",
+    "parking": "surface",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 865765006,
+  "bounds": {
+    "minlat": 54.1729353,
+    "minlon": 18.6906470,
+    "maxlat": 54.1731282,
+    "maxlon": 18.6909055
+  },
+  "nodes": [
+    8069843863,
+    8069843862,
+    8069843861,
+    8069843860,
+    8069843863
+  ],
+  "geometry": [
+    { "lat": 54.1731282, "lon": 18.6906616 },
+    { "lat": 54.1731276, "lon": 18.6908964 },
+    { "lat": 54.1729358, "lon": 18.6909055 },
+    { "lat": 54.1729353, "lon": 18.6906470 },
+    { "lat": 54.1731282, "lon": 18.6906616 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 937525109,
+  "bounds": {
+    "minlat": 54.1582913,
+    "minlon": 18.6523964,
+    "maxlat": 54.1584111,
+    "maxlon": 18.6526007
+  },
+  "nodes": [
+    8686593217,
+    8686572455,
+    8686589873,
+    8686605112,
+    8686593217
+  ],
+  "geometry": [
+    { "lat": 54.1583577, "lon": 18.6523964 },
+    { "lat": 54.1584111, "lon": 18.6524817 },
+    { "lat": 54.1583439, "lon": 18.6526007 },
+    { "lat": 54.1582913, "lon": 18.6525129 },
+    { "lat": 54.1583577, "lon": 18.6523964 }
+  ],
+  "tags": {
+    "addr:city": "Żelisławki",
+    "addr:city:simc": "0170251",
+    "addr:housenumber": "17",
+    "addr:postcode": "83-032",
+    "addr:street": "Pałacowa",
+    "brand": "Lewiatan",
+    "brand:wikidata": "Q11755396",
+    "building": "retail",
+    "building:levels": "1",
+    "name": "Lewiatan",
+    "old_addr:housenumber": "6",
+    "old_addr:place": "Żelisławki",
+    "shop": "convenience",
+    "source": "www.geoportal.gov.pl",
+    "source:addr": "gugik.gov.pl",
+    "source:old_addr": "pszczolki.e-mapa.net",
+    "website": "https://www.lewiatan.pl/znajdz-sklep/lewiatan-zelislawki-palacowa-17"
+  }
+},
+{
+  "type": "way",
+  "id": 1083490017,
+  "bounds": {
+    "minlat": 54.1743123,
+    "minlon": 18.6996187,
+    "maxlat": 54.1751651,
+    "maxlon": 18.7011069
+  },
+  "nodes": [
+    9929358167,
+    9929358168,
+    9929358169,
+    9929374435,
+    9929374437,
+    9929374440,
+    9929358170,
+    9929358171,
+    9929358172,
+    9929358173,
+    9929358174,
+    9929358175,
+    9929358176,
+    9929358177,
+    9929358178,
+    9929358179,
+    9929358180,
+    9929358181,
+    9929358182,
+    9929358155,
+    9929358183,
+    9929358184,
+    9929358185,
+    9929374472,
+    9929358186,
+    9929374463,
+    9929358187,
+    9929374471,
+    9929374468,
+    9929374467,
+    9929374465,
+    9929358208,
+    9929358188,
+    9929358209,
+    9929374481,
+    9929374527,
+    9929374425,
+    9929358189,
+    9929374540,
+    9929358190,
+    9929358191,
+    9929358192,
+    9929358193,
+    9929358194,
+    9929358195,
+    9929358196,
+    9929358215,
+    9929358214,
+    9929358212,
+    9929358197,
+    9929358198,
+    9929374428,
+    9929358167
+  ],
+  "geometry": [
+    { "lat": 54.1744832, "lon": 18.7001192 },
+    { "lat": 54.1744530, "lon": 18.7001810 },
+    { "lat": 54.1744182, "lon": 18.7001250 },
+    { "lat": 54.1743941, "lon": 18.7001687 },
+    { "lat": 54.1743732, "lon": 18.7002072 },
+    { "lat": 54.1743510, "lon": 18.7002476 },
+    { "lat": 54.1743286, "lon": 18.7002884 },
+    { "lat": 54.1743635, "lon": 18.7003442 },
+    { "lat": 54.1743314, "lon": 18.7004029 },
+    { "lat": 54.1743198, "lon": 18.7004426 },
+    { "lat": 54.1743123, "lon": 18.7004963 },
+    { "lat": 54.1743150, "lon": 18.7005372 },
+    { "lat": 54.1743260, "lon": 18.7005827 },
+    { "lat": 54.1743396, "lon": 18.7006189 },
+    { "lat": 54.1744326, "lon": 18.7008092 },
+    { "lat": 54.1744428, "lon": 18.7008407 },
+    { "lat": 54.1744449, "lon": 18.7008769 },
+    { "lat": 54.1744367, "lon": 18.7009049 },
+    { "lat": 54.1743554, "lon": 18.7010406 },
+    { "lat": 54.1743697, "lon": 18.7010661 },
+    { "lat": 54.1743841, "lon": 18.7010917 },
+    { "lat": 54.1744028, "lon": 18.7010629 },
+    { "lat": 54.1744204, "lon": 18.7010466 },
+    { "lat": 54.1744371, "lon": 18.7010410 },
+    { "lat": 54.1744510, "lon": 18.7010450 },
+    { "lat": 54.1744586, "lon": 18.7010536 },
+    { "lat": 54.1744920, "lon": 18.7011069 },
+    { "lat": 54.1745141, "lon": 18.7010665 },
+    { "lat": 54.1745356, "lon": 18.7010271 },
+    { "lat": 54.1745577, "lon": 18.7009868 },
+    { "lat": 54.1745775, "lon": 18.7009496 },
+    { "lat": 54.1745977, "lon": 18.7009132 },
+    { "lat": 54.1751651, "lon": 18.6998577 },
+    { "lat": 54.1751369, "lon": 18.6998151 },
+    { "lat": 54.1751240, "lon": 18.6997941 },
+    { "lat": 54.1751102, "lon": 18.6997716 },
+    { "lat": 54.1750922, "lon": 18.6997423 },
+    { "lat": 54.1750724, "lon": 18.6997081 },
+    { "lat": 54.1750665, "lon": 18.6996999 },
+    { "lat": 54.1750534, "lon": 18.6996817 },
+    { "lat": 54.1750311, "lon": 18.6996597 },
+    { "lat": 54.1750063, "lon": 18.6996376 },
+    { "lat": 54.1749796, "lon": 18.6996222 },
+    { "lat": 54.1749513, "lon": 18.6996187 },
+    { "lat": 54.1749209, "lon": 18.6996272 },
+    { "lat": 54.1748966, "lon": 18.6996409 },
+    { "lat": 54.1748704, "lon": 18.6996709 },
+    { "lat": 54.1748471, "lon": 18.6997059 },
+    { "lat": 54.1747338, "lon": 18.6999215 },
+    { "lat": 54.1747241, "lon": 18.6999064 },
+    { "lat": 54.1745526, "lon": 18.7002328 },
+    { "lat": 54.1745170, "lon": 18.7001772 },
+    { "lat": 54.1744832, "lon": 18.7001192 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "name": "P&R Pszczółki",
+    "park_ride": "yes",
+    "parking": "surface",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1083490021,
+  "bounds": {
+    "minlat": 54.1744335,
+    "minlon": 18.6996187,
+    "maxlat": 54.1750922,
+    "maxlon": 18.7005383
+  },
+  "nodes": [
+    9929358211,
+    9929358216,
+    9929374417,
+    9929374418,
+    9929374419,
+    9929374420,
+    9929374421,
+    9929374422,
+    9929374423,
+    9929374424,
+    9929374530,
+    9929374425,
+    9929358189,
+    9929374540,
+    9929358190,
+    9929358191,
+    9929358192,
+    9929358193,
+    9929358194,
+    9929358195,
+    9929358196,
+    9929358215,
+    9929358214,
+    9929358212,
+    9929358213,
+    9929358211
+  ],
+  "geometry": [
+    { "lat": 54.1744656, "lon": 18.7005383 },
+    { "lat": 54.1748829, "lon": 18.6997619 },
+    { "lat": 54.1749039, "lon": 18.6997255 },
+    { "lat": 54.1749250, "lon": 18.6997082 },
+    { "lat": 54.1749454, "lon": 18.6997013 },
+    { "lat": 54.1749675, "lon": 18.6997013 },
+    { "lat": 54.1749899, "lon": 18.6997098 },
+    { "lat": 54.1750105, "lon": 18.6997275 },
+    { "lat": 54.1750292, "lon": 18.6997483 },
+    { "lat": 54.1750581, "lon": 18.6997964 },
+    { "lat": 54.1750667, "lon": 18.6997829 },
+    { "lat": 54.1750922, "lon": 18.6997423 },
+    { "lat": 54.1750724, "lon": 18.6997081 },
+    { "lat": 54.1750665, "lon": 18.6996999 },
+    { "lat": 54.1750534, "lon": 18.6996817 },
+    { "lat": 54.1750311, "lon": 18.6996597 },
+    { "lat": 54.1750063, "lon": 18.6996376 },
+    { "lat": 54.1749796, "lon": 18.6996222 },
+    { "lat": 54.1749513, "lon": 18.6996187 },
+    { "lat": 54.1749209, "lon": 18.6996272 },
+    { "lat": 54.1748966, "lon": 18.6996409 },
+    { "lat": 54.1748704, "lon": 18.6996709 },
+    { "lat": 54.1748471, "lon": 18.6997059 },
+    { "lat": 54.1747338, "lon": 18.6999215 },
+    { "lat": 54.1744335, "lon": 18.7004895 },
+    { "lat": 54.1744656, "lon": 18.7005383 }
+  ],
+  "tags": {
+    "amenity": "parking"
+  }
+},
+{
+  "type": "way",
+  "id": 1083490041,
+  "bounds": {
+    "minlat": 54.1749134,
+    "minlon": 18.6979284,
+    "maxlat": 54.1754993,
+    "maxlon": 18.6989740
+  },
+  "nodes": [
+    9929374509,
+    9929374510,
+    9929374511,
+    9929374512,
+    9929374509
+  ],
+  "geometry": [
+    { "lat": 54.1749134, "lon": 18.6979756 },
+    { "lat": 54.1754702, "lon": 18.6989740 },
+    { "lat": 54.1754993, "lon": 18.6989267 },
+    { "lat": 54.1749424, "lon": 18.6979284 },
+    { "lat": 54.1749134, "lon": 18.6979756 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "orientation": "perpendicular",
+    "park_ride": "yes",
+    "parking": "street_side",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1083490043,
+  "bounds": {
+    "minlat": 54.1751220,
+    "minlon": 18.6994240,
+    "maxlat": 54.1753197,
+    "maxlon": 18.6996679
+  },
+  "nodes": [
+    9929374531,
+    9929374532,
+    9929374533,
+    9929374534,
+    9929374531
+  ],
+  "geometry": [
+    { "lat": 54.1752596, "lon": 18.6994273 },
+    { "lat": 54.1753197, "lon": 18.6994240 },
+    { "lat": 54.1751504, "lon": 18.6996679 },
+    { "lat": 54.1751220, "lon": 18.6996182 },
+    { "lat": 54.1752596, "lon": 18.6994273 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "orientation": "perpendicular",
+    "park_ride": "yes",
+    "parking": "street_side",
+    "surface": "grass_paver"
+  }
+},
+{
+  "type": "way",
+  "id": 1087997223,
+  "bounds": {
+    "minlat": 54.1504949,
+    "minlon": 18.7107128,
+    "maxlat": 54.1509413,
+    "maxlon": 18.7108169
+  },
+  "nodes": [
+    9968569241,
+    9968569240,
+    9968569239,
+    9968569238,
+    9968569241
+  ],
+  "geometry": [
+    { "lat": 54.1509413, "lon": 18.7107217 },
+    { "lat": 54.1509406, "lon": 18.7108169 },
+    { "lat": 54.1504949, "lon": 18.7108080 },
+    { "lat": 54.1504955, "lon": 18.7107128 },
+    { "lat": 54.1509413, "lon": 18.7107217 }
+  ],
+  "tags": {
+    "amenity": "parking",
+    "parking": "surface"
+  }
+},
+{
+  "type": "way",
+  "id": 1305525759,
+  "bounds": {
+    "minlat": 54.1730095,
+    "minlon": 18.6833432,
+    "maxlat": 54.1731302,
+    "maxlon": 18.6835847
+  },
+  "nodes": [
+    12091608683,
+    12091608684,
+    12091608685,
+    12091608686,
+    12091608683
+  ],
+  "geometry": [
+    { "lat": 54.1731302, "lon": 18.6835675 },
+    { "lat": 54.1730204, "lon": 18.6835847 },
+    { "lat": 54.1730095, "lon": 18.6833565 },
+    { "lat": 54.1731182, "lon": 18.6833432 },
+    { "lat": 54.1731302, "lon": 18.6835675 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "surface",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1305528572,
+  "bounds": {
+    "minlat": 54.1727455,
+    "minlon": 18.6895881,
+    "maxlat": 54.1730582,
+    "maxlon": 18.6902859
+  },
+  "nodes": [
+    12091633256,
+    12091633257,
+    12091633258,
+    12091633259,
+    12091633256
+  ],
+  "geometry": [
+    { "lat": 54.1730582, "lon": 18.6895881 },
+    { "lat": 54.1730578, "lon": 18.6896591 },
+    { "lat": 54.1727849, "lon": 18.6902713 },
+    { "lat": 54.1727455, "lon": 18.6902859 },
+    { "lat": 54.1730582, "lon": 18.6895881 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "parking": "layby",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1358349563,
+  "bounds": {
+    "minlat": 54.1555235,
+    "minlon": 18.6518393,
+    "maxlat": 54.1556996,
+    "maxlon": 18.6520061
+  },
+  "nodes": [
+    12571043486,
+    12571043487,
+    12571043488,
+    12571043489,
+    12571043486
+  ],
+  "geometry": [
+    { "lat": 54.1555235, "lon": 18.6519241 },
+    { "lat": 54.1555389, "lon": 18.6518393 },
+    { "lat": 54.1556996, "lon": 18.6519268 },
+    { "lat": 54.1556873, "lon": 18.6520061 },
+    { "lat": 54.1555235, "lon": 18.6519241 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no"
+  }
+},
+{
+  "type": "way",
+  "id": 1358349566,
+  "bounds": {
+    "minlat": 54.1554771,
+    "minlon": 18.6525320,
+    "maxlat": 54.1556454,
+    "maxlon": 18.6526567
+  },
+  "nodes": [
+    12571152703,
+    12571152704,
+    12571152705,
+    12571152706,
+    12571152703
+  ],
+  "geometry": [
+    { "lat": 54.1556454, "lon": 18.6526077 },
+    { "lat": 54.1556375, "lon": 18.6526567 },
+    { "lat": 54.1554771, "lon": 18.6525810 },
+    { "lat": 54.1554851, "lon": 18.6525320 },
+    { "lat": 54.1556454, "lon": 18.6526077 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1358349573,
+  "bounds": {
+    "minlat": 54.1571118,
+    "minlon": 18.6480356,
+    "maxlat": 54.1571790,
+    "maxlon": 18.6495567
+  },
+  "nodes": [
+    12571152751,
+    12571152752,
+    12571152753,
+    12571152754,
+    12571152751
+  ],
+  "geometry": [
+    { "lat": 54.1571790, "lon": 18.6495543 },
+    { "lat": 54.1571535, "lon": 18.6480356 },
+    { "lat": 54.1571118, "lon": 18.6480452 },
+    { "lat": 54.1571353, "lon": 18.6495567 },
+    { "lat": 54.1571790, "lon": 18.6495543 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "surface": "paving_stones"
+  }
+},
+{
+  "type": "way",
+  "id": 1413076343,
+  "bounds": {
+    "minlat": 54.1566187,
+    "minlon": 18.7086948,
+    "maxlat": 54.1571383,
+    "maxlon": 18.7088574
+  },
+  "nodes": [
+    12986090180,
+    12986090181,
+    12986090182,
+    12986090183,
+    12986090184,
+    12986090185,
+    12986090186,
+    12986090187,
+    12986090188,
+    12986090189,
+    8111395976,
+    8111395975,
+    12986090190,
+    12986090191,
+    12986090180
+  ],
+  "geometry": [
+    { "lat": 54.1566187, "lon": 18.7087001 },
+    { "lat": 54.1566350, "lon": 18.7087300 },
+    { "lat": 54.1567528, "lon": 18.7087459 },
+    { "lat": 54.1568578, "lon": 18.7087568 },
+    { "lat": 54.1569184, "lon": 18.7087857 },
+    { "lat": 54.1570024, "lon": 18.7088206 },
+    { "lat": 54.1570923, "lon": 18.7088574 },
+    { "lat": 54.1571383, "lon": 18.7088535 },
+    { "lat": 54.1571014, "lon": 18.7088288 },
+    { "lat": 54.1569519, "lon": 18.7087675 },
+    { "lat": 54.1568759, "lon": 18.7087363 },
+    { "lat": 54.1568251, "lon": 18.7087221 },
+    { "lat": 54.1567891, "lon": 18.7087135 },
+    { "lat": 54.1566577, "lon": 18.7086948 },
+    { "lat": 54.1566187, "lon": 18.7087001 }
+  ],
+  "tags": {
+    "access": "yes",
+    "amenity": "parking",
+    "fee": "no",
+    "orientation": "parallel",
+    "parking": "street_side",
+    "surface": "paving_stones"
+  }
+}
+
+  ]
+}
